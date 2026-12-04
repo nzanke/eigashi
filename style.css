@@ -60,3 +60,8 @@ dialog ol { font-size:13px; padding-left:1.3em; }
   .t { font-size:14px; }
   .lead { font-size:12px; }
 }
+.acc { font-size:10px; font-weight:700; padding:0 6px; margin-left:6px; border-radius:4px; }
+.acc-n { color:#1f6f8b; background:#e3f2f7; }
+.acc-s { color:#8a5a00; background:#fbefd5; }
+@media (prefers-color-scheme: dark) { .acc-n { color:#8fd3ea; background:#1d3640; } .acc-s { color:#f3c86b; background:#3e3218; } }
+.ndl .hl { font-size:11px; color:var(--muted); margin:0 0 2px 0; }

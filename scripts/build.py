@@ -5,7 +5,8 @@ D = os.path.join(os.path.dirname(__file__), "..", "data")
 src = list(csv.DictReader(open(f"{D}/films_src.csv", encoding="utf-8")))
 wd = json.load(open(f"{D}/wikidata.json", encoding="utf-8")) if os.path.exists(f"{D}/wikidata.json") else {}
 fo = json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")) if os.path.exists(f"{D}/filmarks_orig.json") else {}
-ndl = json.load(open(f"{D}/ndl.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl.json") else {}
+crit = json.load(open(f"{D}/ndl_critics.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl_critics.json") else {"films": {}, "books": {}}
+ACC = {"internet": "全員", "ooc": "送信"}
 
 out = []
 for f in src:
@@ -17,7 +18,11 @@ for f in src:
         v.append({"u": "https://archive.org/details/" + a, "label": "Internet Archive"})
     for y in w.get("yt", []):
         v.append({"u": "https://www.youtube.com/watch?v=" + y, "label": "YouTube"})
-    n = [{"u": x["u"], "t": x["t"], "au": x.get("au", ""), "y": x.get("y"), "koma": x.get("koma"), "h": x.get("h", "")} for x in ndl.get(f["fid"], [])]
+    n = []
+    for x in crit["films"].get(f["fid"], []):
+        b = crit["books"].get(x["pid"], {})
+        u = f"https://dl.ndl.go.jp/pid/{x['pid']}/{x.get('vol') or 1}/{x['koma']}" if x.get("koma") else f"https://dl.ndl.go.jp/pid/{x['pid']}"
+        n.append({"u": u, "t": b.get("t", ""), "au": b.get("a", ""), "y": (b.get("y") or "")[:4], "koma": x.get("koma"), "h": x.get("h", ""), "acc": ACC.get(b.get("acc"), "")})
     m = re.search(r"\d+", f["runtime"] or "")
     orig = fo.get(f["fid"]) or w.get("orig") or ""
     en = w.get("en") or ""

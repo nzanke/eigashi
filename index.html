@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -18,7 +18,7 @@
     <h1>俺の映画史入門</h1>
     <div class="sp"><span class="st" id="st"></span><button class="btn" id="editBtn" title="編集モード">✎ 編集</button></div>
   </div>
-  <p class="lead">1945年までの短編・中編（60分未満）のうち、Filmarksでmark数100以上の作品。動画は緑の枠が高画質の印です。本のリンクは国立国会図書館デジタルコレクションの該当コマに飛びます。</p>
+  <p class="lead">1945年までの短編・中編（60分未満）のうち、Filmarksでmark数100以上の作品。動画は緑の枠が高画質の印です。本は淀川長治・佐藤忠男・蓮實重彦・双葉十三郎の著書で作品名が出てくるページ（国立国会図書館デジタルコレクションの該当コマ）です。「送信」は個人送信サービスで読める本です。</p>
 
   <input type="search" id="q" placeholder="作品名・原題・監督・国で検索">
   <div class="chips" id="decades"></div>
@@ -30,7 +30,7 @@
   <div class="count" id="count"></div>
   <ul class="list" id="list"></ul>
 
-  <p class="foot">作品の一覧は Filmarks（2026年12月時点のmark数）、動画リンクは Wikidata（WikiFlix と同じ元データ）、本のリンクは国立国会図書館「次世代デジタルライブラリー」の全文検索から自動で集め、手で直しています。<br>
+  <p class="foot">作品の一覧は Filmarks（2026年12月時点のmark数）、動画リンクは Wikidata（WikiFlix と同じ元データ）、本のリンクは国立国会図書館デジタルコレクションの全文検索から自動で集め、手で直しています。<br>
   <a href="https://github.com/nzanke/eigashi">GitHub</a></p>
 </div>
 
@@ -75,7 +75,7 @@ function card(f) {
   const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.label || SRC[srcOf(x.u)])}${x.hq ? ' ★' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="高画質の印">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
   const srch = `<a class="lk srch" href="https://archive.org/search?query=${q}&amp;and[]=mediatype%3A%22movies%22" target="_blank" rel="noopener">IAで探す</a>`
              + `<a class="lk srch" href="https://www.youtube.com/results?search_query=${q}+${f.year}" target="_blank" rel="noopener">YouTubeで探す</a>`;
-  const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';
+  const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${x.acc ? `<span class="acc acc-${x.acc === '全員' ? 'n' : 's'}">${x.acc}</span>` : ''}${x.h ? `<div class="hl">${esc(x.h)}</div>` : ''}${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';
   const meta = [f.dir, f.country, f.min ? f.min + '分' : '', 'mark ' + Number(f.mark).toLocaleString()].filter(Boolean).map(esc).join('・');
   return `<li class="f" data-fid="${f.fid}"><div><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
     <div class="meta">${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
