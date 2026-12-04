@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -22,6 +22,7 @@
 
   <input type="search" id="q" placeholder="作品名・原題・監督・国で検索">
   <div class="chips" id="decades"></div>
+  <div class="chips" id="stars"></div>
   <div class="opts">
     <label><input type="checkbox" id="onlyV"> 動画リンクのある作品だけ</label>
     <label><input type="checkbox" id="onlyN"> 本のリンクのある作品だけ</label>
@@ -51,6 +52,8 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
              set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const STAR = m => m >= 1000 ? 3 : m >= 500 ? 2 : 1;
+let starOn = LS.get('eigashi-stars', { 3: true, 2: true, 1: true });
 let FILMS = [], ED = {}, edSha = null, token = LS.get('eigashi-token', ''), dec = '', dirty = false;
 const NDL_SHOW = 3;
 
@@ -77,7 +80,7 @@ function card(f) {
              + `<a class="lk srch" href="https://www.youtube.com/results?search_query=${q}+${f.year}" target="_blank" rel="noopener">YouTubeで探す</a>`;
   const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${x.acc ? `<span class="acc acc-${x.acc === '全員' ? 'n' : 's'}">${x.acc}</span>` : ''}${x.h ? `<div class="hl">${esc(x.h)}</div>` : ''}${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';
   const meta = [f.dir, f.country, f.min ? f.min + '分' : '', 'mark ' + Number(f.mark).toLocaleString()].filter(Boolean).map(esc).join('・');
-  return `<li class="f" data-fid="${f.fid}"><div><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
+  return `<li class="f" data-fid="${f.fid}"><div><span class="star s${STAR(f.mark)}">${'☆'.repeat(STAR(f.mark))}</span><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
     <div class="meta">${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
     <div class="row"><span class="lb">動画</span>${vid}${srch}</div>
     ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">本</span></div>${ndl}` : ''}
@@ -90,6 +93,7 @@ function draw() {
   const q = $('#q').value.trim().toLowerCase(), ov = $('#onlyV').checked, on = $('#onlyN').checked;
   let rows = FILMS.filter(f => {
     if (dec && String(Math.floor(f.year / 10) * 10) !== dec) return false;
+    if (!starOn[STAR(f.mark)]) return false;
     const L = linksOf(f);
     if (ov && !L.v.length) return false;
     if (on && !L.n.length) return false;
@@ -102,6 +106,11 @@ function draw() {
   let html = '', last = null;
   rows.forEach(f => { if (!bym && f.year !== last) { html += `<li class="yr">${f.year}年</li>`; last = f.year; } html += card(f); });
   $('#list').innerHTML = html || '<li class="empty">見つかりませんでした</li>';
+}
+function drawStars() {
+  const c = { 3: 0, 2: 0, 1: 0 }; FILMS.forEach(f => c[STAR(f.mark)]++);
+  const lab = { 3: '☆☆☆ 1000以上', 2: '☆☆ 500以上', 1: '☆ 500未満' };
+  $('#stars').innerHTML = '<span class="st" style="align-self:center">重要度（mark数）</span>' + [3, 2, 1].map(k => `<button class="chip${starOn[k] ? ' on' : ''}" data-star="${k}">${lab[k]}<small>${c[k]}</small></button>`).join('');
 }
 function drawDecades() {
   const c = {}; FILMS.forEach(f => { const d = Math.floor(f.year / 10) * 10; c[d] = (c[d] || 0) + 1; });
@@ -138,6 +147,7 @@ function ndlFromUrl(u) {
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.dec !== undefined) { dec = b.dataset.dec; drawDecades(); draw(); return; }
+  if (b.dataset.star) { starOn[b.dataset.star] = !starOn[b.dataset.star]; LS.set('eigashi-stars', starOn); drawStars(); draw(); return; }
   if (b.dataset.more) { b.closest('ul').querySelectorAll('li[hidden]').forEach(li => li.hidden = false); b.parentElement.remove(); return; }
   const li = b.closest('li.f'); const fid = li && li.dataset.fid;
   if (b.dataset.hq && fid) { const e2 = ED[fid] = ED[fid] || {}; const s = new Set(e2.hq || []); s.has(b.dataset.hq) ? s.delete(b.dataset.hq) : s.add(b.dataset.hq); e2.hq = [...s]; touch(fid); return; }
@@ -173,7 +183,7 @@ $('#tokSave').onclick = () => { token = $('#tokIn').value.trim(); LS.set('eigash
   ED = ed;
   const pend = LS.get('eigashi-pending', null);
   if (pend && token) { ED = pend; dirty = true; save(); }
-  drawDecades(); draw();
+  drawStars(); drawDecades(); draw();
 })();
 </script>
 </body>
