@@ -31,38 +31,47 @@ def variants(s):
 
 films = list(csv.DictReader(open("data/films_src.csv", encoding="utf-8")))
 
-# 年代ごとに分けて取得（タイムアウト対策）
+# 作品名（日本語のラベル・別名・日本語版Wikipediaの記事名）を直接指定して引く
+names = {}
+for f in films:
+    raw = f["title"]
+    for v in {raw, re.sub(r"[（(][^)）]*[)）]", "", raw).strip(), *re.findall(r"[（(]([^)）]*)[)）]", raw)}:
+        if len(v) >= 1: names[v] = 1
+names = list(names)
 cands = {}
-CLS = "wd:Q11424 wd:Q24862 wd:Q202866 wd:Q226730 wd:Q93204 wd:Q24869 wd:Q17517379 wd:Q1257444"
-for y0 in range(1888, 1947, 4):
-    q = f'''SELECT ?item ?ja ?jw ?alias ?en ?orig ?y ?dir ?commons ?ia ?yt WHERE {{
-      VALUES ?cls {{ {CLS} }} ?item wdt:P31 ?cls; wdt:P577 ?d. BIND(YEAR(?d) AS ?y)
-      FILTER(?y >= {y0} && ?y < {y0+4})
-      OPTIONAL {{ ?item rdfs:label ?ja FILTER(LANG(?ja)="ja") }}
-      OPTIONAL {{ ?jwp schema:about ?item; schema:isPartOf <https://ja.wikipedia.org/>; schema:name ?jw }}
-      FILTER(BOUND(?ja) || BOUND(?jw))
-      OPTIONAL {{ ?item skos:altLabel ?alias FILTER(LANG(?alias)="ja") }}
-      OPTIONAL {{ ?item rdfs:label ?en FILTER(LANG(?en)="en") }}
-      OPTIONAL {{ ?item wdt:P1476 ?orig }}
-      OPTIONAL {{ ?item wdt:P57 ?dd. ?dd rdfs:label ?dir FILTER(LANG(?dir)="ja") }}
-      OPTIONAL {{ ?item wdt:P10 ?commons }} OPTIONAL {{ ?item wdt:P724 ?ia }} OPTIONAL {{ ?item wdt:P1651 ?yt }} }}'''
-    rows = sparql(q)
-    for b in rows:
-        qid = b["item"]["value"].rsplit("/", 1)[1]
-        e = cands.setdefault(qid, {"qid": qid, "years": set(), "names": set(), "ja": "", "jw": "", "en": "", "orig": "", "dir": set(), "commons": set(), "ia": set(), "yt": set()})
-        e["years"].add(int(b["y"]["value"]))
-        for k in ("ja", "jw", "en", "orig"):
-            if k in b and not e[k]: e[k] = b[k]["value"]
-        for k in ("ja", "jw", "alias"):
-            if k in b: e["names"] |= variants(b[k]["value"])
-        if "dir" in b: e["dir"].add(b["dir"]["value"])
-        for k in ("commons", "ia", "yt"):
-            if k in b:
-                v = b[k]["value"]
-                if k == "commons": v = urllib.parse.unquote(v.rsplit("/", 1)[1])
-                e[k].add(v)
-    print(y0, len(rows), "行、累計候補", len(cands))
-    time.sleep(2)
+def add(b):
+    qid = b["item"]["value"].rsplit("/", 1)[1]
+    e = cands.setdefault(qid, {"qid": qid, "years": set(), "names": set(), "ja": "", "jw": "", "en": "", "orig": "", "dir": set(), "commons": set(), "ia": set(), "yt": set()})
+    if "y" in b: e["years"].add(int(b["y"]["value"]))
+    e["names"] |= variants(b["name"]["value"])
+    for k in ("ja", "en", "orig"):
+        if k in b and not e[k]: e[k] = b[k]["value"]
+    if "dir" in b: e["dir"].add(b["dir"]["value"])
+    for k in ("commons", "ia", "yt"):
+        if k in b:
+            v = b[k]["value"]
+            if k == "commons": v = urllib.parse.unquote(v.rsplit("/", 1)[1])
+            e[k].add(v)
+TAIL = """ OPTIONAL { ?item wdt:P577 ?d. BIND(YEAR(?d) AS ?y) }
+      OPTIONAL { ?item rdfs:label ?ja FILTER(LANG(?ja)="ja") }
+      OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en)="en") }
+      OPTIONAL { ?item wdt:P1476 ?orig }
+      OPTIONAL { ?item wdt:P57 ?dd. ?dd rdfs:label ?dir FILTER(LANG(?dir)="ja") }
+      OPTIONAL { ?item wdt:P10 ?commons } OPTIONAL { ?item wdt:P724 ?ia } OPTIONAL { ?item wdt:P1651 ?yt } }"""
+for i in range(0, len(names), 40):
+    chunk = names[i:i+40]
+    vals = " ".join(json.dumps(n, ensure_ascii=False) + "@ja" for n in chunk)
+    q1 = "SELECT * WHERE { VALUES ?name { " + vals + " } ?item rdfs:label|skos:altLabel ?name. ?item wdt:P31 ?c." + TAIL
+    rows = sparql(q1)
+    for b in rows: add(b)
+    for n in chunk:   # 日本語版Wikipediaの記事名（「（映画）」付きも）
+        pass
+    vals2 = " ".join(json.dumps(x, ensure_ascii=False) + "@ja" for n in chunk for x in (n, n + "（映画）", n + " (映画)"))
+    q2 = "SELECT * WHERE { VALUES ?name { " + vals2 + " } ?a schema:name ?name; schema:isPartOf <https://ja.wikipedia.org/>; schema:about ?item." + TAIL
+    rows2 = sparql(q2)
+    for b in rows2: add(b)
+    print(i, len(rows), len(rows2), "候補", len(cands))
+    time.sleep(1)
 
 index = {}
 for e in cands.values():
@@ -74,7 +83,7 @@ for f in films:
     y = int(f["year"]); hit = []
     for v in variants(f["title"]):
         for e in index.get(v, []):
-            if any(abs(y - yy) <= 2 for yy in e["years"]) and e not in hit:
+            if (not e["years"] or any(abs(y - yy) <= 2 for yy in e["years"])) and e not in hit:
                 hit.append(e)
     if len(hit) > 1:  # 監督名でしぼる
         dn = norm(f["director"].split("／")[0])

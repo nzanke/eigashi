@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>俺の映画史入門</title>
+<meta name="description" content="1945年までの短編・中編映画を、高画質で見られる動画へのリンクと国立国会図書館デジタルコレクションの解説ページへのリンクでたどる個人的な映画史ノート。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
+<link rel="stylesheet" href="style.css?v=1">
+<script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <h1>俺の映画史入門</h1>
+    <div class="sp"><span class="st" id="st"></span><button class="btn" id="editBtn" title="編集モード">✎ 編集</button></div>
+  </div>
+  <p class="lead">1945年までの短編・中編（60分未満）のうち、Filmarksでmark数100以上の作品。動画は緑の枠が高画質の印です。本のリンクは国立国会図書館デジタルコレクションの該当コマに飛びます。</p>
+
+  <input type="search" id="q" placeholder="作品名・原題・監督・国で検索">
+  <div class="chips" id="decades"></div>
+  <div class="opts">
+    <label><input type="checkbox" id="onlyV"> 動画リンクのある作品だけ</label>
+    <label><input type="checkbox" id="onlyN"> 本のリンクのある作品だけ</label>
+    <label>並び <select id="sort"><option value="year">製作年順</option><option value="mark">mark数順</option></select></label>
+  </div>
+  <div class="count" id="count"></div>
+  <ul class="list" id="list"></ul>
+
+  <p class="foot">作品の一覧は Filmarks（2026年12月時点のmark数）、動画リンクは Wikidata（WikiFlix と同じ元データ）、本のリンクは国立国会図書館「次世代デジタルライブラリー」の全文検索から自動で集め、手で直しています。<br>
+  <a href="https://github.com/nzanke/eigashi">GitHub</a></p>
+</div>
+
+<dialog id="tokDlg"><div style="padding:6px 10px">
+  <p style="font-weight:700;margin:0 0 6px">保存の設定</p>
+  <ol>
+    <li><a href="https://github.com/settings/personal-access-tokens/new?name=%E4%BF%BA%E3%81%AE%E6%98%A0%E7%94%BB%E5%8F%B2%E5%85%A5%E9%96%80&amp;target_name=nzanke&amp;expires_in=366&amp;contents=write" target="_blank" rel="noopener">GitHub の Fine-grained token 作成ページ</a>を開く</li>
+    <li>「Repository access」で <b>nzanke/eigashi</b> だけを選び、「Contents」を Read and write にする</li>
+    <li>「Generate token」で作成し、表示された鍵を下に貼る（この端末のブラウザにだけ保存されます）</li>
+  </ol>
+  <input id="tokIn" type="password" placeholder="github_pat_…" autocomplete="off">
+  <p style="display:flex;gap:6px;justify-content:flex-end"><button class="btn" id="tokClear">消す</button><button class="btn" id="tokClose">閉じる</button><button class="btn p" id="tokSave">保存</button></p>
+</div></dialog>
+
+<script>
+const OWNER = 'nzanke', REPO = 'eigashi', API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+             set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+let FILMS = [], ED = {}, edSha = null, token = LS.get('eigashi-token', ''), dec = '', dirty = false;
+const NDL_SHOW = 3;
+
+// 自動で集めたデータ（films.json）と手で直した分（edits.json）を重ねる
+function linksOf(f) {
+  const e = ED[f.fid] || {}, hide = new Set(e.hide || []), hq = new Set(e.hq || []);
+  const v = (f.v || []).filter(x => !hide.has(x.u)).map(x => ({ ...x, hq: hq.has(x.u) || x.hq }));
+  (e.add || []).forEach(x => v.push({ ...x, mine: true, hq: hq.has(x.u) || x.hq }));
+  v.sort((a, b) => (b.hq ? 1 : 0) - (a.hq ? 1 : 0));
+  const n = (f.n || []).filter(x => !hide.has(x.u)).concat((e.ndl || []).map(x => ({ ...x, mine: true })));
+  return { v, n, memo: e.memo || '' };
+}
+const SRC = { commons: 'Commons', ia: 'Internet Archive', yt: 'YouTube', loc: '議会図書館', bfi: 'BFI', eye: 'Eye', other: 'リンク' };
+function srcOf(u) {
+  if (/wikimedia\.org/.test(u)) return 'commons'; if (/archive\.org/.test(u)) return 'ia'; if (/youtu/.test(u)) return 'yt';
+  if (/loc\.gov/.test(u)) return 'loc'; if (/bfi\.org|player\.bfi/.test(u)) return 'bfi'; if (/eyefilm/.test(u)) return 'eye'; return 'other';
+}
+
+function card(f) {
+  const { v, n, memo } = linksOf(f);
+  const q = encodeURIComponent(f.orig || f.en || f.title);
+  const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.label || SRC[srcOf(x.u)])}${x.hq ? ' ★' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="高画質の印">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
+  const srch = `<a class="lk srch" href="https://archive.org/search?query=${q}&amp;and[]=mediatype%3A%22movies%22" target="_blank" rel="noopener">IAで探す</a>`
+             + `<a class="lk srch" href="https://www.youtube.com/results?search_query=${q}+${f.year}" target="_blank" rel="noopener">YouTubeで探す</a>`;
+  const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';
+  const meta = [f.dir, f.country, f.min ? f.min + '分' : '', 'mark ' + Number(f.mark).toLocaleString()].filter(Boolean).map(esc).join('・');
+  return `<li class="f" data-fid="${f.fid}"><div><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
+    <div class="meta">${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
+    <div class="row"><span class="lb">動画</span>${vid}${srch}</div>
+    ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">本</span></div>${ndl}` : ''}
+    ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}
+    <div class="add"><input type="url" placeholder="動画のURLを足す" data-addv="${f.fid}"><input type="url" placeholder="デジタルコレクションのURL（コマ単位も可）を足す" data-addn="${f.fid}"><input type="text" placeholder="メモ" data-memo="${f.fid}" value="${esc(memo)}"></div></li>`;
+}
+const ED_MODE = () => document.body.classList.contains('edit');
+
+function draw() {
+  const q = $('#q').value.trim().toLowerCase(), ov = $('#onlyV').checked, on = $('#onlyN').checked;
+  let rows = FILMS.filter(f => {
+    if (dec && String(Math.floor(f.year / 10) * 10) !== dec) return false;
+    const L = linksOf(f);
+    if (ov && !L.v.length) return false;
+    if (on && !L.n.length) return false;
+    if (q && ![f.title, f.orig, f.en, f.dir, f.country, f.genre].join(' ').toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const bym = $('#sort').value === 'mark';
+  rows.sort((a, b) => bym ? b.mark - a.mark : a.year - b.year || b.mark - a.mark);
+  $('#count').textContent = `${rows.length}作品`;
+  let html = '', last = null;
+  rows.forEach(f => { if (!bym && f.year !== last) { html += `<li class="yr">${f.year}年</li>`; last = f.year; } html += card(f); });
+  $('#list').innerHTML = html || '<li class="empty">見つかりませんでした</li>';
+}
+function drawDecades() {
+  const c = {}; FILMS.forEach(f => { const d = Math.floor(f.year / 10) * 10; c[d] = (c[d] || 0) + 1; });
+  $('#decades').innerHTML = [['', 'すべて', FILMS.length], ...Object.keys(c).sort().map(d => [d, d + '年代', c[d]])]
+    .map(([k, l, n]) => `<button class="chip${k === dec ? ' on' : ''}" data-dec="${k}">${l}<small>${n}</small></button>`).join('');
+}
+
+// 保存（edits.json を GitHub に書く）
+function setSt(msg, ng) { $('#st').textContent = msg; $('#st').classList.toggle('ng', !!ng); }
+let timer = null;
+function touch(fid) {
+  ED[fid] = ED[fid] || {}; dirty = true; LS.set('eigashi-pending', ED);
+  draw(); if (!token) { setSt('未保存（保存の設定が必要）', true); return; }
+  setSt('保存待ち'); clearTimeout(timer); timer = setTimeout(save, 1200);
+}
+async function save() {
+  setSt('保存中…');
+  const body = JSON.stringify(ED, null, 1);
+  const content = btoa(String.fromCharCode(...new TextEncoder().encode(body)));
+  for (let t = 0; t < 2; t++) {
+    const r = await fetch(`${API}/contents/data/edits.json`, { method: 'PUT', headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' },
+      body: JSON.stringify({ message: '手直し（俺の映画史入門）', content, sha: edSha || undefined }) }).catch(() => null);
+    if (r && r.ok) { edSha = (await r.json()).content.sha; dirty = false; localStorage.removeItem('eigashi-pending'); setSt('保存済み'); return; }
+    if (r && r.status === 409 || r && r.status === 422) { const g = await fetch(`${API}/contents/data/edits.json`, { headers: { Authorization: 'Bearer ' + token } }); if (g.ok) edSha = (await g.json()).sha; continue; }
+    setSt('保存に失敗しました' + (r ? `（${r.status}）` : ''), true); return;
+  }
+}
+function ndlFromUrl(u) {
+  const m = /dl\.ndl\.go\.jp\/(?:[a-z]{2}\/)?pid\/(\d+)(?:\/(\d+)\/(\d+))?/.exec(u) || /info:ndljp\/pid\/(\d+)(?:\/(\d+))?/.exec(u);
+  if (!m) return null;
+  return { u: m[3] || m[2] ? u : `https://dl.ndl.go.jp/pid/${m[1]}`, koma: +(m[3] || (m[0].includes('info:') ? m[2] : 0)) || null, t: `pid ${m[1]}` };
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.dec !== undefined) { dec = b.dataset.dec; drawDecades(); draw(); return; }
+  if (b.dataset.more) { b.closest('ul').querySelectorAll('li[hidden]').forEach(li => li.hidden = false); b.parentElement.remove(); return; }
+  const li = b.closest('li.f'); const fid = li && li.dataset.fid;
+  if (b.dataset.hq && fid) { const e2 = ED[fid] = ED[fid] || {}; const s = new Set(e2.hq || []); s.has(b.dataset.hq) ? s.delete(b.dataset.hq) : s.add(b.dataset.hq); e2.hq = [...s]; touch(fid); return; }
+  if (b.dataset.del && fid) {
+    const e2 = ED[fid] = ED[fid] || {}, u = b.dataset.del;
+    if (b.dataset.mine) { e2.add = (e2.add || []).filter(x => x.u !== u); e2.ndl = (e2.ndl || []).filter(x => x.u !== u); }
+    else e2.hide = [...new Set([...(e2.hide || []), u])];
+    touch(fid); return;
+  }
+});
+document.addEventListener('change', e => {
+  const t = e.target, fid = t.dataset.addv || t.dataset.addn || t.dataset.memo; if (!fid) return;
+  const e2 = ED[fid] = ED[fid] || {}, val = t.value.trim();
+  if (t.dataset.memo) { if (val) e2.memo = val; else delete e2.memo; touch(fid); return; }
+  if (!val) return;
+  if (t.dataset.addv) { const label = prompt('リンクの名前（空なら自動）', '') || ''; (e2.add = e2.add || []).push({ u: val, label: label || undefined, hq: /bfi|eyefilm|loc\.gov/.test(val) || undefined }); }
+  else { const n = ndlFromUrl(val); if (!n) { alert('デジタルコレクションのURLとして読めませんでした'); return; } n.t = prompt('書名', '') || n.t; (e2.ndl = e2.ndl || []).push(n); }
+  touch(fid);
+});
+['#q', '#onlyV', '#onlyN', '#sort'].forEach(s => $(s).addEventListener('input', draw));
+$('#editBtn').onclick = () => { if (!token) { $('#tokIn').value = ''; $('#tokDlg').showModal(); } document.body.classList.toggle('edit'); $('#editBtn').classList.toggle('on', ED_MODE()); draw(); };
+$('#tokClose').onclick = () => $('#tokDlg').close();
+$('#tokClear').onclick = () => { token = ''; LS.set('eigashi-token', ''); $('#tokIn').value = ''; };
+$('#tokSave').onclick = () => { token = $('#tokIn').value.trim(); LS.set('eigashi-token', token); $('#tokDlg').close(); if (dirty) save(); else setSt(''); };
+
+(async () => {
+  const bust = '?t=' + Date.now();
+  FILMS = await fetch('data/films.json' + bust).then(r => r.json());
+  let ed = null;
+  if (token) { const r = await fetch(`${API}/contents/data/edits.json`, { headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }, cache: 'no-store' }).catch(() => null);
+    if (r && r.ok) { const j = await r.json(); edSha = j.sha; ed = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g, '')), c => c.charCodeAt(0)))); } }
+  if (!ed) ed = await fetch('data/edits.json' + bust).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  ED = ed;
+  const pend = LS.get('eigashi-pending', null);
+  if (pend && token) { ED = pend; dirty = true; save(); }
+  drawDecades(); draw();
+})();
+</script>
+</body>
+</html>
