@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 道具を入れる
+        run: pip install -q yt-dlp
       - name: スクリプトを実行
         run: python scripts/${{ inputs.script }}
       - name: 結果を保存
