@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -26,7 +26,7 @@
   <div class="opts">
     <label><input type="checkbox" id="onlyV"> 動画リンクのある作品だけ</label>
     <label><input type="checkbox" id="onlyHQ"> ★の動画がある作品だけ</label>
-    <label><input type="checkbox" id="onlyN"> 本のリンクのある作品だけ</label>
+    <label><input type="checkbox" id="onlyN"> 本のリンク・引用のある作品だけ</label>
     <label>並び <select id="sort"><option value="year">製作年順</option><option value="mark">mark数順</option></select></label>
   </div>
   <div class="count" id="count"></div>
@@ -65,7 +65,7 @@ function linksOf(f) {
   (e.add || []).forEach(x => v.push({ ...x, mine: true, hq: hq.has(x.u) || x.hq }));
   v.sort((a, b) => (b.hq ? 1 : 0) - (a.hq ? 1 : 0) || (b.score ?? -1) - (a.score ?? -1));
   const n = (f.n || []).filter(x => !hide.has(x.u)).concat((e.ndl || []).map(x => ({ ...x, mine: true })));
-  return { v, n, memo: e.memo || '' };
+  return { v, n, memo: e.memo || '', qt: e.quotes || [] };
 }
 const SRC = { commons: 'Commons', ia: 'Internet Archive', yt: 'YouTube', loc: '議会図書館', bfi: 'BFI', eye: 'Eye', other: 'リンク' };
 function srcOf(u) {
@@ -74,7 +74,7 @@ function srcOf(u) {
 }
 
 function card(f) {
-  const { v, n, memo } = linksOf(f);
+  const { v, n, memo, qt } = linksOf(f);
   const q = encodeURIComponent(f.orig || f.en || f.title);
   const spec = x => [x.res ? x.res + 'p' : '', x.dur ? (x.dur >= 60 ? Math.round(x.dur / 60) + '分' : x.dur + '秒') : '', x.by && !/^(Wikimedia Commons|Internet Archive|YouTube)$/.test(x.by) ? x.by.slice(0, 18) : ''].filter(Boolean).join('・');
   const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}${x.low && !x.hq ? ' low' : ''}" title="${x.part ? '上映時間に比べて短い（抜粋の可能性）' : ''}${x.dead ? '中身を確認できませんでした' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x.hq ? '★ ' : ''}${x.cand ? '候補 ' : ''}${esc(x.label || SRC[srcOf(x.u)])}${spec(x) ? ' <small>' + esc(spec(x)) + '</small>' : ''}${x.part ? ' <small>抜粋?</small>' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="★の付け外し">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
@@ -86,9 +86,12 @@ function card(f) {
     <div class="meta">${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
     <div class="row"><span class="lb">動画</span>${vid}${srch}</div>
     ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">本</span></div>${ndl}` : ''}
+    ${qt.length ? `<div class="quotes">${qt.map((x, i) => `<blockquote class="qt"><div class="qb">${esc(x.text)}</div><div class="qc">${linkify(x.cite)}${ED_MODE() ? ` <button class="btn" data-qdel="${i}" style="padding:0 6px">×</button>` : ''}</div></blockquote>`).join('')}</div>` : ''}
     ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}
-    <div class="add"><input type="url" placeholder="動画のURLを足す" data-addv="${f.fid}"><input type="url" placeholder="デジタルコレクションのURL（コマ単位も可）を足す" data-addn="${f.fid}"><input type="text" placeholder="メモ" data-memo="${f.fid}" value="${esc(memo)}"></div></li>`;
+    <div class="add"><input type="url" placeholder="動画のURLを足す" data-addv="${f.fid}"><input type="url" placeholder="デジタルコレクションのURL（コマ単位も可）を足す" data-addn="${f.fid}"><input type="text" placeholder="メモ" data-memo="${f.fid}" value="${esc(memo)}">
+      <div class="qin"><textarea rows="2" placeholder="引用表記（デジタルコレクションの「引用」ボタンでコピーしたもの）" data-qcite="${f.fid}"></textarea><textarea rows="3" placeholder="本文" data-qtext="${f.fid}"></textarea><button class="btn p" data-qadd="${f.fid}">引用を追加</button></div></div></li>`;
 }
+const linkify = t => esc(t).replace(/https?:\/\/[^\s<>()（）]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
 const ED_MODE = () => document.body.classList.contains('edit');
 
 function draw() {
@@ -99,7 +102,7 @@ function draw() {
     const L = linksOf(f);
     if (ov && !L.v.length) return false;
     if (ohq && !L.v.some(x => x.hq)) return false;
-    if (on && !L.n.length) return false;
+    if (on && !L.n.length && !L.qt.length) return false;
     if (q && ![f.title, f.orig, f.en, f.dir, f.country, f.genre].join(' ').toLowerCase().includes(q)) return false;
     return true;
   });
@@ -151,6 +154,14 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.dec !== undefined) { dec = b.dataset.dec; drawDecades(); draw(); return; }
   if (b.dataset.star) { starOn[b.dataset.star] = !starOn[b.dataset.star]; LS.set('eigashi-stars', starOn); drawStars(); draw(); return; }
+  if (b.dataset.qadd) {
+    const fid = b.dataset.qadd, li = b.closest('li.f');
+    const cite = li.querySelector('[data-qcite]').value.trim(), text = li.querySelector('[data-qtext]').value.trim();
+    if (!cite && !text) return;
+    const e2 = ED[fid] = ED[fid] || {}; (e2.quotes = e2.quotes || []).push({ cite, text, at: new Date().toISOString().slice(0, 10) });
+    touch(fid); return;
+  }
+  if (b.dataset.qdel !== undefined) { const fid = b.closest('li.f').dataset.fid; const e2 = ED[fid]; if (e2 && e2.quotes) { e2.quotes.splice(+b.dataset.qdel, 1); touch(fid); } return; }
   if (b.dataset.more) { b.closest('ul').querySelectorAll('li[hidden]').forEach(li => li.hidden = false); b.parentElement.remove(); return; }
   const li = b.closest('li.f'); const fid = li && li.dataset.fid;
   if (b.dataset.hq && fid) { const e2 = ED[fid] = ED[fid] || {}, u = b.dataset.hq; const on = new Set(e2.hq || []), off = new Set(e2.nohq || []); const f = FILMS.find(x => x.fid === fid); const auto = !!((f.v || []).find(x => x.u === u) || {}).hq; const cur = !off.has(u) && (on.has(u) || auto); if (cur) { on.delete(u); if (auto) off.add(u); } else { off.delete(u); if (!auto) on.add(u); } e2.hq = [...on]; e2.nohq = [...off]; touch(fid); return; }
@@ -162,7 +173,7 @@ document.addEventListener('click', e => {
   }
 });
 document.addEventListener('change', e => {
-  const t = e.target, fid = t.dataset.addv || t.dataset.addn || t.dataset.memo; if (!fid) return;
+  const t = e.target, fid = t.dataset.addv || t.dataset.addn || t.dataset.memo; if (!fid || t.tagName === 'TEXTAREA') return;
   const e2 = ED[fid] = ED[fid] || {}, val = t.value.trim();
   if (t.dataset.memo) { if (val) e2.memo = val; else delete e2.memo; touch(fid); return; }
   if (!val) return;
