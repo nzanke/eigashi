@@ -1,10 +1,10 @@
 """films_src.csv・wikidata.json・ndl.json をまとめて、サイトが読む data/films.json を作る（手直しは edits.json 側にあるので消えない）。"""
-import csv, json, os, re
+import csv, html, json, os, re
 
 D = os.path.join(os.path.dirname(__file__), "..", "data")
 src = list(csv.DictReader(open(f"{D}/films_src.csv", encoding="utf-8")))
 wd = json.load(open(f"{D}/wikidata.json", encoding="utf-8")) if os.path.exists(f"{D}/wikidata.json") else {}
-fo = json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")) if os.path.exists(f"{D}/filmarks_orig.json") else {}
+fo = {k: html.unescape(v) for k, v in json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")).items()} if os.path.exists(f"{D}/filmarks_orig.json") else {}
 Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 crit = json.load(open(f"{D}/ndl_critics.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl_critics.json") else {"films": {}, "books": {}}
