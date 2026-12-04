@@ -62,26 +62,40 @@ def yt(u):
     return {"h": max(hs) if hs else j.get("height"), "dur": j.get("duration"), "by": j.get("channel") or j.get("uploader") or "YouTube",
             "views": j.get("view_count"), "title": (j.get("title") or "")[:80]}
 
-n_ok = n_ng = 0
-yt_blocked = False
+TEST = int(sys.argv[sys.argv.index("--test") + 1]) if "--test" in sys.argv else 0
+from concurrent.futures import ThreadPoolExecutor
+urls = []
+seen = {"c": 0, "i": 0, "y": 0}
 for f in films:
     for v in f.get("v", []):
         u = v["u"]
         if u in Q and Q[u].get("ok"): continue
+        k = "c" if "wikimedia" in u else "i" if "archive.org" in u else "y" if "youtu" in u else None
+        if not k: continue
+        if TEST and seen[k] >= TEST: continue
+        seen[k] += 1; urls.append(u)
+print("調べるリンク", len(urls), seen)
+n_ok = n_ng = 0
+yt_blocked = False
+def check(u):
+    global n_ok, n_ng, yt_blocked
+    if True:
         try:
             if "commons.wikimedia.org" in u: info = commons(u)
             elif "archive.org" in u: info = ia(u)
-            elif "youtu" in u:
-                if yt_blocked: continue
+            else:
+                if yt_blocked: return
                 info = yt(u)
-            else: continue
             info["ok"] = True; Q[u] = info; n_ok += 1
+            if TEST: print("OK", u[:70], {k: info.get(k) for k in ("h", "dur", "by")})
         except Exception as e:
             msg = str(e)
             Q[u] = {"ok": False, "err": msg[:160]}; n_ng += 1
+            print("NG", u[:70], msg[:160])
             if "youtu" in u and ("Sign in" in msg or "bot" in msg):
-                yt_blocked = True; print("YouTube に止められた:", msg[:200])
-        time.sleep(0.5)
+                yt_blocked = True; print("YouTube に止められた")
+with ThreadPoolExecutor(6) as ex:
+    list(ex.map(check, urls))
 print(f"既存リンクの調査: 成功 {n_ok}、失敗 {n_ng}、YouTube 停止 {yt_blocked}")
 
 # リンクのない作品で YouTube 検索を試す
