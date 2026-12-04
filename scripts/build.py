@@ -5,6 +5,8 @@ D = os.path.join(os.path.dirname(__file__), "..", "data")
 src = list(csv.DictReader(open(f"{D}/films_src.csv", encoding="utf-8")))
 wd = json.load(open(f"{D}/wikidata.json", encoding="utf-8")) if os.path.exists(f"{D}/wikidata.json") else {}
 fo = json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")) if os.path.exists(f"{D}/filmarks_orig.json") else {}
+Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
+YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 crit = json.load(open(f"{D}/ndl_critics.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl_critics.json") else {"films": {}, "books": {}}
 ACC = {"internet": "全員", "ooc": "送信"}
 
@@ -18,6 +20,28 @@ for f in src:
         v.append({"u": "https://archive.org/details/" + a, "label": "Internet Archive"})
     for y in w.get("yt", []):
         v.append({"u": "https://www.youtube.com/watch?v=" + y, "label": "YouTube"})
+    rt = None
+    m0 = re.search(r"\d+", f["runtime"] or "")
+    if m0: rt = int(m0.group()) * 60
+    def grade(x, q):
+        h, dur = q.get("h"), q.get("dur")
+        x["res"] = h; x["dur"] = round(dur) if dur else None; x["by"] = q.get("by", "")
+        full = (dur is None or rt is None) or dur >= 0.6 * rt
+        x["hq"] = bool(h and h >= 720 and full and dur)
+        x["low"] = bool((h and h < 480) or (dur and rt and dur < 0.6 * rt))
+        x["part"] = bool(dur and rt and dur < 0.6 * rt)
+        x["score"] = (h or 0) + (0 if full else -2000)
+    for x in v:
+        q = Q.get(x["u"], {})
+        if q.get("ok"): grade(x, q)
+        else: x["score"] = -1; x["dead"] = bool(q and not q.get("ok"))
+    for c in (YC.get(f["fid"]) or {}).get("res", [])[:3]:
+        u = "https://www.youtube.com/watch?v=" + c["id"]
+        if any(x["u"] == u for x in v): continue
+        x = {"u": u, "label": "YouTube", "cand": True}
+        grade(x, {"h": c.get("h"), "dur": c.get("dur"), "by": c.get("ch") or ""})
+        v.append(x)
+    v.sort(key=lambda x: -x.get("score", -1))
     n = []
     for x in crit["films"].get(f["fid"], []):
         b = crit["books"].get(x["pid"], {})

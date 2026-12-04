@@ -115,3 +115,6 @@ if "--search" in sys.argv and not yt_blocked:
     json.dump(cand, open(f"{D}/yt_candidates.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 json.dump(Q, open(f"{D}/quality.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+import runpy
+runpy.run_path("scripts/build.py", run_name="__main__")
