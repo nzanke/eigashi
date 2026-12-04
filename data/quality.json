@@ -1,0 +1,3973 @@
+{
+ "https://commons.wikimedia.org/wiki/File:La_Sortie_de_l'usine_Lumière_à_Lyon,_II.webm": {
+  "h": 360,
+  "w": 640,
+  "dur": 41.53,
+  "size": 2954743,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Pauvre_Pierrot_(Emile_Reynaud,_1892).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 298.495,
+  "size": 22374407,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Fred_Ott's_Sneeze_(1894).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 2.833,
+  "size": 5651416,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:L'Arrivée_d'un_train_en_gare_de_La_Ciotat,_Complete.webm": {
+  "h": 360,
+  "w": 540,
+  "dur": 51.7,
+  "size": 5590218,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ThomasEdisonCo.FredOttSneeze": {
+  "h": 480,
+  "dur": 3.83,
+  "by": "Internet Archive",
+  "col": [
+   "stock_footage",
+   "moviesandfilms"
+  ],
+  "uploader": "cyzygy@mounet.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Le_Jardinier_(l'Arroseur_arrosé)_(1895).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 39.873,
+  "size": 14935643,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Repas_de_bébé_(1895).webm": {
+  "h": 1022,
+  "w": 1364,
+  "dur": 35.041000000000004,
+  "size": 105189341,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=CVufwS7gSfE": {
+  "ok": false,
+  "err": "ERROR: [youtube] CVufwS7gSfE: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=Y-H7oXhQwCM": {
+  "ok": false,
+  "err": "ERROR: [youtube] Y-H7oXhQwCM: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=Rsg39gOAkpg": {
+  "ok": false,
+  "err": "ERROR: [youtube] Rsg39gOAkpg: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:Baignade_en_mer_(1895).webm": {
+  "h": 1024,
+  "w": 1364,
+  "dur": 32.833,
+  "size": 98661549,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Barque_sortant_du_port.webm": {
+  "h": 360,
+  "w": 476,
+  "dur": 45.75,
+  "size": 11752939,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=2hMslH4ZQMU": {
+  "ok": false,
+  "err": "ERROR: [youtube] 2hMslH4ZQMU: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:Le_Manoir_du_Diable_(1896)_by_Georges_Méliès.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 195.0,
+  "size": 76425847,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Haunted_Castle_1896.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 198.43176509843178,
+  "size": 12699680,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=BO0EkMKfgJI": {
+  "ok": false,
+  "err": "ERROR: [youtube] BO0EkMKfgJI: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:1896-melies-une-partie-de-cartes.webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 69.04,
+  "size": 44441537,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=hlb3XKjnZkE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Vue_109_-_Course_en_sacs.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 60.186,
+  "size": 20455464,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/The_Haunted_Castle_1896": {
+  "h": 480,
+  "dur": 198.43,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "bill.barstad@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Une_nuit_terrible_(1896).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 68.36,
+  "size": 60900983,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=O46gJxy4K_E": {
+  "ok": false,
+  "err": "ERROR: [youtube] O46gJxy4K_E: Video unavailable. This video is no longer available because the YouTube account associated with this video has been terminated."
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Kiss_(1896).webm": {
+  "h": 1080,
+  "w": 1532,
+  "dur": 11.111,
+  "size": 50045170,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Après_le_bal_(1897).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 72.44,
+  "size": 73549716,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Le_château_hanté_(1897).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 45.04,
+  "size": 41662000,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=7ckWe3MKQwg": {
+  "ok": false,
+  "err": "ERROR: [youtube] 7ckWe3MKQwg: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:Un_homme_de_tête_(1898).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 65.0,
+  "size": 66150989,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Cinderella_(1899_film).webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 341.289,
+  "size": 44967839,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:La_Lune_à_un_mètre_(1898).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 193.28,
+  "size": 192556393,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:L'Homme_orchestre_(1900)_par_Georges_Méliès.webm": {
+  "h": 2160,
+  "w": 2880,
+  "dur": 81.467,
+  "size": 78578590,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=5r3gilI38fs": {
+  "ok": false,
+  "err": "ERROR: [youtube] 5r3gilI38fs: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:Jeanne_d'Arc_(1900).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 626.96,
+  "size": 588625325,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=2K4MRgzCkkI": {
+  "ok": false,
+  "err": "ERROR: [youtube] 2K4MRgzCkkI: This video is unavailable"
+ },
+ "https://archive.org/details/LhommeOrchestre": {
+  "h": 480,
+  "dur": 82.03,
+  "by": "Internet Archive",
+  "col": [
+   "georgesmelies",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "iamgenx@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=OBArxsdF2rs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=pLWNt-Maudk": {
+  "ok": false,
+  "err": "ERROR: [youtube] pLWNt-Maudk: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:L'Homme_à_la_tête_en_caoutchouc_(1901)_par_Georges_Méliès.webm": {
+  "h": 2160,
+  "w": 3790,
+  "dur": 149.65,
+  "size": 141036357,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Histoire_d'un_crime.webm": {
+  "h": 720,
+  "w": 816,
+  "dur": 275.0,
+  "size": 54976761,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=IKQRV4XKZt4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-chapellerie-et-charcuterie-mcanique-aka-automated-hat-maker-and-sausage-grinder": {
+  "h": 468,
+  "dur": 61.86,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-chez-le-photographe": {
+  "h": 480,
+  "dur": 59.19,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-chirurgie-fin-de-sicle": {
+  "h": 480,
+  "dur": 143.04,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-jeanne-darc-aka-joan-of-arc": {
+  "h": 576,
+  "dur": 619.79,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:What_Happened_on_Twenty_Third_Street_New_York_City_(1901)_-_yt.webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 77.84400000000001,
+  "size": 7462355,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Barbe_bleue_(1901).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 663.8000000000001,
+  "size": 48834413,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Nouvelles_Luttes_extravagantes.webm": {
+  "h": 480,
+  "w": 635,
+  "dur": 123.148,
+  "size": 49215675,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-histoire-dun-crime-aka-history-of-a-crime": {
+  "h": 432,
+  "dur": 322.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 766.042,
+  "size": 2294373601,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_(1903).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 807.708,
+  "size": 531640875,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-barbe-bleue-aka-blue-beard": {
+  "h": 576,
+  "dur": 619.68,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_1903.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 701.17,
+  "size": 688473745,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Levoyagedanslalune": {
+  "h": 480,
+  "dur": 708.81,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "pesyam@aol.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Life_of_an_American_Fireman_(original_uncut_version).webm": {
+  "h": 446,
+  "w": 599,
+  "dur": 418.285,
+  "size": 65677626,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_life_of_an_american_fireman.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 362.866,
+  "size": 182032444,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/What_Happened_1901": {
+  "h": 480,
+  "dur": 77.87,
+  "by": "Internet Archive",
+  "col": [
+   "short_films",
+   "moviesandfilms"
+  ],
+  "uploader": "akb@indymedia.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_(1903).ogv": {
+  "h": 360,
+  "w": 480,
+  "dur": 500.91392290249433,
+  "size": 32341111,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Alice_In_Wonderland_(1903)_-_Public_Domain_Silent_Fantasy.webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 500.927,
+  "size": 35731352,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheGreatTrainRobbery_555": {
+  "h": 480,
+  "dur": 721.95,
+  "by": "Internet Archive",
+  "col": [
+   "TheVideoCellarCollection",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "video_cellar@yahoo.com.au",
+  "ok": true
+ },
+ "https://archive.org/details/Alice_in_Wonderland_1903": {
+  "h": 480,
+  "dur": 499.93,
+  "by": "Internet Archive",
+  "col": [
+   "short_films",
+   "moviesandfilms"
+  ],
+  "uploader": "eva.vikstrom1@comhem.se",
+  "ok": true
+ },
+ "https://archive.org/details/GeorgeAlbertSmithMaryJanesMishap1903YouTube": {
+  "h": 480,
+  "dur": 225.7,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "piergiorgiomariniello.com@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=grTwH6Evdfc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-life-of-an-american-fireman": {
+  "h": 446,
+  "dur": 418.29,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Gay_Shoe_Clerk_(1903)_-_yt.webm": {
+  "h": 240,
+  "w": 320,
+  "dur": 73.774,
+  "size": 4101542,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/mary-janes-mishap-1903-directed-by-george-albert-smith": {
+  "h": 360,
+  "dur": 219.71,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cringeape20@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=GXwbM_vOvb0": {
+  "ok": false,
+  "err": "ERROR: [youtube] GXwbM_vOvb0: Video unavailable. It was blocked due to the claimed content by CPR Agency for MK2."
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Gay_Shoe_Clerk_(1903).webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 75.308,
+  "size": 73832056,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Le_Royaume_des_fées_(Georges_Méliès,_1903).webm": {
+  "h": 1076,
+  "w": 1436,
+  "dur": 1028.249,
+  "size": 1794717451,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Le_Chaudron_infernal_(Georges_Méliès,_1903).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 101.041,
+  "size": 203738643,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-gay-shoe-clerk": {
+  "h": 446,
+  "dur": 86.75,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-le-royaume-des-fes-aka-the-kingdom-of-the-fairies": {
+  "h": 576,
+  "dur": 992.03,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Humorous_Phases_of_Funny_Faces_HD.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 180.0,
+  "size": 186781709,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/LeChaudronInfernal": {
+  "h": 480,
+  "dur": 66.85,
+  "by": "Internet Archive",
+  "col": [
+   "georgesmelies",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "iamgenx@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-rescued-by-rover": {
+  "h": 448,
+  "dur": 388.05,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-mary-janes-mishap": {
+  "h": 360,
+  "dur": 225.16,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=fsQHS4HKatg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-les-rsultats-du-fminisme-aka-the-consequences-of-feminism": {
+  "h": 480,
+  "dur": 416.65,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-humorous-phases-of-funny-faces": {
+  "h": 448,
+  "dur": 192.45,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-questions-indiscrtes": {
+  "h": 480,
+  "dur": 168.37,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_adventures_of_Dollie.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 769.958,
+  "size": 482997944,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Fantasmagorie_(1908).webm": {
+  "h": 540,
+  "w": 720,
+  "dur": 98.2,
+  "size": 33761285,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-alice-guy-films-a-phonoscne-in-the-studio-at-buttes-chaumont-paris": {
+  "h": 458,
+  "dur": 101.34,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:La_grenouille_(1908).ogv": {
+  "h": 300,
+  "w": 450,
+  "dur": 186.16743764172335,
+  "size": 11809055,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheAdventuresOfDollie": {
+  "h": 360,
+  "dur": 732.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Fantasmagori": {
+  "h": 480,
+  "dur": 93.78,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "more_animation",
+   "feature_films"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Those_Awful_Hats_(1909)_-_Super_8_-_Sound_-_UHD.webm": {
+  "h": 2160,
+  "w": 3840,
+  "dur": 263.88800000000003,
+  "size": 245046867,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-la-grenouille-aka-the-frog": {
+  "h": 432,
+  "dur": 186.2,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-those-awful-hats": {
+  "h": 470,
+  "dur": 163.13,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Corner_in_Wheat.webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 829.062,
+  "size": 70600819,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=ZlpYz-cn2q0": {
+  "ok": false,
+  "err": "ERROR: [youtube] ZlpYz-cn2q0: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=fAc5gJCDEJ4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=-bEooMl_r-s": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Sealed_Room_(1909).webm": {
+  "h": 360,
+  "w": 640,
+  "dur": 681.889,
+  "size": 44225037,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Frankenstein_(1910)_-_Full_Movie.ogv": {
+  "h": 240,
+  "w": 320,
+  "dur": 761.5216326530613,
+  "size": 55188484,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=aP1ukOtjDog": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CornerInWheat": {
+  "h": 480,
+  "dur": 829.76,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Frankenstein_-_Edison_Mfg._Co.,_1910.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 729.958,
+  "size": 460590288,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Frankenstein_1910.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 761.1277944611278,
+  "size": 50956150,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Lonedale_Operator.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 1008.308,
+  "size": 976896477,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheSealedRoom_418": {
+  "h": 360,
+  "dur": 684.31,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Les_Hallucinations_du_baron_de_Munchausen_(1911).webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 626.225,
+  "size": 117436156,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:An_Unseen_Enemy_(1912).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 917.25,
+  "size": 85777987,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheUnchangingSea": {
+  "h": 576,
+  "dur": 816.22,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/FrankensteinfullMovie": {
+  "h": 304,
+  "dur": 761.15,
+  "by": "Internet Archive",
+  "col": [
+   "film_scifi",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "nogmeer_onlogica@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-lonedale-operator": {
+  "h": 414,
+  "dur": 1008.21,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Mest'_Kinomatograficheskogo_Operatora_(1912).webm": {
+  "h": 360,
+  "w": 640,
+  "dur": 711.069,
+  "size": 65343100,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Student_of_Prague_(1913).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 2460.692,
+  "size": 204194895,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=dyjs5W3mRbI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-an-unseen-enemy": {
+  "h": 480,
+  "dur": 921.73,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Kid_Auto_Races_at_Venice_(1914).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 378.56,
+  "size": 37770047,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-revenge-of-a-kinematograph-cameraman": {
+  "h": 480,
+  "dur": 1308.51,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-student-of-prague": {
+  "h": 480,
+  "dur": 1133.4,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Kid_Auto_Race_In_Venice.webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 381.843,
+  "size": 102413854,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-fantmas--lombre-de-la-guillotine": {
+  "h": 384,
+  "dur": 3245.7,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/TheKidAutoRaceinVenice": {
+  "h": 576,
+  "dur": 381.88,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=SWAShopkk_0": {
+  "ok": false,
+  "err": "ERROR: [youtube] SWAShopkk_0: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=4_S6lKT_0A4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1DYAhiN04_0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=21cVEKqYhR8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=D2xmoQ8vLJQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=C8fdXtDZbuY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FBy8cXOv5gI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=H0JacFUP99Y": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=TCKZ1eCZmUc": {
+  "ok": false,
+  "err": "ERROR: [youtube] TCKZ1eCZmUc: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://www.youtube.com/watch?v=HksFtwqmtO0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=XH75hgtAuMg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=MZizcIucMN8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Knockout_(1914).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 1781.9470000000001,
+  "size": 155091819,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=c0FHiIcSQjE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1914_06_11_TheKnockout": {
+  "h": 304,
+  "dur": 1438.45,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=hZ5aENyDT4w": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nry96PEOF0U": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=sUmx2X_kL8Q": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=3_GFCbgqkT0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=5Y_rVALkke4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=KaUbIp3k5GQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Xvbogc21hY0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=_MmgUnQPZAk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=SAatN938iNk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=_xZMiHk6PA8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=cEZzq4QBApQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nYG00nIYVVQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=liIn_c-3L0k": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ofwBWJkp0Ik": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=tl3qrLz6hhk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Winsor_McCay_(1914)Gertie_the_Dinosaur.webm": {
+  "h": 480,
+  "w": 720,
+  "dur": 1062.061,
+  "size": 460838609,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=naAXUu5gPk0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Tillie's_Punctured_Romance_(1914).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 4758.187,
+  "size": 412726854,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=voY-8OQKU38": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/Gertie": {
+  "h": 304,
+  "dur": 738.6,
+  "by": "Internet Archive",
+  "col": [
+   "more_animation",
+   "animationandcartoons"
+  ],
+  "uploader": "nogmeer_onlogica@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1914_11_14_TilliesPuncturedRomance": {
+  "h": 304,
+  "dur": 4291.88,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "Comedy_Films",
+   "feature_films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=w7hGkTbBabo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=09v2dl5vUOE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=36v8vXM3RXE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=xFCjDn4lq4s": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FLcb2O8P75I": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=DhZ6wJKAVCs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Laughing_Gas_(1914).webm": {
+  "h": 360,
+  "w": 492,
+  "dur": 770.722,
+  "size": 67433977,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=LWQ3aKPpXjE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1914_07_09_LaffingGas": {
+  "h": 304,
+  "dur": 810.0,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=MikHkzZPtew": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=v1_IUhubypQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=P0jqgiGCpx8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=16Lnq6m59GU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=MO8QwO0twcs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6wjD51sMlx0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=9PY09EhqErQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=CRYAnFCTdZo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=CMQ_YoWcu1U": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FQbLP7a3cII": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Krk_AwspMgY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Kx0mAw-FGxM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=V_XJOE7GHXg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=emLtjZF_0fs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ZtRs8YejWzs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Film_Johnnie_(1914).webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 681.217,
+  "size": 34357029,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=j7GPgYwuCHk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=j_FRa9_uDWI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=x-Fb6LsaQ5c": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=yKR5a12G_yU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1914_03_02_FilmJohnny": {
+  "h": 304,
+  "dur": 429.73,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=zRqC6Y3qarU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6yG5Zs9YeMA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=4e6YxfhYdW4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FmlqqIvSl-E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1NbLd6i68jY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=IRr4WMpGkW0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=LS59XDNtdTI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=VXZpon8ajBk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=NIQy7RC1p4I": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=PnSxwB3-ya0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=XDohPrPvnz4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Mabel's_Married_Life_(1914).webm": {
+  "h": 720,
+  "w": 960,
+  "dur": 861.063,
+  "size": 28454696,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=aA-CLlHWhWE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=x0ydA1-90es": {
+  "ok": false,
+  "err": "ERROR: [youtube] x0ydA1-90es: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://archive.org/details/CC_1914_06_20_CharlottEtLeMannequin": {
+  "h": 304,
+  "dur": 762.48,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=O_6GHk00tcM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ttytqkfA_jQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=bDfsVRgQcPo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1VNLtNjEvJA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=9Pb8iHhLHz8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=CEUTdgUcxvA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=TU4-1QKnK6U": {
+  "ok": false,
+  "err": "ERROR: [youtube] TU4-1QKnK6U: Video unavailable. This video is no longer available because the YouTube account associated with this video has been terminated."
+ },
+ "https://www.youtube.com/watch?v=MZqtOW8IUb0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=cZLXiFUFk_0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ayaj5l-Rdqs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ftN-Gjqdyak": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Between_Showers_(1914).webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 817.32,
+  "size": 36292388,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=jaujxwKK1ns": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=j1OJvOzlv88": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=mayVSXIiHXE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1914_02_28_BetweenShowers": {
+  "h": 304,
+  "dur": 539.16,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=CQzD09BUyRM": {
+  "ok": false,
+  "err": "ERROR: [youtube] CQzD09BUyRM: Video unavailable. This video is no longer available because the YouTube account associated with this video has been terminated."
+ },
+ "https://www.youtube.com/watch?v=qmb4tbt_cU4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=zGPY4l3dqlM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=CyxtumJkL6Y": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=D78iopBccks": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=DJjELuE66lc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=_qPiBeQlESQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FCwsR2biiUY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cheat_(1915)_by_Cecil_B._DeMille,_HD.webm": {
+  "h": 1440,
+  "w": 2560,
+  "dur": 3508.348,
+  "size": 2496690738,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=aRd7tVJ4WJs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cheat_(1915)_by_Cecil_B._DeMille.webm": {
+  "h": 720,
+  "w": 960,
+  "dur": 3522.452,
+  "size": 739041226,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cheat_(1915).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 3534.331,
+  "size": 220381477,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Tramp_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1578.499,
+  "size": 3154285599,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheCheat": {
+  "h": 480,
+  "dur": 3521.89,
+  "by": "Internet Archive",
+  "col": [
+   "TheVideoCellarCollection",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "video_cellar@yahoo.com.au",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=fllPndO1sso": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/THETRAMP1915CharlieChaplinEdnaPurviance": {
+  "h": 360,
+  "dur": 1600.37,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "wts@gunjones.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=iTA0bbPM4v8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=heOvhCsvS8I": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=rPNNXZaFF2A": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=4BTx_U4eDWQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=BtwHNw53Df4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=0VEslwZXofU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=F-Y45rcGX3s": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=IY4IJvDByO8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=PjXfXxZMOEc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=RaLuc-EIMWA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=RyHqwXIOMaE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Champion_(1915).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1847.916,
+  "size": 3693873768,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=SXhlh5mIk-Y": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YHLI13X29h8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-the-champion": {
+  "h": 564,
+  "dur": 1846.8,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=ZmoFZB7AzSc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=oiDrOF9WWs8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=r53ICTAoJyk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=SLAwRUyGSGg": {
+  "ok": false,
+  "err": "ERROR: [youtube] SLAwRUyGSGg: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=nUMmPWSkLAI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=N2lXQw8rxew": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Night_in_the_Show_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1448.958,
+  "size": 2894421304,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=qb5nci2oI8U": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=DKJZ29BwcWI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/ANightintheShow": {
+  "h": 480,
+  "dur": 1083.2,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=tF3lrP183qc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=tcnHLeiMDyY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=5rsi9ggiHB4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=49ZRaofBCzA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=70GhqXKC89w": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=9UGPLqm3EhY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=EIOVo6DrBMQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FYjZ4KMmf5k": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_(1915).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 3497.027,
+  "size": 1405028201,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/AliceinWonderland1915": {
+  "h": 576,
+  "dur": 3139.05,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Woman_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1404,
+  "dur": 1375.249,
+  "size": 2747422160,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=RmZYTLABERo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=HrT4nI4bwjc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Xc-vaUnPo8M": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/AWoman1915": {
+  "h": 480,
+  "dur": 1566.97,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=rMpqe8LAFTg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=gyMlXxf_Cbc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=PKq2ZhsBUEg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Y7X-YxvTs_k": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=dBWhXvFyBsc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nLOWPRnhe_8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:His_New_Job_(1915).webm": {
+  "h": 1080,
+  "w": 1412,
+  "dur": 1712.666,
+  "size": 3422880306,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=Z-4ALnPyH1o": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=y-rwywhwOJg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1915_02_01_HisNewJob": {
+  "h": 304,
+  "dur": 1233.24,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=yA2GlweBbKQ": {
+  "ok": false,
+  "err": "ERROR: [youtube] yA2GlweBbKQ: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=5hFTXglBHqU": {
+  "ok": false,
+  "err": "ERROR: [youtube] 5hFTXglBHqU: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://www.youtube.com/watch?v=0YlIdRicNzE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=3SgaLoPxOtQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=4K5FN7m6cIY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6tIDii2-Y5o": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6dz-Hi9oWZI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=KkA1qiBRgrw": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Shanghaied_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1368,
+  "dur": 1639.833,
+  "size": 3276082162,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1915_10_04_CharlieShanghaied": {
+  "h": 304,
+  "dur": 1390.92,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=LkYhqgbqAzs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=NxWsc5b9F7E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=UdfQme_ETSo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Th3zpiS3ggo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=n5QeIVsWPIU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=-gNw_9vEx9Y": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6EUV0PH-Vqs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=97Bnx3zKKqE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Bp-SnrvqRrs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Dt6w13BuGF0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=FKjgQM1_gUY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=MY5zSxLAJm8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Nrr3gLt-vI4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Jitney_Elopement_(1915).webm": {
+  "h": 1080,
+  "w": 1424,
+  "dur": 1480.208,
+  "size": 2957424947,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=P91_PgInk3I": {
+  "ok": false,
+  "err": "ERROR: [youtube] P91_PgInk3I: Video unavailable. This video is no longer available because the YouTube account associated with this video has been terminated."
+ },
+ "https://archive.org/details/AJitneyElopement": {
+  "h": 480,
+  "dur": 1572.14,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=OYP3GDxsWzQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=U7aGsaKcKUA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=rvpqxvCRY-I": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=4y6BaVYbjUg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6LqMIeOmuAA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1e2PoG7Cv7E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Co5jVkSyCSY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=T4TiVBshXb0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=aaqSDeR0fho": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=W7-e0cem63k": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=hZx9JI-ZMko": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Night_Out_(1915).webm": {
+  "h": 1080,
+  "w": 1412,
+  "dur": 1622.708,
+  "size": 3243560702,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=lHOYJqJGWN0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=mjN7moRwmro": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-a-night-out": {
+  "h": 1080,
+  "dur": 1672.64,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=pDxYre4gBMI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=y2mjUjRYXm8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=K1uoQ9IGva8": {
+  "ok": false,
+  "err": "ERROR: [youtube] K1uoQ9IGva8: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://www.youtube.com/watch?v=4Z05c5K5mGA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=9XHS6Vpdst4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Qm5O9qNjgp4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=GiJoLTKMtac": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=VC-vI-s2I-c": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=UqjhYj2TOFI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Work_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1404,
+  "dur": 1685.874,
+  "size": 3369600516,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=aO7lE7eKMTY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-work": {
+  "h": 550,
+  "dur": 1687.86,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=h6yCLh6VUiM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=lwLq2CO2t70": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nPcXcHfdZww": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=unY-Ry6d8SE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=24RaSC9ZrNo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=O5buXr6WcIo": {
+  "ok": false,
+  "err": "ERROR: [youtube] O5buXr6WcIo: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=8ZbdWmTF4Kg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=H0o09LOxifU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=T7fnQXRxdas": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=UBbLJn7mTU0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Wk9ex9HPxjc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=jVSOoBnz8iE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Fireman_(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1525.858,
+  "size": 1830957824,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=n3gBkshAiwc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nCnY14806TI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1916_06_12_TheFireman": {
+  "h": 304,
+  "dur": 946.18,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=nSg8qbKONhY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=wiczSnyJSbQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=yAZ0nOkR1lg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=0x08tyqrjTM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=2dWjRp8laRo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1u2fAbwhS-M": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=7YLwFyIOQXo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=8qToEcmJGYA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=DLDQc6W2e1s": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=GOK4fpapMB4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YeEqla1mJfQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=UCc0H-iOW_E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YJAtexBOqaE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ZbHI6TGdlZA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=dXfYIZt8dIQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=dbxpfsHAJnQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Rink_(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1495.703,
+  "size": 1557807052,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/CharlieChaplinsTheRink": {
+  "h": 480,
+  "dur": 1480.85,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "derkman96@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=eG109nQYk-s": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=vDm0rWPWCJ8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=pE0Yxoj1Sgo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=vh5y44Pk17I": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=xKmtFF6Npzk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=BUPQwyyHni0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=AS-VmP5-ctg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=KeIhdZw4pxs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=SIzk22ZMAxU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=GElV_Ai_K5k": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=TqdguTzBYHM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=U1rYtZen_Uw": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=hWa1HHxQIyM": {
+  "ok": false,
+  "err": "ERROR: [youtube] hWa1HHxQIyM: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://www.youtube.com/watch?v=XpWa4gJ_DyY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Vagabond_(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1558.682,
+  "size": 1520743526,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=cKrQrvnyYUw": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1916_07_10_TheVagabond": {
+  "h": 480,
+  "dur": 1483.22,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=lhVGw3_uXiI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=tKOKB2iQvhk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=wn5HDDAkPEU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=0-_x3D_wsZI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=HXe05y5uoBQ": {
+  "ok": false,
+  "err": "ERROR: [youtube] HXe05y5uoBQ: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=ENqR6cC-osc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=J4EPKzM3X00": {
+  "ok": false,
+  "err": "ERROR: [youtube] J4EPKzM3X00: Video unavailable. This video is no longer available because the YouTube account associated with this video has been terminated."
+ },
+ "https://www.youtube.com/watch?v=AYEpezrnxBw": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=G0PFTylRvb8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YWW9xX_cRTM": {
+  "ok": false,
+  "err": "ERROR: [youtube] YWW9xX_cRTM: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=JZPOlm-5IUo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=UStQE9RUh1E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=NT6ytdqJs0c": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=LSJRjdmgI4I": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Floorwalker_(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1708.666,
+  "size": 1549929360,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=alo58yoYuto": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1916_05_15_TheFloorwalker": {
+  "h": 300,
+  "dur": 1169.89,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=aoWVYU0FIks": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=fPATkDfoheQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nh66XKAMEqk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=hStoHUDUw3g": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=9WTPFEbnaPo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ALRHAqB6yKg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Gyib7MfQW5M": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=MN78TdjJol8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=QzOPCZgHOXg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=W_J_glFBnxE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=XLuE-dN_TOQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=cpf-yLsb6uM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=cGz5m8pubas": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=exD-El9i8gw": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:One_A.M._(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 1598.356,
+  "size": 544381757,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1916_08_07_One_A_M": {
+  "h": 300,
+  "dur": 1008.84,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=mVURG_Ec0tQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=qnbKbqQo394": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=sgTU-MXPxXs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=yi8onrMvTO8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=yiEhw6Gjox0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=LWXRJ5iMw1w": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Mp0SNlfI3VU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=hSFMq_8ynjY": {
+  "ok": false,
+  "err": "ERROR: [youtube] hSFMq_8ynjY: This video is unavailable"
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Count_(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 1514.18,
+  "size": 1479930239,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=XhWwdmyuwvk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=coA8P45TIaU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1916_09_04_TheCount": {
+  "h": 304,
+  "dur": 1210.99,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=gf6zz9shTJg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=w2evL6kUxPU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=3Of0HR-CetY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=GIu2f217ImQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=QtI8nSatzPw": {
+  "ok": false,
+  "err": "ERROR: [youtube] QtI8nSatzPw: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=LikbSVZ8jb4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=OsL8KPjEets": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=Ouso1h4q7lg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Behind_the_Screen_(1916)_by_Charlie_Chaplin.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 1526.525,
+  "size": 1361884041,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1916_11_13_BehindtheScreen": {
+  "h": 304,
+  "dur": 1193.99,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=eFD1UKSmRfs": {
+  "ok": false,
+  "err": "ERROR: [youtube] eFD1UKSmRfs: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=dUHdnAZYDbE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=R_8bN2aoGS0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=wi1EO8l_tgc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=55k8W3WQzwE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6U2ahCwJmgk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=9BznP6ISxhQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=GSJ9k7uVAaI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=RGoZn8DYVKQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=HHFy7oNyHyM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=V81egxqZTOI": {
+  "ok": false,
+  "err": "ERROR: [youtube] V81egxqZTOI: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://www.youtube.com/watch?v=TafKkgQtbbA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=OEVTgURS0pU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Police_(Charlie_Chaplin,_1916).webm": {
+  "h": 1080,
+  "w": 1454,
+  "dur": 1538.166,
+  "size": 3073326012,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/vidpol": {
+  "h": 480,
+  "dur": 1541.17,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1916_05_27_Police": {
+  "h": 304,
+  "dur": 879.68,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=glhMuNPWrW4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YNb_ekKUNFc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ssUNJmtX8G8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=xLS0mwUaiVU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=BEGXOv1p5Cg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=_NOw1qqAVpY": {
+  "ok": false,
+  "err": "ERROR: [youtube] _NOw1qqAVpY: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=T2py71mgI0E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Adventurer_(1917)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1555.971,
+  "size": 1754794466,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=WgCBmzoovPY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1917_10_22_TheAdventurer": {
+  "h": 304,
+  "dur": 1139.03,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=yU40mMQwfCc": {
+  "ok": false,
+  "err": "ERROR: [youtube] yU40mMQwfCc: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=ZpUO2mYtbLU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=bCRuPtkt3IU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1_JWXvKabQk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=0DKkBm79fus": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=COgPCbPR45Y": {
+  "ok": false,
+  "err": "ERROR: [youtube] COgPCbPR45Y: Video unavailable. This video has been removed by the uploader"
+ },
+ "https://www.youtube.com/watch?v=7la1RghvHlU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=5yZEPSNyt2E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ECCUfnWc7dg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=INNy1djLW9Q": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Immigrant_(1917)_by_Charlie_Chaplin.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 1457.99,
+  "size": 412187637,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=M3f_QGNYYLc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/CC_1917_06_17_TheImmigrant": {
+  "h": 304,
+  "dur": 1200.1,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=Rt3wfSyBYIg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=tgV3ucBlLfg": {
+  "ok": false,
+  "err": "ERROR: [youtube] tgV3ucBlLfg: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=betiD_flOwo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=roEIpBamYZM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=1a3S47xCA0U": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=757Co524oTo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=3a0SSRT7WIU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=6CBZCHgXXPc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=B7gX-gtlN9E": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=CBzT37lV0-0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=DyXKbJl1qeY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ksQpXn_8goc": {
+  "ok": false,
+  "err": "ERROR: [youtube] ksQpXn_8goc: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=NOIbaAB3RDs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=aNBMgpwfAoc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Kouichi_Jun'ichi_-_Namakura_Gatana_(1917)_-_4-minute_restored_version.webm": {
+  "h": 1060,
+  "w": 1350,
+  "dur": 258.8,
+  "size": 136195808,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=NJVoPBhh-9c": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=QxSOjUEHGB4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cure_(1917)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1525.316,
+  "size": 2032988636,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1917_04_16_TheCure": {
+  "h": 304,
+  "dur": 1147.85,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=mci9pCiom5A": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=sXwNuKL78RM": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=ycLOeCLJ9V0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=8UXpmoCrdBc": {
+  "ok": false,
+  "err": "ERROR: [youtube] 8UXpmoCrdBc: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=3lGwCQopbxo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=0RJkumnJObc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=EZ3c1VnaKIY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=_iH_7bTij6Y": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=XHwhskAKKUs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Easy_Street_(1917)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1583.207,
+  "size": 1880973026,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=baU6731g81A": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/charlie_chaplin_film_fest": {
+  "h": 480,
+  "dur": 4646.42,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "skip@avgeeks.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=ffenJpx9C_0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=fV0wgr63CVU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=xML5jLXhnVo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=8P0wS_PzLJY": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=IBVg8nKcBu0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Bucking_Broadway.webm": {
+  "h": 1080,
+  "w": 1354,
+  "dur": 3256.587,
+  "size": 1534147783,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=AGXPTmk3adk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Dog's_Life_(1918).webm": {
+  "h": 360,
+  "w": 540,
+  "dur": 2079.9700000000003,
+  "size": 129962362,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=PxJPoGAZZEs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-a-dogs-life": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=UyYbSyB2iS0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-bucking-broadway": {
+  "h": 1080,
+  "dur": 3269.3,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=lEE5nn6Nzjg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:I_Don't_Want_to_Be_a_Man_(1918)_by_Ernst_Lubitsch.webm": {
+  "h": 1080,
+  "w": 1450,
+  "dur": 2675.1725,
+  "size": 2036077366,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Hell_Bent_(1918).webm": {
+  "h": 1080,
+  "w": 1456,
+  "dur": 3179.842,
+  "size": 565961135,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=n54fO0mAM60": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-a-days-pleasure": {
+  "h": 556,
+  "dur": 1045.3,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=QOCW061E2ik": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=8lYyvj8uZe4": {
+  "ok": false,
+  "err": "ERROR: [youtube] 8lYyvj8uZe4: This video is unavailable"
+ },
+ "https://archive.org/details/silent-hell-bent": {
+  "h": 540,
+  "dur": 3048.48,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-sunnyside": {
+  "h": 556,
+  "dur": 1725.27,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=repGjLgVzp4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=7jp4Xg4T-OU": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=nxQGuDZHkVQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=vnNvQCdOmhs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=24bUh_9RiI4": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=i5XrHUN1uVs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YrI0BdpMJ8Y": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Die_Austernprinzessin_(1919).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 3459.0,
+  "size": 1282775460,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Oyster_Princess_(1919).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 3632.695,
+  "size": 200184072,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=KgIzWgXPI34": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Scarecrow_(Edward_F._Cline_and_Buster_Keaton,_1920).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1146.291,
+  "size": 2292655676,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Neighbors_(Edward_F._Cline_and_Buster_Keaton,_1920).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1119.041,
+  "size": 2238276111,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-oyster-princess": {
+  "h": 720,
+  "dur": 3477.4,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=rvuDl_wiGJo": {
+  "ok": false,
+  "err": "ERROR: [youtube] rvuDl_wiGJo: It was removed following a copyright removal request by MK2 Films"
+ },
+ "https://archive.org/details/Neighbors": {
+  "h": 576,
+  "dur": 1054.37,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "formelin@centrum.cz",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Kid_(1921).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4195.777,
+  "size": 4100279219,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/BusterKeatonthescarecrow": {
+  "h": 336,
+  "dur": 1212.12,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "orkutbusterkeaton@hotmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=ocuwy9xVtCw": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=vzz6roftkvA": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_High_Sign_(Edward_F._Cline_and_Buster_Keaton,_1921).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1246.374,
+  "size": 2493067283,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=A2HFonnXQJ8": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Goketsu_Jiraiya_(1921).webm": {
+  "h": 240,
+  "w": 320,
+  "dur": 1248.888,
+  "size": 88423098,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheHighSign": {
+  "h": 480,
+  "dur": 1230.84,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=Lih7_P_hdNg": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Hard_Luck_(1921)_by_Edward_F._Cline_and_Buster_Keaton.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1372.166,
+  "size": 2744670843,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Goat_(1921)_by_Buster_Keaton_and_Malcolm_St._Clair.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1403.499,
+  "size": 2807366548,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=Hc2wlIbXQWo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Cops_(Edward_F._Cline_and_Buster_Keaton,_1922).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1086.208,
+  "size": 2172742308,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheGoat": {
+  "h": 576,
+  "dur": 1374.68,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/GoketsuJiraiyajiraiyaTheHero1921": {
+  "h": 540,
+  "dur": 1248.79,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "893productions@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=yiE1mqq5bWk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/HardLuck": {
+  "h": 480,
+  "dur": 1350.81,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=VrkcQ8F_-uE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Grandma's_Boy_(1922).webm": {
+  "h": 240,
+  "w": 320,
+  "dur": 3655.149,
+  "size": 131363830,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Cops1922": {
+  "h": 480,
+  "dur": 1091.96,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Frozen_North_(1922).webm": {
+  "h": 1080,
+  "w": 1444,
+  "dur": 1026.0240000000001,
+  "size": 890000140,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Pilgrim_(1923).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 2815.36,
+  "size": 92005655,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-grandmas-boy": {
+  "h": 574,
+  "dur": 3368.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/TheFrozenNorth": {
+  "h": 336,
+  "dur": 1018.2,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "theflynn@alyeskacreek.com",
+  "ok": true
+ },
+ "https://archive.org/details/ptp_le-retour--la-raison_man-ray_mkv_x264_704x480_193128": {
+  "h": 480,
+  "dur": 152.31,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "abuie@kwdservices.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-pilgrim": {
+  "h": 480,
+  "dur": 2379.6,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-entracte": {
+  "h": 432,
+  "dur": 1207.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=KZmZ4nEuclo": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/ArteReneClairwFrancisPicabiaErikSatieEntracte1924": {
+  "h": 360,
+  "dur": 1219.0,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "abu_a.sha72@yahoo.co.uk",
+  "ok": true
+ },
+ "https://archive.org/details/BalletMcanique": {
+  "h": 528,
+  "dur": 696.64,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "danigrino@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Navigator_(1924)_by_Donald_Crisp_and_Buster_Keaton.webm": {
+  "h": 1072,
+  "w": 1456,
+  "dur": 3601.306,
+  "size": 1909712487,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Symphonie_diagonale_(1924).webm": {
+  "h": 360,
+  "w": 468,
+  "dur": 448.615,
+  "size": 10652839,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Chess_Fever_(1925)_by_Vsevolod_Pudovkin_and_Nikolai_Shpikovsky.webm": {
+  "h": 1072,
+  "w": 1392,
+  "dur": 1200.45,
+  "size": 213846221,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Page_of_Madness_(1926)_by_Teinosuke_Kinugasa.webm": {
+  "h": 2160,
+  "w": 2796,
+  "dur": 4271.628,
+  "size": 4109615908,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=x4Jdrw69zLE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=jCVKV8sWyAk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/silent-shakhmatnaya-goryachka-aka-chess-fever": {
+  "h": 480,
+  "dur": 1668.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Trolley_Troubles_(1927).webm": {
+  "h": 478,
+  "w": 640,
+  "dur": 345.044,
+  "size": 57414036,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Oswald_the_Lucky_Rabbit_-_All_Wet_(1927).webm": {
+  "h": 2160,
+  "w": 2960,
+  "dur": 399.94100000000003,
+  "size": 648995485,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-symphonie-diagonale-aka-symphonie-diaganale": {
+  "h": 480,
+  "dur": 449.02,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/Cops": {
+  "h": 576,
+  "dur": 1084.8,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm": {
+  "h": 1080,
+  "w": 1296,
+  "dur": 460.528,
+  "size": 393267284,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/un-chien-andalou__1929-film__luis_bunuel": {
+  "h": 1072,
+  "dur": 958.04,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "benpont@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/man-ray-emak-bakia-1927": {
+  "h": 720,
+  "dur": 959.29,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies"
+  ],
+  "uploader": "brandon25mitchell@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Plane_Crazy_(1929)_with_sound.webm": {
+  "h": 480,
+  "w": 584,
+  "dur": 360.641,
+  "size": 109374358,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/UnChienAndalou_313": {
+  "h": 480,
+  "dur": 985.59,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "Geno_Cuddy@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/PlaneCrazy_201511": {
+  "h": 360,
+  "dur": 359.68,
+  "by": "Internet Archive",
+  "col": [
+   "vintage_cartoons",
+   "animationandcartoons"
+  ],
+  "uploader": "StarBurstLink@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/steamboat-willie_1928": {
+  "h": 1080,
+  "dur": 461.13,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Gallopin'_Gaucho_(1928,_With_Sound).webm": {
+  "h": 480,
+  "w": 576,
+  "dur": 388.697,
+  "size": 100421444,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheGallopinGaucho": {
+  "h": 300,
+  "dur": 387.73,
+  "by": "Internet Archive",
+  "col": [
+   "vintage_cartoons",
+   "animationandcartoons"
+  ],
+  "uploader": "StarBurstLink@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/ltoile-de-mer-aka-the-starfish_1928": {
+  "h": 480,
+  "dur": 954.72,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:There_It_Is_(1928).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1135.568,
+  "size": 173548938,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Skeleton_Dance_(1929).webm": {
+  "h": 1080,
+  "w": 1464,
+  "dur": 331.021,
+  "size": 498936220,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/plane-crazy_1928": {
+  "h": 412,
+  "dur": 358.22,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=SivLz0uCBOQ": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:突貫小僧_(1929).webm": {
+  "h": 1080,
+  "w": 1400,
+  "dur": 816.1,
+  "size": 305559486,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=hyE32ukacvI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Barn_Dance_(1929).webm": {
+  "h": 2160,
+  "w": 2960,
+  "dur": 417.067,
+  "size": 786290242,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-skeleton-dance_1929": {
+  "h": 1080,
+  "dur": 331.29,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=kCZPzHg0h80": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:011_-_Mickey's_Choo-Choo.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 416.416,
+  "size": 120947495,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheBarnDance": {
+  "h": 300,
+  "dur": 417.45,
+  "by": "Internet Archive",
+  "col": [
+   "vintage_cartoons",
+   "animationandcartoons"
+  ],
+  "uploader": "StarBurstLink@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:012_-_The_Jazz_Fool.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 350.683,
+  "size": 127340513,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:005_-_The_Opry_House.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 447.447,
+  "size": 118998320,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Karnival_Kid_(1929).webm": {
+  "h": 440,
+  "w": 580,
+  "dur": 461.361,
+  "size": 177028762,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Regen": {
+  "h": 304,
+  "dur": 707.9,
+  "by": "Internet Archive",
+  "col": [
+   "short_films",
+   "moviesandfilms"
+  ],
+  "uploader": "nogmeer_onlogica@hotmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=vOGhAV-84iI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:016_-_Fiddling_Around_(Just_Mickey).webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 414.414,
+  "size": 45498458,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Fire_Fighters_(1930).webm": {
+  "h": 476,
+  "w": 558,
+  "dur": 446.863,
+  "size": 116574737,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/le-sang-dun-poete-jean-cocteau-1930": {
+  "h": 480,
+  "dur": 3031.52,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "dionysusvorax@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Neighbor's_Wife_and_Mine_(1931)_by_Heinosuke_Gosho.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 3400.237,
+  "size": 1182339203,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=jdM44FwPxXs": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://commons.wikimedia.org/wiki/File:Shigeji_Ogino-_A_Day_after_a_Hundred_Years_(1933).ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 666.0906802721089,
+  "size": 43046962,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Mickey_Mouse_-_The_Mad_Doctor.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 414.50100000000003,
+  "size": 123822617,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/BillSpragueCollection-THEMADDOCTOR-A1933PublicDomainMickeyMouse": {
+  "h": 300,
+  "dur": 414.48,
+  "by": "Internet Archive",
+  "col": [
+   "vintage_cartoons",
+   "animationandcartoons"
+  ],
+  "uploader": "bill.sprague@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/flowers-and-trees-1932-restored": {
+  "h": 720,
+  "dur": 468.68,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies"
+  ],
+  "uploader": "weegeelook4@gmail.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=V6bSygUuU9o": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/the_big_bad_wolf": {
+  "h": 480,
+  "dur": 498.63,
+  "by": "Internet Archive",
+  "col": [
+   "classic_cartoons",
+   "animationandcartoons"
+  ],
+  "uploader": "parker@archive.org",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=8iODEnyGkfs": {
+  "ok": false,
+  "err": "ERROR: [youtube] 8iODEnyGkfs: This video is not available"
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cookie_Carnival_(1935).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 481.701,
+  "size": 304311782,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=3_e3-T4X7_o": {
+  "ok": false,
+  "err": "ERROR: [youtube] 3_e3-T4X7_o: This video is unavailable"
+ },
+ "https://www.youtube.com/watch?v=7lz9gxsgAJI": {
+  "ok": false,
+  "err": "ERROR: [youtube] 7lz9gxsgAJI: This video is no longer available because the YouTube account associated with this video has been terminated."
+ },
+ "https://www.youtube.com/watch?v=W3RcSp0hvrc": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=dihJ1w48Jh0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=YSxgnhkgdUo": {
+  "ok": false,
+  "err": "ERROR: [youtube] YSxgnhkgdUo: It was blocked due to the claimed content by Disney."
+ },
+ "https://www.youtube.com/watch?v=obwOm4fmsX0": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=SdIaEQCUVbk": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=42xYnsEHhxw": {
+  "ok": false,
+  "err": "ERROR: [youtube] 42xYnsEHhxw: It was blocked due to the claimed content by Disney."
+ },
+ "https://commons.wikimedia.org/wiki/File:Saludos_Amigos_-_Tràiler_(sense_Goofy,_Donald_ni_José_Carioca).ogv": {
+  "h": 360,
+  "w": 468,
+  "dur": 65.5,
+  "size": 13152892,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=E5lBUt4AcKg": {
+  "ok": false,
+  "err": "ERROR: [youtube] E5lBUt4AcKg: This video is unavailable"
+ },
+ "https://archive.org/details/Battle.of.Midway.1942": {
+  "h": 480,
+  "dur": 1088.07,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/BattleOfMidway": {
+  "h": 480,
+  "dur": 1087.62,
+  "by": "Internet Archive",
+  "col": [
+   "cinemocracy",
+   "moviesandfilms"
+  ],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/the_battle_of_midway": {
+  "h": 480,
+  "dur": 1065.1,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "akb@indymedia.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Meshes_of_the_Afternoon_(1943).webm": {
+  "h": 1054,
+  "w": 1518,
+  "dur": 827.577,
+  "size": 406690780,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=DW3A8WAslVI": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://www.youtube.com/watch?v=dFW3brkGbDA": {
+  "ok": false,
+  "err": "ERROR: [youtube] dFW3brkGbDA: This video has been removed for violating YouTube's Terms of Service"
+ },
+ "https://commons.wikimedia.org/wiki/File:Momotarō's_Sea_Eagles.webm": {
+  "h": 360,
+  "w": 482,
+  "dur": 2197.401,
+  "size": 139905797,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/DerFuehrersFace": {
+  "h": 480,
+  "dur": 472.38,
+  "by": "Internet Archive",
+  "col": [
+   "more_animation",
+   "animationandcartoons"
+  ],
+  "uploader": "hgoodall2@yahoo.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=MYEmL0d0lZE": {
+  "ok": false,
+  "err": "w-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips "
+ },
+ "https://archive.org/details/011theyankeedoodlemouse1943": {
+  "h": 480,
+  "dur": 432.84,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "nahrocartoon1@outlook.com",
+  "ok": true
+ },
+ "https://www.youtube.com/watch?v=CGTVRbpAuRo": {
+  "ok": false,
+  "err": "ERROR: [youtube] CGTVRbpAuRo: It was blocked due to the claimed content by Disney."
+ }
+}
