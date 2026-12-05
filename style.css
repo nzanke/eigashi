@@ -137,3 +137,5 @@ details > .meta { margin:2px 0 0 1em; font-size:12px; }
 .lk.low .yt, .lk.srch .yt { opacity:.85; }
 .sl .star { order:9; width:3.2em; text-align:right; margin:0; }
 .sl .mn { min-width:3.6em; justify-content:flex-end; }
+.yt { width:14px; height:10px; vertical-align:-1px; color:var(--muted); margin-right:3px; }
+.lk .src { letter-spacing:0; }
