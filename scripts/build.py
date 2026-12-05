@@ -6,6 +6,8 @@ src = list(csv.DictReader(open(f"{D}/films_src.csv", encoding="utf-8")))
 wd = json.load(open(f"{D}/wikidata.json", encoding="utf-8")) if os.path.exists(f"{D}/wikidata.json") else {}
 fo = {k: html.unescape(v) for k, v in json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")).items()} if os.path.exists(f"{D}/filmarks_orig.json") else {}
 Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
+RF = json.load(open(f"{D}/runtime_fix.json", encoding="utf-8")) if os.path.exists(f"{D}/runtime_fix.json") else {}
+WM = json.load(open(f"{D}/wd_minutes.json")) if os.path.exists(f"{D}/wd_minutes.json") else {}
 YB = json.load(open(f"{D}/yt_best.json")) if os.path.exists(f"{D}/yt_best.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 UN = json.load(open(f"{D}/unext.json", encoding="utf-8")) if os.path.exists(f"{D}/unext.json") else {}
@@ -37,7 +39,12 @@ for f in src:
         v.append({"u": "https://www.youtube.com/watch?v=" + y, "label": "YouTube"})
     rt = None
     m0 = re.search(r"\d+", f["runtime"] or "")
-    if m0: rt = int(m0.group()) * 60
+    fmin = int(RF[f["fid"]]["min"]) if f["fid"] in RF else (int(m0.group()) if m0 else None)
+    if fmin: rt = fmin * 60
+    alt = None
+    wdm = WM.get(w.get("qid", ""), [])
+    if fmin and wdm and max(fmin, wdm[0]) >= 5 and f["fid"] not in RF and not any(0.67 <= fmin / x <= 1.5 for x in wdm): alt = round(wdm[0])
+    if alt and alt * 60 < rt: rt = alt * 60
     def grade(x, q):
         h, dur = q.get("h"), q.get("dur")
         x["res"] = h; x["dur"] = round(dur) if dur else None; x["by"] = q.get("by", "")
@@ -71,11 +78,10 @@ for f in src:
         b = crit["books"].get(x["pid"], {})
         u = f"https://dl.ndl.go.jp/pid/{x['pid']}/{x.get('vol') or 1}/{x['koma']}" if x.get("koma") else f"https://dl.ndl.go.jp/pid/{x['pid']}"
         n.append({"u": u, "t": b.get("t", ""), "au": b.get("a", ""), "y": (b.get("y") or "")[:4], "koma": x.get("koma"), "h": x.get("h", ""), "acc": ACC.get(b.get("acc"), "")})
-    m = re.search(r"\d+", f["runtime"] or "")
     orig = fo.get(f["fid"]) or w.get("orig") or ""
     en = w.get("en") or ""
     out.append({"fid": f["fid"], "year": int(f["year"]), "title": f["title"], "orig": orig or (en if en != f["title"] else ""),
-                "en": en, "dir": f["director"], "country": "・".join(splitc(f["country"])), "cs": splitc(f["country"]), "min": int(m.group()) if m else None,
+                "en": en, "dir": f["director"], "country": "・".join(splitc(f["country"])), "cs": splitc(f["country"]), "min": fmin, "alt": alt or None,
                 "genre": f["genre"], "mark": int(float(f["mark"])), "score": f["score"], "qid": w.get("qid", ""), "v": v, "n": n, "un": UN.get(f["fid"]) or None})
 json.dump(out, open(f"{D}/films.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("作品", len(out), "動画あり", sum(1 for x in out if x["v"]), "本あり", sum(1 for x in out if x["n"]))
