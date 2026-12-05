@@ -3969,5 +3969,4946 @@
  "https://www.youtube.com/watch?v=CGTVRbpAuRo": {
   "ok": false,
   "err": "ERROR: [youtube] CGTVRbpAuRo: It was blocked due to the claimed content by Disney."
+ },
+ "https://archive.org/details/CC_1914_08_27_TheMasquerader": {
+  "h": 304,
+  "dur": 551.17,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/CC_1914_02_02_MakingALiving": {
+  "h": 304,
+  "dur": 531.01,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "mikedavisstripmaster@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/Cabiria": {
+  "h": 480,
+  "dur": 7406.6,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "smolta1@uic.edu",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Masquerader_(1914).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 723.957,
+  "size": 59811394,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Making_a_Living.webm": {
+  "h": 360,
+  "w": 640,
+  "dur": 755.822,
+  "size": 74211083,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Cabiria_(1914).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 7406.545,
+  "size": 497169923,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Birth_of_a_Nation.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 10823.990657323991,
+  "size": 769585376,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Birth_of_a_Nation.webm": {
+  "h": 1080,
+  "w": 1420,
+  "dur": 11347.042,
+  "size": 3115616679,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Regeneration_(1915).webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 4293.961,
+  "size": 854729868,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:By_the_Sea_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 837.666,
+  "size": 1671823306,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-by-the-sea": {
+  "h": 536,
+  "dur": 836.44,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/dw_griffith_birth_of_a_nation": {
+  "h": 480,
+  "dur": 10823.99,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "joncsby@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:In_the_Park_(Charlie_Chaplin,_1915).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 825.374,
+  "size": 1648543527,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Intolerance_(1916)_by_D._W._Griffith.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 11822.11,
+  "size": 1634111256,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Intolerance_(D._W._Griffith,_1916).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 10003.368,
+  "size": 5252900606,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Straight_Shooting_(1917)_by_John_Ford.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 3737.15,
+  "size": 3116540709,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/INTOLERANCE_201407": {
+  "h": 480,
+  "dur": 11822.12,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Intolerance": {
+  "h": 360,
+  "dur": 10586.85,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Broken_Blossoms.webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 5304.999,
+  "size": 478483733,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Die_Puppe_(1919).webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 3831.9615,
+  "size": 3023036802,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/brokenblossoms1919": {
+  "h": 384,
+  "dur": 5329.48,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "stefanovendrame@yahoo.it",
+  "ok": true
+ },
+ "https://archive.org/details/BrokenBlossoms_201312": {
+  "h": 480,
+  "dur": 5303.97,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/InTheParktinted": {
+  "h": 576,
+  "dur": 843.43,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "handsomedevil7777@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-regeneration": {
+  "h": 468,
+  "dur": 4303.5,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/TheDoll1919": {
+  "h": 720,
+  "dur": 3794.54,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "specialsauce1974@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:True_Heart_Susie_(1919)_by_D._W._Griffith.webm": {
+  "h": 2160,
+  "w": 2848,
+  "dur": 5192.888,
+  "size": 3620653162,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Blind_Husbands_(1919).webm": {
+  "h": 720,
+  "w": 960,
+  "dur": 5532.6,
+  "size": 609806148,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-true-heart-susie": {
+  "h": 480,
+  "dur": 5207.67,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Das_Cabinet_des_Dr._Caligari.webm": {
+  "h": 2160,
+  "w": 2880,
+  "dur": 4523.375,
+  "size": 3975063765,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-blind-husbands": {
+  "h": 480,
+  "dur": 5991.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari": {
+  "h": 448,
+  "dur": 3061.46,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "SciFi_Horror",
+   "feature_films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/PhantomCarraige": {
+  "h": 360,
+  "dur": 6389.04,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "SciFi_Horror",
+   "feature_films"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/THEPHANTOMCHARIOT1921KrkarlenVictorSjjstrtm": {
+  "h": 360,
+  "dur": 3612.68,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "wts@gunjones.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Way_Down_East_(film,_1920).webm": {
+  "h": 1080,
+  "w": 1418,
+  "dur": 8878.006,
+  "size": 1550805260,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ThePhantomCarriage_201405": {
+  "h": 480,
+  "dur": 6342.71,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Mark_of_Zorro_(1920).webm": {
+  "h": 720,
+  "w": 928,
+  "dur": 6400.0,
+  "size": 861410679,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Mark_of_Zorro_1920.webm": {
+  "h": 1080,
+  "w": 1620,
+  "dur": 6104.125,
+  "size": 1459158610,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/markofzorro-1920": {
+  "h": 480,
+  "dur": 4457.55,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "campfire@earthlink.net",
+  "ok": true
+ },
+ "https://archive.org/details/WayDownEast_201312": {
+  "h": 480,
+  "dur": 8874.77,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/WayDownEast": {
+  "h": 480,
+  "dur": 164.2,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "al@alseye.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Foolish_Wives_(1922)_.webm": {
+  "h": 1080,
+  "w": 1620,
+  "dur": 8537.875,
+  "size": 1462577531,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheGolem_893": {
+  "h": 304,
+  "dur": 575848021.4,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "SciFi_Horror",
+   "feature_films"
+  ],
+  "uploader": "ckguy@sbcglobal.net",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-three-lights": {
+  "h": 1080,
+  "dur": 5895.95,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/femminefolli1921": {
+  "h": 480,
+  "dur": 4441.52,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "feature_films"
+  ],
+  "uploader": "stefanovendrame@yahoo.it",
+  "ok": true
+ },
+ "https://archive.org/details/femminefollifoolishwives1921": {
+  "h": 480,
+  "dur": 4441.52,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "stefanovendrame@yahoo.it",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_(1921).webm": {
+  "h": 720,
+  "w": 960,
+  "dur": 8996.960000000001,
+  "size": 1936373848,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/OrphansoftheStorm": {
+  "h": 576,
+  "dur": 8636.04,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Haunted_Castle_(1921)_by_F._W._Murnau.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 4808.334,
+  "size": 2507336255,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/OrphansOfTheStorm_201312": {
+  "h": 480,
+  "dur": 8981.65,
+  "by": "Internet Archive",
+  "col": [
+   "silenthalloffame",
+   "silent_films",
+   "feature_films"
+  ],
+  "uploader": "yorkmba99@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 5518.735,
+  "size": 5027286483,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-haunted-castle": {
+  "h": 574,
+  "dur": 4870.68,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/ErichVonStroheimsFoolishWives1922": {
+  "h": 384,
+  "dur": 4598.93,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "braniki@free.fr",
+  "ok": true
+ },
+ "https://archive.org/details/Nosferatu_DVD_quality": {
+  "h": 480,
+  "dur": 1190.65,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "SciFi_Horror",
+   "feature_films"
+  ],
+  "uploader": "micheldenostra@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Dr.MabuseTheGambler1922Part2": {
+  "h": 480,
+  "dur": 6700.42,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "boot72@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/PhantasmagoriaTheater-Nosferatu1922909": {
+  "h": 300,
+  "dur": 5560.23,
+  "by": "Internet Archive",
+  "col": [
+   "bliptv",
+   "vlogs"
+  ],
+  "uploader": "madmanincinfo@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Dr.MabuseTheGamblerdr.MabuseDerSpieler1922Part1": {
+  "h": 304,
+  "dur": 6136.03,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ckguy@sbcglobal.net",
+  "ok": true
+ },
+ "https://archive.org/details/silent-dr-mabuse-the-gambler": {
+  "h": 448,
+  "dur": 9317.04,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Electric_House_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 1358.916,
+  "size": 2717943172,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheElectricHouse": {
+  "h": 352,
+  "dur": 1232.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "short_films",
+   "Comedy_Films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Woman_of_Paris,_A_Drama_of_Fate_(1923)_by_Charlie_Chaplin.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4884.588,
+  "size": 2437730554,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/phantom-1922-restored-movie-720p-hd": {
+  "h": 720,
+  "dur": 7061.53,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "hdcontent2020@outlook.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-dr-mabuse-der-spieler--ein-bild-der-zeit-aka-dr-mabuse-the-gambler": {
+  "h": 720,
+  "dur": 9310.09,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Safety_Last!_(1923)_by_Fred_C._Newmeyer.webm": {
+  "h": 1072,
+  "w": 1472,
+  "dur": 4432.679,
+  "size": 3743484630,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_(Wallace_Worsley,_1923).webm": {
+  "h": 1080,
+  "w": 1456,
+  "dur": 6014.0070000000005,
+  "size": 5037526096,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Ten_Commandments_(1923).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 8172.214,
+  "size": 4015853442,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-phantom": {
+  "h": 1080,
+  "dur": 7287.25,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/The_Hunchback_of_Notre_Dame": {
+  "h": 480,
+  "dur": 6043.17,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "dondeeley@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-safety-last": {
+  "h": 1080,
+  "dur": 4432.7,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Marriage_Circle_(1924).webm": {
+  "h": 576,
+  "w": 768,
+  "dur": 5102.04,
+  "size": 1052533970,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Der_letzte_Mann": {
+  "h": 480,
+  "dur": 3086.21,
+  "by": "Internet Archive",
+  "col": [
+   "television_inbox",
+   "television"
+  ],
+  "uploader": "pawlis40@wp.pl",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Greed_(1924)_by_Erich_von_Stroheim.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 7811.403,
+  "size": 1952766851,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheCrazyRay": {
+  "h": 360,
+  "dur": 3099.46,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "Comedy_Films",
+   "feature_films"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Greed1924VHS": {
+  "h": 480,
+  "dur": 7816.0,
+  "by": "Internet Archive",
+  "col": [
+   "vhsmovies",
+   "vhsvault"
+  ],
+  "uploader": "odioalagenteblanca@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Iron_Horse_(1924).webm": {
+  "h": 1080,
+  "w": 1510,
+  "dur": 8961.035,
+  "size": 4930271613,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-michael": {
+  "h": 1080,
+  "dur": 5659.32,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/ptp_the-ten-commandments_cecil-b-demille_m2ts_bd50_1080p_221534": {
+  "h": 360,
+  "dur": 8172.25,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "abuie@kwdservices.com",
+  "ok": true
+ },
+ "https://archive.org/details/silent-greed": {
+  "h": 720,
+  "dur": 14373.23,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-marriage-circle": {
+  "h": 552,
+  "dur": 5114.96,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1924).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 8763.374,
+  "size": 1611580840,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Peter_Pan_(1924).webm": {
+  "h": 1080,
+  "w": 1456,
+  "dur": 6074.819,
+  "size": 1368619223,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Aelita_Queen_of_Mars.webm": {
+  "h": 576,
+  "w": 720,
+  "dur": 6691.751,
+  "size": 535681787,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-peter-pan": {
+  "h": 434,
+  "dur": 6104.77,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/ThiefOfBagdad1924": {
+  "h": 304,
+  "dur": 8374.37,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "radiofreeperu@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Girl_Shy_(1924).webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 5340.0070000000005,
+  "size": 883283925,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/AelitaQueenOfMarsoriginalVersion": {
+  "h": 576,
+  "dur": 6691.76,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_picfixer",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bobmeyer104@earthlink.net",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:He_Who_Gets_Slapped_(1924).webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 4297.7660000000005,
+  "size": 586619112,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-iron-horse": {
+  "h": 480,
+  "dur": 7960.12,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Mr_West_(1924).webm": {
+  "h": 544,
+  "w": 720,
+  "dur": 4416.415,
+  "size": 112123509,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-he-who-gets-slapped": {
+  "h": 480,
+  "dur": 4312.52,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/silent-girl-shy": {
+  "h": 560,
+  "dur": 4623.21,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925)_by_Sergei_Eisenstein.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 4267.314,
+  "size": 1756606590,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Ben_Hur_A_Tale_of_the_Christ_(1925).webm": {
+  "h": 480,
+  "w": 644,
+  "dur": 8456.999,
+  "size": 842877907,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/o-encouracado-potemkin": {
+  "h": 1080,
+  "dur": 4295.17,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "adrianeestella@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Strike_(1925)_by_Sergei_Eisenstein.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 5325.7390000000005,
+  "size": 3746800124,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-extraordinary-adventures-of-mr-west-in-the-land-of-the-bolsheviks": {
+  "h": 480,
+  "dur": 4416.44,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/Strike_323": {
+  "h": 480,
+  "dur": 5664.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Kentucky_Pride_(1925).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4280.316,
+  "size": 700222969,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Lady_Windermere's_Fan_(1925).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 5186.92,
+  "size": 482496692,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ApskaftPresentsTheBattleshipPotemkin": {
+  "h": 360,
+  "dur": 4685.04,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "apskaftisfree@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/LadyWindermeresFan": {
+  "h": 576,
+  "dur": 5176.76,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "Comedy_Films",
+   "feature_films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Freshman.webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4522.935,
+  "size": 3432851873,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-the-freshman": {
+  "h": 720,
+  "dur": 4616.44,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/TheLodger-AStoryOfTheLondonFog": {
+  "h": 448,
+  "dur": 4231.08,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "sandrajdykes@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Faust_(1926).webm": {
+  "h": 1080,
+  "w": 1384,
+  "dur": 6385.503,
+  "size": 4702469371,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Three_Bad_Men_(1926)_by_John_Ford.webm": {
+  "h": 720,
+  "w": 960,
+  "dur": 5534.613,
+  "size": 1204197161,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Flesh_and_the_Devil_(1926)_by_Clarence_Brown.webm": {
+  "h": 1072,
+  "w": 1424,
+  "dur": 6940.517,
+  "size": 2803275654,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-master-of-the-house": {
+  "h": 720,
+  "dur": 6680.04,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/BattleshipPotemkin": {
+  "h": 336,
+  "dur": 4381.48,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/TheLodgerAStoryOfTheLondonFog_579": {
+  "h": 448,
+  "dur": 4231.08,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "sandrajdykes@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Chokon_(AKA_An_Unforgettable_Grudge)_by_Daisuke_Ito_(1926).webm": {
+  "h": 1072,
+  "w": 1456,
+  "dur": 826.859,
+  "size": 193792427,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:So_This_is_Paris_(1926).webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 4016.812,
+  "size": 678479863,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Metropolis1925-ShorterVersion": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/die-abenteuer-des-prinzen-achmed": {
+  "h": 464,
+  "dur": 3975.24,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "candi@protonmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Metropolis1927EnglishVersion": {
+  "h": 480,
+  "dur": 7117.9,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "jprt3@adams.net",
+  "ok": true
+ },
+ "https://archive.org/details/MetropolisGriggsMoviedrome": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/Metropolis1927_201312": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/metropolis_20201015": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Sunrise_(1927)_-_Trailer.webm": {
+  "h": 480,
+  "w": 654,
+  "dur": 110.277,
+  "size": 100702927,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_(1927).webm": {
+  "h": 1080,
+  "w": 1294,
+  "dur": 5656.05,
+  "size": 4252859748,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Wings_(1927).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 8318.393,
+  "size": 2058311745,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/silent-aelita-queen-of-mars": {
+  "h": 480,
+  "dur": 1119.52,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Jazz_Singer_(1927).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 5336.041,
+  "size": 3026126993,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/AmanecerSunriseASongOfTwoHumans": {
+  "h": 576,
+  "dur": 5429.86,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "z11womania@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:7th_Heaven_(1927).webm": {
+  "h": 1080,
+  "w": 1310,
+  "dur": 7119.896,
+  "size": 5365577191,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Girl_with_a_Hatbox_(1927).webm": {
+  "h": 360,
+  "w": 484,
+  "dur": 4084.4970000000003,
+  "size": 222398558,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/7th-heaven": {
+  "h": 480,
+  "dur": 7135.05,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "odioalagenteblanca@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Underworld_(1927).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4856.165,
+  "size": 1094998853,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1927-underworld-la-ley-del-hampa-josef-von-sternberg-intertitulos-en-ingles": {
+  "h": 480,
+  "dur": 4888.96,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:College_(1927)_by_Buster_Keaton_and_James_W._Horne.webm": {
+  "h": 1080,
+  "w": 1456,
+  "dur": 3899.271,
+  "size": 2560016502,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/la-coquille-et-le-clergyman-1928": {
+  "h": 1080,
+  "dur": 2432.13,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "jazzenlasletras@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/college": {
+  "h": 576,
+  "dur": 3881.54,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "Comedy_Films",
+   "feature_films"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/EasyvirtuealfredHitchcock-1928SubEsp": {
+  "h": 480,
+  "dur": 5095.46,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "marcelobicicletero@yahoo.com.ar",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Unknown_(1927)_by_Tod_Browning.webm": {
+  "h": 1080,
+  "w": 1420,
+  "dur": 4000.248,
+  "size": 835124835,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Unknown_(1927).webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 3120.6040000000003,
+  "size": 616775198,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:1927_Третья_Мещанская.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 5207.669,
+  "size": 1998157738,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Circus_(1928)_by_Charlie_Chaplin_(restored_version).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4291.704,
+  "size": 2526262611,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-unknown-19272": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Wind_(1928)_by_Victor_Sjöström.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 4504.014,
+  "size": 275618981,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_(1928).webm": {
+  "h": 1080,
+  "w": 1296,
+  "dur": 6608.936,
+  "size": 3235289915,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Crowd_(1928)_by_King_Vidor.webm": {
+  "h": 720,
+  "w": 1280,
+  "dur": 5370.728,
+  "size": 469853862,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-wind_1928": {
+  "h": 576,
+  "dur": 4503.96,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/TheCrowd1928": {
+  "h": 480,
+  "dur": 5594.11,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies"
+  ],
+  "uploader": "odioalagenteblanca@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:1927._Октябрь_(Эйзенштейн).webm": {
+  "h": 480,
+  "w": 634,
+  "dur": 6923.4800000000005,
+  "size": 1035754186,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/lafoulethecrowd1927kingvidorvosttcm": {
+  "h": 576,
+  "dur": 5365.38,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "stello.schwarmerei@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/october-ten-days-that-shook-the-world_1928": {
+  "h": 552,
+  "dur": 6921.5,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/october1928": {
+  "h": 720,
+  "dur": 6015.92,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "odioalagenteblanca@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Docks_of_New_York_(1928).webm": {
+  "h": 1080,
+  "w": 1442,
+  "dur": 4513.925,
+  "size": 3972545871,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cameraman_(1928).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 4170.041,
+  "size": 1936707431,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-docks-of-new-york": {
+  "h": 1080,
+  "dur": 4535.89,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Last_Command_(1928).webm": {
+  "h": 1080,
+  "w": 1442,
+  "dur": 5295.415,
+  "size": 3972600853,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Four_Sons_(1928).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 5768.982,
+  "size": 526629332,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Storm_Over_Asia_(1928)_by_Vsevolod_Pudovkin.webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 7838.33,
+  "size": 4998537463,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/StormOverAsiasilentSoviet": {
+  "h": 480,
+  "dur": 7532.57,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "eboensnes@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:大学は出たけれど_(1929)_excerpt.webm": {
+  "h": 1080,
+  "w": 1430,
+  "dur": 695.0,
+  "size": 186717515,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1928-the-dock-of-new-york-josef-von-sternberg-intertitulos-en-ingles-y-espanol": {
+  "h": 480,
+  "dur": 4539.99,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Broadway_Melody_(Harry_Beaumont,_1929).webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 6063.027,
+  "size": 5210349528,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:学生ロマンス_若き日_(1929).webm": {
+  "h": 534,
+  "w": 712,
+  "dur": 5912.24,
+  "size": 1996421874,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Love_Parade_(1929).webm": {
+  "h": 1080,
+  "w": 1296,
+  "dur": 6416.622,
+  "size": 5267336688,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/die-buchse-der-pandora-1929-1080p": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/love-parade-1929": {
+  "h": 720,
+  "dur": 6577.43,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "benpont@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Zanjin_Zanbaken_(AKA_Man-Slashing_Horse-Piercing_Sword)_by_Daisuke_Itō_(1929).webm": {
+  "h": 716,
+  "w": 960,
+  "dur": 1554.633,
+  "size": 215294469,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/woman-in-the-moon-1929-restored-720p-hd": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Cocoanuts_(1929).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 5575.028,
+  "size": 5263237716,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_(1930,_sound_version).webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 8002.043000000001,
+  "size": 5275696191,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Morocco_(1930).webm": {
+  "h": 1080,
+  "w": 1284,
+  "dur": 5497.524,
+  "size": 5257497965,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/diary-of-a-lost-girl-1929-1527085599333": {
+  "h": 720,
+  "dur": 6777.93,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "elisacervv@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/morocco_202108": {
+  "h": 1080,
+  "dur": 5536.85,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/All.Quiet.on.the.Western.Front.1930_201605": {
+  "h": 720,
+  "dur": 8005.1,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "agent.oller@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/jazzsinger_Title_1": {
+  "h": 1080,
+  "dur": 5297.1,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "sh826826@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/underworld_1927": {
+  "h": 446,
+  "dur": 4888.88,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/LAgeDOr": {
+  "h": 480,
+  "dur": 3741.0,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "piergiorgiomariniello.com@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/morocco-30-1538596735589": {
+  "h": 720,
+  "dur": 5537.26,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "elisacervv@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:その夜の妻_(1930).webm": {
+  "h": 540,
+  "w": 720,
+  "dur": 3906.5,
+  "size": 3666648940,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:落第はしたけれど_(1930).webm": {
+  "h": 572,
+  "w": 744,
+  "dur": 3693.84,
+  "size": 1154280442,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/theblueangel1930": {
+  "h": 480,
+  "dur": 6012.93,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jake@archive.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Little_Caesar_(1931)_-_Trailer.webm": {
+  "h": 438,
+  "w": 580,
+  "dur": 128.16,
+  "size": 17928432,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Little_Caesar_(1931).webm": {
+  "h": 1080,
+  "w": 1426,
+  "dur": 4705.942,
+  "size": 5278282362,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Big_Trail_(1930).webm": {
+  "h": 920,
+  "w": 1920,
+  "dur": 7001.821,
+  "size": 5244392517,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/that-nights-wife": {
+  "h": 1080,
+  "dur": 3932.99,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Big_Trail_(1930,_fullscreen_version).webm": {
+  "h": 1080,
+  "w": 1300,
+  "dur": 6498.951,
+  "size": 2703225965,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Animal_Crackers_(1930).webm": {
+  "h": 1080,
+  "w": 1456,
+  "dur": 5894.628,
+  "size": 5314128842,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Hell's_Angels_(1930).webm": {
+  "h": 2160,
+  "w": 3328,
+  "dur": 7866.16,
+  "size": 5258310644,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Monte_Carlo_(1930).webm": {
+  "h": 1080,
+  "w": 1310,
+  "dur": 5382.281,
+  "size": 5275005726,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Dawn_Patrol_(1930).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 6469.328,
+  "size": 5216462797,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/walk-cheerfully": {
+  "h": 1080,
+  "dur": 5763.48,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/PhantasmagoriaTheater-MFritzLang1931574": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/hells-angels_1930": {
+  "h": 480,
+  "dur": 7915.04,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "arkiver@archive.org",
+  "ok": true
+ },
+ "https://archive.org/details/M1931_412": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/1931thepublicenemyelenemigopublicowilliama.wellmanvose": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Dracula_trailer_(1931).webm": {
+  "h": 466,
+  "w": 632,
+  "dur": 109.876,
+  "size": 15052446,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Cimarron_(1931).webm": {
+  "h": 1080,
+  "w": 1296,
+  "dur": 7414.49,
+  "size": 5280492991,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/tokyo-chorus": {
+  "h": 1080,
+  "dur": 5434.41,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/dishonored_202108": {
+  "h": 1080,
+  "dur": 5500.88,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Criminal_Code_(1930).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 5784.795,
+  "size": 5241840168,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheSkinGameUk": {
+  "h": 536,
+  "dur": 4724.12,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_picfixer",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bobmeyer104@earthlink.net",
+  "ok": true
+ },
+ "https://archive.org/details/der-blaue-engel-1930": {
+  "h": 720,
+  "dur": 6433.11,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cineartspe@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/RichAndStrange_923": {
+  "h": 536,
+  "dur": 4997.53,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_picfixer",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bobmeyer104@earthlink.net",
+  "ok": true
+ },
+ "https://archive.org/details/1931-the-criminal-code-el-codigo-criminal-howard-hawks-ve": {
+  "h": 360,
+  "dur": 5793.38,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/TabuAStoryOfTheSouthSeasf.w.Murnau": {
+  "h": 480,
+  "dur": 4866.07,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "eboensnes@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Svengali_(1931)_John_Barrymore.webm": {
+  "h": 352,
+  "w": 480,
+  "dur": 4868.366,
+  "size": 326417407,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/SvengaliJohnBarrymoreBKCap1931": {
+  "h": 480,
+  "dur": 4868.37,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "radiofreeperu@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Monkey_Businesstrailer_(1931).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 303.332,
+  "size": 27964143,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Svengali1931_201508": {
+  "h": 480,
+  "dur": 4868.37,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "thoseguysontheradio@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Grand_Hotel_(1932)_-_Trailer.webm": {
+  "h": 480,
+  "w": 654,
+  "dur": 144.011,
+  "size": 19710773,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Vampyr1932": {
+  "h": 480,
+  "dur": 4369.36,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "aronaamora@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/freaks-1932-colorized-movie-720p-hd": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/1931-the-criminal-code-el-codigo-criminal-howard-hawks-vo": {
+  "h": 480,
+  "dur": 5786.3,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Scarface_(1932)_trailer.webm": {
+  "h": 360,
+  "w": 464,
+  "dur": 158.18200000000002,
+  "size": 8780128,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/vampyr-alternate-english-intertiles": {
+  "h": 1080,
+  "dur": 4419.6,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/1932-scarface-scarface-el-terror-del-hampa-howard-hawks-vose": {
+  "h": 480,
+  "dur": 5619.0,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/scarface-1932_202109": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/scarface-1932-colorized-movie-720p-hd": {
+  "h": 720,
+  "dur": 4181.37,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "mnmlst2022@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/vampr-german-intertiles": {
+  "h": 1080,
+  "dur": 4419.6,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/wings.-1927.720p.-blu-ray.x-264.-yify": {
+  "h": 720,
+  "dur": 8657.73,
+  "by": "Internet Archive",
+  "col": [
+   "folksoundomy_movies_y2k",
+   "folksoundomy"
+  ],
+  "uploader": "ar_brasil@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/freaks-1932-tinted-color-720p-hd": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/shanghai-express": {
+  "h": 1080,
+  "dur": 4953.66,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/shanghai-express-32-1547330587237": {
+  "h": 720,
+  "dur": 4954.08,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "elisacervv@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1932iamafugitivefromachaingangsoyunfugitivomervynleroyvose": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/shanghai-express-1932-colorized-movie-720p-hd": {
+  "h": 720,
+  "dur": 4976.53,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "mnmlst2022@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/shanghai-express-1932-colorized": {
+  "h": 480,
+  "dur": 4915.37,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://archive.org/details/shanghai-express-1932-restored-720p-hd": {
+  "h": 576,
+  "dur": 4867.63,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "hdcontent2020@outlook.com",
+  "ok": true
+ },
+ "https://archive.org/details/trouble-in-paradise": {
+  "h": 480,
+  "dur": 4966.08,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "iasonaschatzidakis@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Horse_Feathers_trailer_(1932).webm": {
+  "h": 360,
+  "w": 466,
+  "dur": 72.986,
+  "size": 7231509,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Farewell_to_Arms_(1932).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 5329.048,
+  "size": 5297901511,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/AFarewllToArms720p1932": {
+  "h": 480,
+  "dur": 4700.01,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/output.lq_2": {
+  "h": 360,
+  "dur": 3640.03,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "filmcollectionlevelhindi@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/LoveMeTonightVOSERoubenMamoulian1932": {
+  "h": 384,
+  "dur": 5344.96,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "poverello@autistici.org",
+  "ok": true
+ },
+ "https://archive.org/details/farewell_to_arms_ipod": {
+  "h": 300,
+  "dur": 4703.36,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/farewell_to_arms": {
+  "h": 480,
+  "dur": 4703.38,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "skipe@mindspring.com",
+  "ok": true
+ },
+ "https://archive.org/details/blonde-venus-1932-remastered-720p": {
+  "h": 720,
+  "dur": 5657.96,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "elisacervv@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/me-and-my-gal-1932": {
+  "h": 1080,
+  "dur": 4793.92,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "benpont@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_(1932).webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 3753.904,
+  "size": 278421677,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheMostDangerousGame": {
+  "h": 480,
+  "dur": 3753.87,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:TheMostDangerousGame.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 3753.8307482993196,
+  "size": 260470160,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Duck_Soup_trailer_(1933).webm": {
+  "h": 360,
+  "w": 478,
+  "dur": 99.709,
+  "size": 8328028,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Duck_Soup_(1933)_Tràiler.ogv": {
+  "h": 360,
+  "w": 480,
+  "dur": 100.0,
+  "size": 17282036,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/invisible-man-1933": {
+  "h": 480,
+  "dur": 4292.64,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://archive.org/details/the-most-dangerous-game-1932": {
+  "h": 1056,
+  "dur": 3742.77,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cineartspe@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Dragnet_Girl_(1933)_by_Yasujirō_Ozu.webm": {
+  "h": 1080,
+  "w": 1436,
+  "dur": 6039.325,
+  "size": 1285847653,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/The_Most_Dangerous_Game_32": {
+  "h": 300,
+  "dur": 3753.69,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/dragnet-girl": {
+  "h": 1080,
+  "dur": 6008.72,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/AliceInWonderland1933": {
+  "h": 480,
+  "dur": 4543.8,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fercarreiro@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Japanese_Girls_at_the_Harbor_(1933)_by_Hiroshi_Shimizu.webm": {
+  "h": 1080,
+  "w": 1398,
+  "dur": 4310.4310000000005,
+  "size": 1350149620,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/design-for-living-1933": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:1933_Окраина.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 5502.017,
+  "size": 621418254,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/passing-fancy": {
+  "h": 1080,
+  "dur": 6025.0,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Dancing_Girl_of_Izu_(1933)_by_Gosho_Heinosuke.webm": {
+  "h": 480,
+  "w": 636,
+  "dur": 5561.514,
+  "size": 192995929,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:It_Happened_One_Night_(1934)_-_Trailer.webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 82.916,
+  "size": 11501204,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ThePrivateLifeofHenryVIII.": {
+  "h": 576,
+  "dur": 5410.28,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/horse-ed": {
+  "h": 720,
+  "dur": 6316.99,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bl.a.k.c.a.k.e.s@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1933heroesforsalegloriayhambrewilliamwellman": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_(1934)_by_John_Cromwell.webm": {
+  "h": 1072,
+  "w": 1424,
+  "dur": 4988.168,
+  "size": 4843867544,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ThePrivateLifeOfHenryViii1933": {
+  "h": 480,
+  "dur": 5399.95,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ephill@comcast.net",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:216_Kleopatra_3D.gif": {
+  "h": 160,
+  "w": 160,
+  "dur": null,
+  "size": 39394,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ohb4354351": {
+  "h": 360,
+  "dur": 4921.45,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/JudgePriest1934": {
+  "h": 480,
+  "dur": 4830.53,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ephill@comcast.net",
+  "ok": true
+ },
+ "https://archive.org/details/Judge_Priest": {
+  "h": 576,
+  "dur": 4830.73,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/Waltzes_from_Vienna": {
+  "h": 432,
+  "dur": 4605.03,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bill.barstad@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/the-devil-is-a-woman": {
+  "h": 1080,
+  "dur": 4791.47,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/humanbondage": {
+  "h": 576,
+  "dur": 4958.02,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/o-homem-que-sabia-demais-1934": {
+  "h": 1080,
+  "dur": 4551.72,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "adrianeestella@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Goddess_神女_(1934)_.webm": {
+  "h": 360,
+  "w": 501,
+  "dur": 4393.389,
+  "size": 190514220,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheGoddess_280": {
+  "h": 304,
+  "dur": 4366.79,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/asa-the-scarlet-empress-1934-a-film-directed-by-josef-von-sternberg-with-marlene": {
+  "h": 720,
+  "dur": 6301.76,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "elisacervv@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Bride_of_Frankenstein_trailer_(1935).webm": {
+  "h": 360,
+  "w": 468,
+  "dur": 89.025,
+  "size": 5054084,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Tsuma_Yo_Bara_No_Yo_Ni_-_Wife!_Be_Like_a_Rose!_(1935)_by_Mikio_Naruse.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 4433.4800000000005,
+  "size": 959470247,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-scarlet-empress": {
+  "h": 1080,
+  "dur": 6301.31,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/bride-of-frankenstein-1935-colorized-movie-720p-hd_202303": {
+  "h": 720,
+  "dur": 4588.33,
+  "by": "Internet Archive",
+  "col": [
+   "film_scifi",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "mnmlst2022@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/thegoddess": {
+  "h": 480,
+  "dur": 4366.76,
+  "by": "Internet Archive",
+  "col": [
+   "silent_films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "j_rutsch@YAHOO.COM",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:1936_У_самого_синего_моря.webm": {
+  "h": 480,
+  "w": 630,
+  "dur": 4111.467,
+  "size": 589608935,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TriumphOfTheWilltriumphDesWillen": {
+  "h": 360,
+  "dur": 6266.96,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "alseye@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/TriumphOfTheWillgermanTriumphDesWillens": {
+  "h": 480,
+  "dur": 6266.96,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "moosje@moosje.net",
+  "ok": true
+ },
+ "https://archive.org/details/1935-Triumph-des-Willens": {
+  "h": 576,
+  "dur": 6267.44,
+  "by": "Internet Archive",
+  "col": [
+   "mid-century-german-film",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "andreas_andresen60@yahoo.de",
+  "ok": true
+ },
+ "https://archive.org/details/mad-love-leg-pt": {
+  "h": 466,
+  "dur": 4080.09,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jornalivros@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Modern_Times_trailer_(1936).webm": {
+  "h": 360,
+  "w": 472,
+  "dur": 121.548,
+  "size": 10916363,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/mayerling_202103": {
+  "h": 1080,
+  "dur": 5645.03,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Sisters_of_the_Gion_(1936)_by_Kenji_Mizoguchi.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 4170.2480000000005,
+  "size": 1742081663,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1935-Triumph-des-Willens-Das-Dokument-vom-Reichsparteitag-1934": {
+  "h": 576,
+  "dur": 6267.44,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "christian_hansen_89@yahoo.de",
+  "ok": true
+ },
+ "https://archive.org/details/sisters-of-the-gion": {
+  "h": 1080,
+  "dur": 4206.53,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Mr._Thank_You_(1936)_by_Hiroshi_Shimizu.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 4566.528,
+  "size": 1430319110,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Sabotage_1936": {
+  "h": 480,
+  "dur": 4555.28,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bill.barstad@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Osaka_Elegy_(1936)_by_Kenji_Mizoguchi.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 4296.37,
+  "size": 1920204285,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Devil-Doll_trailer_(1936).webm": {
+  "h": 360,
+  "w": 536,
+  "dur": 113.424,
+  "size": 11227563,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Hitchcock_Secret_Agent": {
+  "h": 480,
+  "dur": 5155.19,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "billbarstad@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1936furyfuriafritzlangvose": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Things_To_Come.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 5571.28,
+  "size": 446022362,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/osaka-elegy": {
+  "h": 1080,
+  "dur": 4331.6,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/ThingsToCome_835": {
+  "h": 480,
+  "dur": 5571.28,
+  "by": "Internet Archive",
+  "col": [
+   "film_scifi",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "moviepowder@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/things_to_come_ipod": {
+  "h": 480,
+  "dur": 5687.75,
+  "by": "Internet Archive",
+  "col": [
+   "film_scifi",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/ThePlainsman": {
+  "h": 512,
+  "dur": 6519.04,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "deacon922us@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/things_to_come_ipod_version": {
+  "h": 300,
+  "dur": 5571.32,
+  "by": "Internet Archive",
+  "col": [
+   "film_scifi",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/MyManGodfrey": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/my-man-godfrey-1936-comedy-classic-tcc-colourized-film-tcm": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/ClaCinOnl_ThingsToCome": {
+  "h": 480,
+  "dur": 5571.32,
+  "by": "Internet Archive",
+  "col": [
+   "film_scifi",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "classiccinemaonline.com@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/MyManGodfrey1936": {
+  "h": 480,
+  "dur": 5687.12,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ephill@comcast.net",
+  "ok": true
+ },
+ "https://archive.org/details/my_man_godfrey": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Snow_White_and_the_Seven_Dwarfs_(Original_Theatrical_Trailer_1)_1937_(La_Blancaneu).ogv": {
+  "h": 360,
+  "w": 470,
+  "dur": 96.62576687116564,
+  "size": 11287792,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Snow_White_and_the_Seven_Dwarfs_(Original_Theatrical_Trailer_2)_1937_(La_Blancaneu).ogv": {
+  "h": 360,
+  "w": 470,
+  "dur": 29.568637909193946,
+  "size": 4363223,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Humanity_and_Paper_Balloons_(1937)_by_Sadao_Yamanaka.webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 5152.588,
+  "size": 1507985732,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1937-young-and-innocent-the-girl-was-young-inocencia-y-juventud-alfred-hitchcock-ve": {
+  "h": 480,
+  "dur": 4939.17,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/1937-you-only-live-once-solo-se-vive-una-vez-fritz-lang-vose": {
+  "h": 480,
+  "dur": 4947.4,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/1937-young-and-innocent-the-girl-was-young-inocencia-y-juventud-alfred-hitchcock-vos": {
+  "h": 720,
+  "dur": 4976.04,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/YoungandInnocentTheGirlWasYoung": {
+  "h": 480,
+  "dur": 4925.29,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Star_Is_Born_(1937).webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 6661.0160000000005,
+  "size": 4751208633,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Day_at_the_Races_trailer_(1937).webm": {
+  "h": 360,
+  "w": 464,
+  "dur": 171.08,
+  "size": 18520691,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/YoungAndInnoncent4558": {
+  "h": 360,
+  "dur": 4925.37,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/AStarIsBorn": {
+  "h": 480,
+  "dur": 6653.12,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/AStarIsBorn1937FullHDMovie": {
+  "h": 720,
+  "dur": 6658.02,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "rcslone5@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Make_Way_For_Tomorrow_(1937)_-_Trailer.webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 93.605,
+  "size": 23459124,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Kirmes_in_Nettersheim._Teil_5-_Alte_Tänze._Der_Lancier._Fünf_Aventures.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 794.208,
+  "size": 675181213,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Masseurs_and_a_Woman_(1938)_by_Hiroshi_Shimizu.webm": {
+  "h": 1072,
+  "w": 1456,
+  "dur": 3987.741,
+  "size": 1814081236,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-lady-vanishes-1938": {
+  "h": 1080,
+  "dur": 5781.25,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cineartspe@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Adventures_of_Robin_Hood_(1938)_-_Re-Release_Trailer.webm": {
+  "h": 480,
+  "w": 654,
+  "dur": 106.974,
+  "size": 14783747,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:1938._Александр_Невский.webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 6462.32,
+  "size": 1388291075,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/alexander-nevsky-1938": {
+  "h": 536,
+  "dur": 6465.07,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cineartspe@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Mr._Smith_Goes_to_Washington_trailer_(1939).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 102.936,
+  "size": 41733438,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/stagecoach-colorized": {
+  "h": 466,
+  "dur": 5383.64,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://archive.org/details/Pygmalion": {
+  "h": 576,
+  "dur": 5703.67,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/FireOverEnglandVideoQualityUpgrade": {
+  "h": 540,
+  "dur": 5343.01,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_picfixer",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bobmeyer104@earthlink.net",
+  "ok": true
+ },
+ "https://archive.org/details/MrSmithGoesToWashington1939480x360": {
+  "h": 360,
+  "dur": 7487.0,
+  "by": "Internet Archive",
+  "col": [
+   "bell_politics-government",
+   "bell"
+  ],
+  "uploader": "richard.rowe@ole.org",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Ninotchka_trailer_(1939).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 136.96,
+  "size": 11689517,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Story_of_the_Last_Chrysanthemum_(1939)_by_Kenji_Mizoguchi.webm": {
+  "h": 1072,
+  "w": 1472,
+  "dur": 8630.684,
+  "size": 3845130335,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Love_Affair_(1939)_by_Leo_McCarey.webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 5268.508,
+  "size": 3217323460,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/ninotchka-1939-restored-movie-720p-hd": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/ninotchka-1939-3e-3-msf-6-islk": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/LoveAffair": {
+  "h": 576,
+  "dur": 5210.38,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939)_full.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 5566.066066066066,
+  "size": 400238298,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Little_Princess_(1939).webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 5569.261,
+  "size": 874999766,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheLittlePrincess1939": {
+  "h": 480,
+  "dur": 5580.07,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "larry.michahellis@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_(1939)_by_William_Dieterle,_trailer.webm": {
+  "h": 1080,
+  "w": 1920,
+  "dur": 108.60900000000001,
+  "size": 28263331,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/little_princess": {
+  "h": 480,
+  "dur": 5566.08,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "skipe@mindspring.com",
+  "ok": true
+ },
+ "https://archive.org/details/the-story-of-the-last-chrysaanthemum": {
+  "h": 1080,
+  "dur": 8630.34,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/little_princess_ipod": {
+  "h": 300,
+  "dur": 5566.06,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/Jamaica_Inn": {
+  "h": 480,
+  "dur": 5929.0,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "billbarstad@hotmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Pinocchio_1940_Theatrical_Trailer.webm": {
+  "h": 480,
+  "w": 644,
+  "dur": 112.412,
+  "size": 14700846,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:At_the_Circus_trailer_(1939).webm": {
+  "h": 360,
+  "w": 468,
+  "dur": 186.56,
+  "size": 15650570,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Fantasia_(1940)_-_35mm_trailer.webm": {
+  "h": 1080,
+  "w": 1452,
+  "dur": 128.00300000000001,
+  "size": 82794811,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/gunga-din-colorized": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Great_Dictator_trailer_(1940).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 121.519,
+  "size": 50054949,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Rebecca_(1940)_-_Trailer.webm": {
+  "h": 438,
+  "w": 592,
+  "dur": 142.142,
+  "size": 19577020,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/OGrandeDitadorTheGreatDictatorCharlieChaplin1940": {
+  "h": 360,
+  "dur": 7500.93,
+  "by": "Internet Archive",
+  "col": [
+   "opensource_movies",
+   "community"
+  ],
+  "uploader": "keshavan1988@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1940rebecaalfredhitchcock": {
+  "h": 528,
+  "dur": 7841.84,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "socioculturalproject@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Grapes_of_Wrath_(1940)_-_Trailer.webm": {
+  "h": 476,
+  "w": 652,
+  "dur": 143.143,
+  "size": 20043289,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/RebeccaClassic4050": {
+  "h": 360,
+  "dur": 7507.41,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/rebecca-1940-film-noir-thirller-hitchcock": {
+  "h": 360,
+  "dur": 7841.91,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "dananddoreen@sasktel.net",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940).webm": {
+  "h": 2160,
+  "w": 2960,
+  "dur": 5517.528,
+  "size": 5363652555,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-grapes-of-wrath-1940": {
+  "h": 1072,
+  "dur": 7784.82,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "kingsaniddha@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940,_SDR).webm": {
+  "h": 2160,
+  "w": 2960,
+  "dur": 5517.528,
+  "size": 5356668283,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/waterloo-bridge-1940_202108": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/GirlFriday": {
+  "h": 360,
+  "dur": 3868.35,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/HisGirlFriday": {
+  "h": 512,
+  "dur": 5291.96,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "moviepowder@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/HisGirlFriday-1940": {
+  "h": 512,
+  "dur": 5291.92,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "alopia@ymail.com",
+  "ok": true
+ },
+ "https://archive.org/details/HisGirlFriday1940_201505": {
+  "h": 480,
+  "dur": 5517.51,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "chrsbrss@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/blonde-venus": {
+  "h": 1080,
+  "dur": 5657.54,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/his-girl-friday-colorized": {
+  "h": 480,
+  "dur": 5457.57,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Foreign_Correspondent_(1940)_-_Trailer.webm": {
+  "h": 1076,
+  "w": 1454,
+  "dur": 141.433,
+  "size": 61468586,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/his_girl_friday": {
+  "h": 480,
+  "dur": 5504.57,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "akb@indymedia.org",
+  "ok": true
+ },
+ "https://archive.org/details/HisGirlFriday1940": {
+  "h": 304,
+  "dur": 5553.82,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "humbleradio@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/NightTrainToMunich": {
+  "h": 480,
+  "dur": 5708.5,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fmastrop@juno.com",
+  "ok": true
+ },
+ "https://archive.org/details/gaslight-1940-restored-movie-720p-hd": {
+  "h": 720,
+  "dur": 5040.83,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "hdcontent2020@outlook.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Go_West_Trailer_(1940).webm": {
+  "h": 480,
+  "w": 638,
+  "dur": 149.686,
+  "size": 20848845,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/OurTown720p1940": {
+  "h": 480,
+  "dur": 5370.3,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/The_Hamilton_Woman": {
+  "h": 360,
+  "dur": 7161.48,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Second_Chorus_(1940).webm": {
+  "h": 1080,
+  "w": 1440,
+  "dur": 5015.308,
+  "size": 1836025537,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/night-train-to-munich-1940": {
+  "h": 480,
+  "dur": 5708.84,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://archive.org/details/night-train-to-munich": {
+  "h": 1080,
+  "dur": 5719.66,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/Our_Town": {
+  "h": 480,
+  "dur": 5219.83,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cbsolson@paulbunyan.net",
+  "ok": true
+ },
+ "https://archive.org/details/second_chorus": {
+  "h": 480,
+  "dur": 5017.61,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "skipe@mindspring.com",
+  "ok": true
+ },
+ "https://archive.org/details/second_chorus_1940": {
+  "h": 480,
+  "dur": 5017.58,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/mark-of-zorro-1940": {
+  "h": 480,
+  "dur": 5619.8,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Dumbo_(Original_Theatrical_Trailer)_1941.ogv": {
+  "h": 360,
+  "w": 480,
+  "dur": 79.9073537927041,
+  "size": 15514906,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Dumbo_trailer_(1941).webm": {
+  "h": 480,
+  "w": 640,
+  "dur": 132.132,
+  "size": 18673550,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Citizen_Kane_Trailer_(1940).webm": {
+  "h": 480,
+  "w": 654,
+  "dur": 225.292,
+  "size": 30729172,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Maltese_Falcon_trailer(1941).webm": {
+  "h": 360,
+  "w": 480,
+  "dur": 163.33,
+  "size": 20586051,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Meet_John_Doe_(1941)_by_Frank_Capra.webm": {
+  "h": 1080,
+  "w": 1484,
+  "dur": 7386.676,
+  "size": 2601506828,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1941suspicionsospechaalfredhitchcock": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/suspicion-1941": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/1941themaltesefalconelhalconmaltesjohnhuston": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/meet_john_doe": {
+  "h": 480,
+  "dur": 7371.24,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "skipe@mindspring.com",
+  "ok": true
+ },
+ "https://archive.org/details/meet_john_doe_ipod": {
+  "h": 480,
+  "dur": 3579139.41,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Sullivan's_Travels_(1941)_-_Trailer.webm": {
+  "h": 480,
+  "w": 632,
+  "dur": 109.276,
+  "size": 14674108,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_(1941)_by_Hiroshi_Shimizu.webm": {
+  "h": 1072,
+  "w": 1440,
+  "dur": 4243.789,
+  "size": 1958446668,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/high-sierra-1941_202108": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/lhomme-de-la-rue": {
+  "h": 720,
+  "dur": 7372.99,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "Tristand@zaclys.net",
+  "ok": true
+ },
+ "https://archive.org/details/wolf-man-1941": {
+  "h": 480,
+  "dur": 4180.76,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:That_Uncertain_Feeling_(1941).webm": {
+  "h": 540,
+  "w": 720,
+  "dur": 4982.128,
+  "size": 1092253253,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheInvisibleGhost": {
+  "h": 480,
+  "dur": 3770.59,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "archiverrichard-august@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/the_invisible_ghost_ipod": {
+  "h": 480,
+  "dur": 3770.57,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/mjd445878820": {
+  "h": 720,
+  "dur": 7355.01,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/InvisibleGhost1941": {
+  "h": 432,
+  "dur": 3928.82,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "steve@scalvert.wanadoo.co.uk",
+  "ok": true
+ },
+ "https://archive.org/details/ThatUncertainFeeling": {
+  "h": 540,
+  "dur": 4998.19,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Big_Store_trailer_(1941).webm": {
+  "h": 360,
+  "w": 640,
+  "dur": 216.816,
+  "size": 13887237,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/japoteurs": {
+  "h": 480,
+  "dur": 532.87,
+  "by": "Internet Archive",
+  "col": [
+   "more_animation",
+   "animationandcartoons"
+  ],
+  "uploader": "skipe@mindspring.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Casablanca_trailer_(1942).webm": {
+  "h": 442,
+  "w": 570,
+  "dur": 134.334,
+  "size": 18433942,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/LadiesInRetirement1941BwFilm13215": {
+  "h": 360,
+  "dur": 5535.06,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "dananddoreen@sasktel.net",
+  "ok": true
+ },
+ "https://archive.org/details/ladiesinretirement1941usafeaturingidalupinolouishaywardfilmnoirfullmovie": {
+  "h": 360,
+  "dur": 5535.13,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fattyflorence66@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Bambi_(Original_Theatrical_Trailer)_1942.ogv": {
+  "h": 360,
+  "w": 480,
+  "dur": 133.16090275749863,
+  "size": 18276242,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Shadow_of_a_Doubt_(1943)_-_Trailer.webm": {
+  "h": 462,
+  "w": 622,
+  "dur": 81.615,
+  "size": 11118529,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Saboteur_(1942)_-_Trailer.webm": {
+  "h": 466,
+  "w": 638,
+  "dur": 113.513,
+  "size": 15958308,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1943-shadow-of-a-doubt-la-sombra-de-una-duda-alfred-hitchcock-vose": {
+  "h": 480,
+  "dur": 6469.72,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/MarriedToAWitch": {
+  "h": 300,
+  "dur": 4392.71,
+  "by": "Internet Archive",
+  "col": [
+   "Comedy_Films",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/shadowofadoubt1943_202003": {
+  "h": 720,
+  "dur": 6469.59,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "nick@bigmushroom.co.uk",
+  "ok": true
+ },
+ "https://archive.org/details/1941-i-wake-up-screaming-quien-mato-a-vicky-h.-bruce-humberstone-vose": {
+  "h": 480,
+  "dur": 4931.01,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Magnificent_Ambersons_theatrical_trailer_(1942).webm": {
+  "h": 1080,
+  "w": 1432,
+  "dur": 125.417,
+  "size": 50108792,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/cat-people-1942-restored-720p-hd": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/this-gun-for-hire-1942": {
+  "h": 720,
+  "dur": 4861.21,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "susany426@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/cat-people": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/1942theglasskeylallavedecristalstuartheisler": {
+  "h": 544,
+  "dur": 4989.48,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "socioculturalproject@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1942thisgunforhirecontratadoparamatarfranktuttle": {
+  "h": 576,
+  "dur": 4681.12,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "socioculturalproject@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/the-glass-key-1942": {
+  "h": 720,
+  "dur": 5128.1,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "susany426@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/you-were-never-lovelier": {
+  "h": 480,
+  "dur": 5841.0,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "adrianeestella@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/sanshiro-sugata": {
+  "h": 1080,
+  "dur": 4729.09,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/this-gun-for-hire-colorized": {
+  "h": 480,
+  "dur": 4650.53,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Life_of_Matsu_the_Untamed_(Muhōmatsu_no_Isshō,_1943)_by_Hiroshi_Inagaki.webm": {
+  "h": 1078,
+  "w": 1440,
+  "dur": 4765.938,
+  "size": 1670719158,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/glass-key-1942": {
+  "h": 480,
+  "dur": 4889.8,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://archive.org/details/1943-hangmen-also-die-los-verdugos-tambien-mueren-fritz-lang-vose": {
+  "h": 480,
+  "dur": 8142.26,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/TheLeopardMan1943": {
+  "h": 300,
+  "dur": 3963.9,
+  "by": "Internet Archive",
+  "col": [
+   "SciFi_Horror",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/sahara-colorized": {
+  "h": 480,
+  "dur": 5879.79,
+  "by": "Internet Archive",
+  "col": [
+   "colorized-movies",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fergus@epguides.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Outlaw_(1943)_by_Howard_Hughes.webm": {
+  "h": 1072,
+  "w": 1424,
+  "dur": 6953.222,
+  "size": 3688931177,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Three_Caballeros_1945_Original_Theatrical_Trailer.ogv": {
+  "h": 360,
+  "w": 480,
+  "dur": 138.6463492063492,
+  "size": 25971587,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/the-leopard-man": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/1944-double-indemnity-billy-wilder-vose": {
+  "h": 720,
+  "dur": 6460.04,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/StormyWeatherUK": {
+  "h": 480,
+  "dur": 4325.93,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_picfixer",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "bobmeyer104@earthlink.net",
+  "ok": true
+ },
+ "https://archive.org/details/Double.Indemnity.1944.720p.BrRip.x265.HEVCBay.com.mkv": {
+  "h": 720,
+  "dur": 6462.23,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "turborg92@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/pacto-de-sangue_1944": {
+  "h": 1080,
+  "dur": 6462.06,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "adrianeestella@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Meet_Me_in_St._Louis_(1944)_trailer.ogv": {
+  "h": 300,
+  "w": 400,
+  "dur": 101.63496830163497,
+  "size": 7315350,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Laura_(1944)_-_Trailer.webm": {
+  "h": 720,
+  "w": 960,
+  "dur": 150.183,
+  "size": 39352559,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/TheSongOfBernadette1943": {
+  "h": 480,
+  "dur": 8994.58,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/1944-laura-otto-preminger-vose": {
+  "h": 720,
+  "dur": 5289.23,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/laura-1944-hd-gene-tierney-dana-andrews-clifton-webb-vincent-price": {
+  "h": 360,
+  "dur": 5289.34,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "thanoscopter8929@mail.com",
+  "ok": true
+ },
+ "https://archive.org/details/laura-1944_202112": {
+  "h": 320,
+  "dur": 5227.56,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "easyappsbrasil@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/laura-legendado-pt": {
+  "h": 360,
+  "dur": 5236.29,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "jornalivros@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/laura_202003": {
+  "h": 480,
+  "dur": 5227.49,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "nick@bigmushroom.co.uk",
+  "ok": true
+ },
+ "https://archive.org/details/laura-1944": {
+  "h": 1072,
+  "dur": 5289.28,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "cineartspe@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1944-the-woman-in-the-window-la-mujer-del-cuadro-fritz-lang": {
+  "h": 480,
+  "dur": 5715.17,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/laura-1944-de-otto-preminger-com-legendas-em-portugues": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/the-most-beautiful": {
+  "h": 1080,
+  "dur": 5118.21,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Going_My_Way_(1944)_trailer.webm": {
+  "h": 456,
+  "w": 600,
+  "dur": 135.342,
+  "size": 29123238,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Arsenic_and_Old_Lace_trailer_(1944).webm": {
+  "h": 354,
+  "w": 480,
+  "dur": 164.27100000000002,
+  "size": 12837661,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/Ministry_of_Fear_Original_Trailer": {
+  "h": 480,
+  "dur": 116.0,
+  "by": "Internet Archive",
+  "col": [
+   "movie_trailers_unsorted",
+   "movie_trailers",
+   "moviesandfilms"
+  ],
+  "uploader": "bill.barstad@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/thewomaninthewindow1944": {
+  "h": 360,
+  "dur": 5942.52,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "fattyflorence66@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1944-arsenic-and-old-lace-arsenico-por-compasion-frank-capra-vose": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:1944_Иван_Грозный.webm": {
+  "h": 480,
+  "w": 636,
+  "dur": 11078.421,
+  "size": 845569105,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/1944-arsenic-and-old-lace-este-mundo-e-um-hospicio-frank-capra-legendado": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/les-enfants-du-paradis-1945": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/IvanTheTerriblePartOne": {
+  "h": 720,
+  "dur": 5938.18,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "nosesilo1@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/sherlock-holmes-and-the-pearl-of-death": {
+  "h": 1080,
+  "dur": 3947.86,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/phantom-lady-1944": {
+  "h": 952,
+  "dur": 5216.11,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "primrosegreengrass@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Spellbound_(1945)_-_Trailer.webm": {
+  "h": 384,
+  "w": 518,
+  "dur": 125.82600000000001,
+  "size": 17090440,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/spellbound1945_202001": {
+  "h": 480,
+  "dur": 6668.8,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ffrinton674@Gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1945-the-lost-weekend-dias-sin-huella-billy-wilder-vose": {
+  "h": 480,
+  "dur": 6023.73,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/the-lost-weekend-1945": {
+  "h": 720,
+  "dur": 6045.01,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "nick@bigmushroom.co.uk",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:Detour_(1945)_by_Edgar_G._Ulmer.webm": {
+  "h": 1080,
+  "w": 1480,
+  "dur": 4079.4010000000003,
+  "size": 963475069,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/brief-encounter-1946": {
+  "h": 480,
+  "dur": 5182.29,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "docolax608@gruppies.com",
+  "ok": true
+ },
+ "https://archive.org/details/roma-cidade-aberta": {
+  "h": 1080,
+  "dur": 6205.04,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "adrianeestella@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Detour": {
+  "h": 480,
+  "dur": 4058.32,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/Detour_66": {
+  "h": 480,
+  "dur": 4058.42,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "moviepowder@hotmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/Detour_movie": {
+  "h": 480,
+  "dur": 4075.51,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "w_a_x_man@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/Detour-WeirdnessBadMovie": {
+  "h": 1080,
+  "dur": 7141.2,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "reallybadmovie@rocketmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/detour-1945-colorized-movie-720p-hd": {
+  "h": 720,
+  "dur": 4057.45,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "hdcontent2020@outlook.com",
+  "ok": true
+ },
+ "https://archive.org/details/detour-1945": {
+  "h": 480,
+  "dur": 4061.36,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "danilbruce@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/detour.-1945.1080p.-blu-ray.-remux.-avc.-lpcm.-1.0-fgt": {
+  "h": 1080,
+  "dur": 4145.23,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ifyoudieinthegameyoudieforreal@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/detour1945HD": {
+  "h": 1072,
+  "dur": 4145.24,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "odioalagenteblanca@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/attwn994545112": {
+  "h": 720,
+  "dur": 5819.41,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/detour_ipod": {
+  "h": 480,
+  "dur": 4058.32,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "scottsaunders@mac.com",
+  "ok": true
+ },
+ "https://archive.org/details/1945mildredpiercealmaensupliciom.curtiz": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/sanshiro-sugata-part-two": {
+  "h": 1080,
+  "dur": 4913.07,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/mildred-pierce-1945_202102": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/mildred-pierce-colorized": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/fallenangel1945_202002": {
+  "h": 720,
+  "dur": 5828.02,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "itcmpct@gmail.com",
+  "ok": true
+ },
+ "https://commons.wikimedia.org/wiki/File:The_Southerner_(1945)_by_Jean_Renoir.webm": {
+  "h": 1080,
+  "w": 1464,
+  "dur": 5551.125,
+  "size": 3618471452,
+  "by": "Wikimedia Commons",
+  "ok": true
+ },
+ "https://archive.org/details/KnowYourEnemyJapan": {
+  "h": 480,
+  "dur": 3768.46,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_picfixer",
+   "movie_trailers",
+   "moviesandfilms"
+  ],
+  "uploader": "bobmeyer104@earthlink.net",
+  "ok": true
+ },
+ "https://archive.org/details/TheSoutherner": {
+  "h": 480,
+  "dur": 5510.29,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "josef_schrantz@freenet.de",
+  "ok": true
+ },
+ "https://archive.org/details/1945-dillinger-dillinger-enemigo-publico-no-1-max-nosseck-vo": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/1945-the-body-snatcher-el-ladron-de-cadaveres-robert-wise-ve": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/que-el-cielo-la-juzgue-1946-vose": {
+  "h": 480,
+  "dur": 6607.0,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "1000pelisparaver@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1945-the-body-snatcher-el-ladron-de-cadaveres-robert-wise-vo": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/two-o-clock-courage-1945": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/2OclockCourage": {
+  "h": null,
+  "dur": null,
+  "by": "Internet Archive",
+  "col": [],
+  "uploader": "",
+  "ok": true
+ },
+ "https://archive.org/details/SevenVeils": {
+  "h": 360,
+  "dur": 5363.95,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "ralphs_romeo@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/1945thestrangeaffairofuncleharrypesadillarobertsiodmak": {
+  "h": 524,
+  "dur": 4815.89,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "socioculturalproject@gmail.com",
+  "ok": true
+ },
+ "https://archive.org/details/1945-my-name-is-julia-ross-mi-nombre-es-julia-ross-joseph-h.-lewis-vose": {
+  "h": 720,
+  "dur": 3903.02,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "danza.videos@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/1944-phantom-lady-la-dama-desconocida-robert-siodmak-vose": {
+  "h": 360,
+  "dur": 4989.06,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "derecho.noir@yandex.com",
+  "ok": true
+ },
+ "https://archive.org/details/le-corbeau": {
+  "h": 1080,
+  "dur": 5487.74,
+  "by": "Internet Archive",
+  "col": [
+   "feature_films_unsorted",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "tgauthiernc@yahoo.com",
+  "ok": true
+ },
+ "https://archive.org/details/leave-her-to-heaven-1945_202110": {
+  "h": 720,
+  "dur": 6600.37,
+  "by": "Internet Archive",
+  "col": [
+   "Film_Noir",
+   "feature_films",
+   "moviesandfilms"
+  ],
+  "uploader": "susany426@gmail.com",
+  "ok": true
  }
 }
