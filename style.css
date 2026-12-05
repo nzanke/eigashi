@@ -142,3 +142,10 @@ details > .meta { margin:2px 0 0 1em; font-size:12px; }
 .yt { width:17px; height:12px; vertical-align:-2px; margin-right:3px; color:inherit; }
 .si { width:14px; height:14px; vertical-align:-3px; margin-right:3px; }
 .lk .src { font-size:11px; font-weight:600; }
+.si { width:15px; height:15px; vertical-align:-3px; margin-right:4px; }
+.lk .cand { margin-right:5px; }
+details.vmore { margin:4px 0 0; }
+details.vmore > summary { font-size:12px; color:var(--muted); cursor:pointer; list-style:none; }
+details.vmore > summary::before { content:"＋ "; }
+details.vmore[open] > summary::before { content:"− "; }
+details.vmore > summary::-webkit-details-marker { display:none; }
