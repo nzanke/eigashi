@@ -35,8 +35,12 @@ for k, fid in enumerate(todo[:TEST] if TEST else todo):
     time.sleep(0.8)
     if not TEST and k % 100 == 0: print(k, "/", len(todo))
 if TEST:
-    b = get("https://filmarks.com/movies/34285/vod"); i = b.find("U-NEXT")
-    print("周辺:", re.sub(r"\s+", " ", b[max(0, i - 300):i + 900]) if i >= 0 else "U-NEXTなし")
+    for fid in ("34285", "1081"):
+        b = get(f"https://filmarks.com/movies/{fid}/vod")
+        b = b[b.find("</header>"):]
+        print(fid, "vodを含むclass:", sorted(set(re.findall(r'class="([^"]*vod[^"]*)"', b)))[:15])
+        for m in list(re.finditer("U-NEXT", b))[:3]:
+            print("  周辺:", re.sub(r"\s+", " ", b[max(0, m.start() - 250):m.start() + 450]))
 else:
     json.dump(out, open("data/unext.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("U-NEXTあり", sum(1 for v in out.values() if v), "/", len(out))
