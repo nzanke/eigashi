@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=16">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -22,7 +22,9 @@
   <symbol id="i-dir" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9l3-5 4 1-3 4M10 5l4 1-3 3M14 6l4 1-3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-yt" viewBox="0 0 28 20"><path fill-rule="evenodd" fill="currentColor" d="M5 0h18a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5zM11 5.5v9l7.5-4.5z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 28 20"><rect x="1" y="1" width="26" height="18" rx="5" fill="#fff" stroke="#e1251b" stroke-width="2"/><path d="M11.5 6v8l6.5-4z" fill="#fff" stroke="#e1251b" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wc" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3" fill="#fff" stroke="#3366cc" stroke-width="2"/><path d="M10 9v6l5-3z" fill="#fff" stroke="#3366cc" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ia" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5z" fill="#fff" stroke="#2f6b4f" stroke-width="2" stroke-linejoin="round"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8M3 20h18" fill="none" stroke="#2f6b4f" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 <div class="wrap">
   <div class="top">
@@ -89,7 +91,7 @@ function linksOf(f) {
   const n = (f.n || []).filter(x => !hide.has(x.u)).concat((e.ndl || []).map(x => ({ ...x, mine: true })));
   return { v, n, memo: e.memo || '', qt: e.quotes || [] };
 }
-const SRC = { commons: 'WC', ia: 'IA', yt: '<svg class="yt"><use href="#i-yt"/></svg>YouTube', loc: '議会図書館', bfi: 'BFI', eye: 'Eye', other: 'リンク' };
+const SRC = { commons: '<svg class="si"><use href="#i-wc"/></svg>Commons', ia: '<svg class="si"><use href="#i-ia"/></svg>Archive', yt: '<svg class="yt"><use href="#i-yt"/></svg>YouTube', loc: '議会図書館', bfi: 'BFI', eye: 'Eye', other: 'リンク' };
 function srcOf(u) {
   if (/wikimedia\.org/.test(u)) return 'commons'; if (/archive\.org/.test(u)) return 'ia'; if (/youtu/.test(u)) return 'yt';
   if (/loc\.gov/.test(u)) return 'loc'; if (/bfi\.org|player\.bfi/.test(u)) return 'bfi'; if (/eyefilm/.test(u)) return 'eye'; return 'other';
@@ -99,8 +101,8 @@ function card(f) {
   const { v, n, memo, qt } = linksOf(f);
   const q = encodeURIComponent(f.orig || f.en || f.title);
   const spec = x => [x.res ? x.res + 'p' : '', x.dur ? (x.dur >= 60 ? Math.round(x.dur / 60) + '分' : x.dur + '秒') : '', x.by && !/^(Wikimedia Commons|Internet Archive|YouTube)$/.test(x.by) ? x.by.slice(0, 18) : ''].filter(Boolean).join('・');
-  const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}${x.low && !x.hq ? ' low' : ''}" title="${x.part ? '上映時間に比べて短い（抜粋の可能性）' : ''}${x.dead ? '中身を確認できませんでした' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x.hq ? '★' : srcOf(x.u) === 'yt' ? '' : IC('play')}${x.cand ? '<small>候補</small>' : ''}<span class="src">${SRC[srcOf(x.u)]}</span>${spec(x) ? ' <small>' + esc(spec(x)) + '</small>' : ''}${x.part ? ' <small>抜粋?</small>' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="★の付け外し">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
-  const srch = `<a class="lk srch" href="https://archive.org/search?query=${q}&amp;and[]=mediatype%3A%22movies%22" target="_blank" rel="noopener"title="Internet Archiveで探す">${IC('search')}IA</a>`
+  const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}${x.low && !x.hq ? ' low' : ''}" title="${x.part ? '上映時間に比べて短い（抜粋の可能性）' : ''}${x.dead ? '中身を確認できませんでした' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x.hq ? '★' : ['yt', 'commons', 'ia'].includes(srcOf(x.u)) ? '' : IC('play')}${x.cand ? '<small>候補</small>' : ''}<span class="src">${SRC[srcOf(x.u)]}</span>${spec(x) ? ' <small>' + esc(spec(x)) + '</small>' : ''}${x.part ? ' <small>抜粋?</small>' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="★の付け外し">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
+  const srch = `<a class="lk srch" href="https://archive.org/search?query=${q}&amp;and[]=mediatype%3A%22movies%22" target="_blank" rel="noopener"title="Internet Archiveで探す">${IC('search')}<svg class="si"><use href="#i-ia"/></svg>Archive</a>`
              + `<a class="lk srch" href="https://www.youtube.com/results?search_query=${q}+${f.year}" target="_blank" rel="noopener"title="YouTubeを原題で探す">${IC('search')}<svg class="yt"><use href="#i-yt"/></svg>YouTube</a>`
              + (f.en && f.orig && f.en.toLowerCase() !== f.orig.toLowerCase() ? `<a class="lk srch" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.en)}+${f.year}" target="_blank" rel="noopener"title="YouTubeを英題で探す">${IC('search')}<svg class="yt"><use href="#i-yt"/></svg>YouTube（英題）</a>` : '');
   const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${x.h ? `<div class="hl">${esc(x.h)}</div>` : ''}${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';

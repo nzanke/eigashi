@@ -139,3 +139,6 @@ details > .meta { margin:2px 0 0 1em; font-size:12px; }
 .sl .mn { min-width:3.6em; justify-content:flex-end; }
 .yt { width:14px; height:10px; vertical-align:-1px; color:var(--muted); margin-right:3px; }
 .lk .src { letter-spacing:0; }
+.yt { width:17px; height:12px; vertical-align:-2px; margin-right:3px; color:inherit; }
+.si { width:14px; height:14px; vertical-align:-3px; margin-right:3px; }
+.lk .src { font-size:11px; font-weight:600; }
