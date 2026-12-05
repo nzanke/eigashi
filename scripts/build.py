@@ -6,6 +6,7 @@ src = list(csv.DictReader(open(f"{D}/films_src.csv", encoding="utf-8")))
 wd = json.load(open(f"{D}/wikidata.json", encoding="utf-8")) if os.path.exists(f"{D}/wikidata.json") else {}
 fo = {k: html.unescape(v) for k, v in json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")).items()} if os.path.exists(f"{D}/filmarks_orig.json") else {}
 Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
+YB = json.load(open(f"{D}/yt_best.json")) if os.path.exists(f"{D}/yt_best.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 UN = json.load(open(f"{D}/unext.json", encoding="utf-8")) if os.path.exists(f"{D}/unext.json") else {}
 TC = json.load(open(f"{D}/tab_checks.json", encoding="utf-8")) if os.path.exists(f"{D}/tab_checks.json") else {}
@@ -52,6 +53,11 @@ for f in src:
         if yi in YT_OK: q = {"ok": True, "h": YT_OK[yi]["h"], "dur": YT_OK[yi]["dur"], "by": (q.get("by") if q.get("ok") else "") or ""}
         if q.get("ok"): grade(x, q)
         else: x["score"] = -1; x["dead"] = bool(q and not q.get("ok"))
+    b = YB.get(f["fid"])
+    if b and b[0] not in YT_DEAD:
+        x = next((x for x in v if ytid(x["u"]) == b[0]), None)
+        if not x: x = {"u": "https://www.youtube.com/watch?v=" + b[0], "label": "YouTube"}; v.append(x)
+        x.pop("dead", None); grade(x, {"h": b[1], "dur": b[2], "by": x.get("by", "")})
     for c in (YC.get(f["fid"]) or {}).get("res", [])[:3]:
         u = "https://www.youtube.com/watch?v=" + c["id"]
         if any(x["u"] == u for x in v) or c["id"] in YT_DEAD: continue
