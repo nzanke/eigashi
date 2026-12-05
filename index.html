@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -27,6 +27,7 @@
   <div class="opts">
     <label><input type="checkbox" id="onlyV"> 動画リンクのある作品だけ</label>
     <label><input type="checkbox" id="onlyHQ"> ★の動画がある作品だけ</label>
+    <label><input type="checkbox" id="onlyUN"> U-NEXTにある作品だけ</label>
     <label><input type="checkbox" id="onlyN"> 本のリンク・引用のある作品だけ</label>
     <label>並び <select id="sort"><option value="year">製作年順</option><option value="mark">mark数順</option></select></label>
   </div>
@@ -88,7 +89,7 @@ function card(f) {
   const meta = [f.dir, f.country, f.min ? f.min + '分' : ''].filter(Boolean).map(esc).join('・');
   return `<li class="f" data-fid="${f.fid}"><div><span class="star s${STAR(f.mark)}">${'☆'.repeat(STAR(f.mark))}</span><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
     <div class="meta">${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
-    <div class="row"><span class="lb">動画</span>${vid}${srch}</div>
+    <div class="row"><span class="lb">動画</span>${f.un && f.un.url ? `<a class="lk un" href="${esc(f.un.url)}" target="_blank" rel="noopener">U-NEXT <small>${esc((f.un.types || []).join('・'))}</small></a>` : ''}${vid}${srch}</div>
     ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">本</span></div>${ndl}` : ''}
     ${qt.length ? `<div class="quotes">${qt.map((x, i) => `<blockquote class="qt"><div class="qb">${esc(x.text)}</div><div class="qc">${linkify(x.cite)}${ED_MODE() ? ` <button class="btn" data-qdel="${i}" style="padding:0 6px">×</button>` : ''}</div></blockquote>`).join('')}</div>` : ''}
     ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}
@@ -99,7 +100,7 @@ const linkify = t => esc(t).replace(/https?:\/\/[^\s<>()（）]+/g, u => `<a hre
 const ED_MODE = () => document.body.classList.contains('edit');
 
 function draw() {
-  const q = $('#q').value.trim().toLowerCase(), ov = $('#onlyV').checked, ohq = $('#onlyHQ').checked, on = $('#onlyN').checked;
+  const q = $('#q').value.trim().toLowerCase(), ov = $('#onlyV').checked, ohq = $('#onlyHQ').checked, oun = $('#onlyUN').checked, on = $('#onlyN').checked;
   let rows = FILMS.filter(f => {
     if (dec && String(Math.floor(f.year / 10) * 10) !== dec) return false;
     if (!starOn[STAR(f.mark)]) return false;
@@ -107,6 +108,7 @@ function draw() {
     const L = linksOf(f);
     if (ov && !L.v.length) return false;
     if (ohq && !L.v.some(x => x.hq)) return false;
+    if (oun && !(f.un && f.un.url)) return false;
     if (on && !L.n.length && !L.qt.length) return false;
     if (q && ![f.title, f.orig, f.en, f.dir, f.country, f.genre].join(' ').toLowerCase().includes(q)) return false;
     return true;
@@ -192,7 +194,7 @@ document.addEventListener('change', e => {
   else { const n = ndlFromUrl(val); if (!n) { alert('デジタルコレクションのURLとして読めませんでした'); return; } n.t = prompt('書名', '') || n.t; (e2.ndl = e2.ndl || []).push(n); }
   touch(fid);
 });
-['#q', '#onlyV', '#onlyHQ', '#onlyN', '#sort'].forEach(s => $(s).addEventListener('input', draw));
+['#q', '#onlyV', '#onlyHQ', '#onlyUN', '#onlyN', '#sort'].forEach(s => $(s).addEventListener('input', draw));
 $('#editBtn').onclick = () => { if (!token) { $('#tokIn').value = ''; $('#tokDlg').showModal(); } document.body.classList.toggle('edit'); $('#editBtn').classList.toggle('on', ED_MODE()); draw(); };
 $('#tokClose').onclick = () => $('#tokDlg').close();
 $('#tokClear').onclick = () => { token = ''; LS.set('eigashi-token', ''); $('#tokIn').value = ''; };

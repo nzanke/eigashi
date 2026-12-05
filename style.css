@@ -79,3 +79,5 @@ blockquote.qt { margin:6px 0; padding:6px 10px; border-left:3px solid var(--acce
 .qin { display:flex; flex-direction:column; gap:4px; width:100%; }
 .qin textarea { font:inherit; font-size:13px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); width:100%; }
 .qin .btn { align-self:flex-end; }
+.lk.un { border-color:#1f1f1f; font-weight:700; }
+@media (prefers-color-scheme: dark) { .lk.un { border-color:#ddd; } }

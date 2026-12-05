@@ -7,6 +7,7 @@ wd = json.load(open(f"{D}/wikidata.json", encoding="utf-8")) if os.path.exists(f
 fo = {k: html.unescape(v) for k, v in json.load(open(f"{D}/filmarks_orig.json", encoding="utf-8")).items()} if os.path.exists(f"{D}/filmarks_orig.json") else {}
 Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
+UN = json.load(open(f"{D}/unext.json", encoding="utf-8")) if os.path.exists(f"{D}/unext.json") else {}
 crit = json.load(open(f"{D}/ndl_critics.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl_critics.json") else {"films": {}, "books": {}}
 ACC = {"internet": "全員", "ooc": "送信"}
 
@@ -52,6 +53,6 @@ for f in src:
     en = w.get("en") or ""
     out.append({"fid": f["fid"], "year": int(f["year"]), "title": f["title"], "orig": orig or (en if en != f["title"] else ""),
                 "en": en, "dir": f["director"], "country": f["country"], "min": int(m.group()) if m else None,
-                "genre": f["genre"], "mark": int(float(f["mark"])), "score": f["score"], "qid": w.get("qid", ""), "v": v, "n": n})
+                "genre": f["genre"], "mark": int(float(f["mark"])), "score": f["score"], "qid": w.get("qid", ""), "v": v, "n": n, "un": UN.get(f["fid"]) or None})
 json.dump(out, open(f"{D}/films.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("作品", len(out), "動画あり", sum(1 for x in out if x["v"]), "本あり", sum(1 for x in out if x["n"]))
