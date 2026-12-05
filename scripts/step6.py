@@ -9,22 +9,20 @@ def get(u):
 
 def unext(fid):
     b = get(f"https://filmarks.com/movies/{fid}/vod")
-    i = b.find("U-NEXT")
-    if i < 0: return None
-    # U-NEXT の区画を切り出す（次の配信サービス名まで）
-    seg = b[i:i + 6000]
-    types = [t for t in ("見放題", "レンタル", "購入") if t in seg[:3000]]
-    sid = re.search(r"(SID\d{5,})", html.unescape(urllib.parse.unquote(seg)))
-    url = f"https://video.unext.jp/title/{sid.group(1)}" if sid else None
-    if not url:
-        m = re.search(r'href="([^"]*unext[^"]*)"', seg)
-        url = html.unescape(m.group(1)) if m else None
-    return {"types": types, "url": url}
+    rows = re.findall(r'<tr class="c-table__row">((?:(?!</tr>).)*?alt="U-NEXT"(?:(?!</tr>).)*?)</tr>', b, re.S)
+    if not rows: return None
+    res = {"types": [], "url": None}
+    for r in rows:
+        for t in ("見放題", "レンタル", "購入"):
+            if re.search(r'<td class="c-table__item">' + t, r) and t not in res["types"]: res["types"].append(t)
+        m = re.search(r"(SID\d{5,})", r)
+        if m and not res["url"]: res["url"] = f"https://video.unext.jp/title/{m.group(1)}"
+    return res
 
 films = list(csv.DictReader(open("data/films_src.csv", encoding="utf-8")))
 TEST = int(sys.argv[sys.argv.index("--test") + 1]) if "--test" in sys.argv else 0
 out = json.load(open("data/unext.json", encoding="utf-8")) if os.path.exists("data/unext.json") else {}
-todo = ["34285", "14661", "7743", "35598", "1081"] if TEST else [f["fid"] for f in films if f["fid"] not in out]
+todo = ["34285", "14661", "7743", "35598", "1081", "2381", "6075"] if TEST else [f["fid"] for f in films if f["fid"] not in out]
 for k, fid in enumerate(todo[:TEST] if TEST else todo):
     try:
         r = unext(fid)
@@ -35,12 +33,7 @@ for k, fid in enumerate(todo[:TEST] if TEST else todo):
     time.sleep(0.8)
     if not TEST and k % 100 == 0: print(k, "/", len(todo))
 if TEST:
-    for fid in ("34285", "1081"):
-        b = get(f"https://filmarks.com/movies/{fid}/vod")
-        b = b[b.find("</header>"):]
-        print(fid, "vodを含むclass:", sorted(set(re.findall(r'class="([^"]*vod[^"]*)"', b)))[:15])
-        for m in list(re.finditer("U-NEXT", b))[:3]:
-            print("  周辺:", re.sub(r"\s+", " ", b[max(0, m.start() - 250):m.start() + 450]))
+    pass
 else:
     json.dump(out, open("data/unext.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("U-NEXTあり", sum(1 for v in out.values() if v), "/", len(out))
