@@ -81,3 +81,12 @@ blockquote.qt { margin:6px 0; padding:6px 10px; border-left:3px solid var(--acce
 .qin .btn { align-self:flex-end; }
 .lk.un { border-color:#1f1f1f; font-weight:700; }
 @media (prefers-color-scheme: dark) { .lk.un { border-color:#ddd; } }
+.list li.f details > summary { list-style:none; cursor:pointer; }
+.list li.f details > summary::-webkit-details-marker { display:none; }
+.list li.f details > summary::before { content:"▸"; float:left; width:1em; color:var(--muted); font-size:12px; margin-top:3px; }
+.list li.f details[open] > summary::before { content:"▾"; }
+.list li.f details > summary > div { margin-left:1em; }
+.list li.f details > :not(summary) { margin-left:1em; }
+.bd b { font-size:10px; font-weight:700; padding:0 5px; margin-right:4px; border:1px solid var(--line); border-radius:3px; color:var(--muted); }
+.bd b.b-hq { color:var(--ok); border-color:var(--ok); }
+.bd b.b-un { color:var(--fg); border-color:var(--fg); }

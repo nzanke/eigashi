@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -31,7 +31,7 @@
     <label><input type="checkbox" id="onlyN"> 本のリンク・引用のある作品だけ</label>
     <label>並び <select id="sort"><option value="year">製作年順</option><option value="mark">mark数順</option></select></label>
   </div>
-  <div class="count" id="count"></div>
+  <div class="count"><span id="count"></span> <button class="btn" id="openAll">すべて開く</button> <button class="btn" id="closeAll">すべて閉じる</button></div>
   <ul class="list" id="list"></ul>
 
   <p class="foot">作品の一覧は Filmarks（2026年12月時点のmark数）、動画リンクは Wikidata（WikiFlix と同じ元データ）、本のリンクは国立国会図書館デジタルコレクションの全文検索から自動で集め、手で直しています。<br>
@@ -59,6 +59,7 @@ const LEN = f => f.min == null ? 'u' : f.min < 20 ? 's' : f.min < 60 ? 'm' : 'l'
 let lenOn = LS.get('eigashi-lens', { s: true, m: true, l: true, u: true });
 const STAR = m => m >= 1000 ? 3 : m >= 500 ? 2 : 1;
 let starOn = LS.get('eigashi-stars', { 3: true, 2: true, 1: true });
+const OPEN = new Set();
 let FILMS = [], ED = {}, edSha = null, token = LS.get('eigashi-token', ''), dec = '', dirty = false;
 const NDL_SHOW = 3;
 
@@ -87,14 +88,14 @@ function card(f) {
              + (f.en && f.orig && f.en.toLowerCase() !== f.orig.toLowerCase() ? `<a class="lk srch" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.en)}+${f.year}" target="_blank" rel="noopener">英題で探す</a>` : '');
   const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${x.h ? `<div class="hl">${esc(x.h)}</div>` : ''}${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';
   const meta = [f.dir, f.country, f.min ? f.min + '分' : ''].filter(Boolean).map(esc).join('・');
-  return `<li class="f" data-fid="${f.fid}"><div><span class="star s${STAR(f.mark)}">${'☆'.repeat(STAR(f.mark))}</span><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
-    <div class="meta">${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
-    <div class="row"><span class="lb">動画</span>${f.un && f.un.url ? `<a class="lk un" href="${esc(f.un.url)}" target="_blank" rel="noopener">U-NEXT <small>${esc((f.un.types || []).join('・'))}</small></a>` : ''}${vid}${srch}</div>
+  return `<li class="f" data-fid="${f.fid}"><details${OPEN.has(f.fid) || ED_MODE() ? ' open' : ''}><summary><div><span class="star s${STAR(f.mark)}">${'☆'.repeat(STAR(f.mark))}</span><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
+    <div class="meta"><span class="bd">${linksOf(f).v.some(x => x.hq) ? '<b class="b-hq">★</b>' : ''}${f.un && f.un.url ? '<b class="b-un">U-NEXT</b>' : ''}${n.length ? `<b>本${n.length}</b>` : ''}${qt.length ? `<b>引用${qt.length}</b>` : ''}</span>${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
+    </summary><div class="row"><span class="lb">動画</span>${f.un && f.un.url ? `<a class="lk un" href="${esc(f.un.url)}" target="_blank" rel="noopener">U-NEXT <small>${esc((f.un.types || []).join('・'))}</small></a>` : ''}${vid}${srch}</div>
     ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">本</span></div>${ndl}` : ''}
     ${qt.length ? `<div class="quotes">${qt.map((x, i) => `<blockquote class="qt"><div class="qb">${esc(x.text)}</div><div class="qc">${linkify(x.cite)}${ED_MODE() ? ` <button class="btn" data-qdel="${i}" style="padding:0 6px">×</button>` : ''}</div></blockquote>`).join('')}</div>` : ''}
     ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}
     <div class="add"><input type="url" placeholder="動画のURLを足す" data-addv="${f.fid}"><input type="url" placeholder="デジタルコレクションのURL（コマ単位も可）を足す" data-addn="${f.fid}"><input type="text" placeholder="メモ" data-memo="${f.fid}" value="${esc(memo)}">
-      <div class="qin"><textarea rows="2" placeholder="引用表記（デジタルコレクションの「引用」ボタンでコピーしたもの）" data-qcite="${f.fid}"></textarea><textarea rows="3" placeholder="本文" data-qtext="${f.fid}"></textarea><button class="btn p" data-qadd="${f.fid}">引用を追加</button></div></div></li>`;
+      <div class="qin"><textarea rows="2" placeholder="引用表記（デジタルコレクションの「引用」ボタンでコピーしたもの）" data-qcite="${f.fid}"></textarea><textarea rows="3" placeholder="本文" data-qtext="${f.fid}"></textarea><button class="btn p" data-qadd="${f.fid}">引用を追加</button></div></div></li></details></li>`;
 }
 const linkify = t => esc(t).replace(/https?:\/\/[^\s<>()（）]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
 const ED_MODE = () => document.body.classList.contains('edit');
@@ -196,6 +197,9 @@ document.addEventListener('change', e => {
 });
 ['#q', '#onlyV', '#onlyHQ', '#onlyUN', '#onlyN', '#sort'].forEach(s => $(s).addEventListener('input', draw));
 $('#editBtn').onclick = () => { if (!token) { $('#tokIn').value = ''; $('#tokDlg').showModal(); } document.body.classList.toggle('edit'); $('#editBtn').classList.toggle('on', ED_MODE()); draw(); };
+document.addEventListener('toggle', e => { const li = e.target.closest && e.target.closest('li.f'); if (!li) return; e.target.open ? OPEN.add(li.dataset.fid) : OPEN.delete(li.dataset.fid); }, true);
+$('#openAll').onclick = () => document.querySelectorAll('#list details').forEach(d => d.open = true);
+$('#closeAll').onclick = () => { OPEN.clear(); document.querySelectorAll('#list details').forEach(d => d.open = false); };
 $('#tokClose').onclick = () => $('#tokDlg').close();
 $('#tokClear').onclick = () => { token = ''; LS.set('eigashi-token', ''); $('#tokIn').value = ''; };
 $('#tokSave').onclick = () => { token = $('#tokIn').value.trim(); LS.set('eigashi-token', token); $('#tokDlg').close(); if (dirty) save(); else setSt(''); };
