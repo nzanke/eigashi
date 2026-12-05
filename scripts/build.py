@@ -8,6 +8,10 @@ fo = {k: html.unescape(v) for k, v in json.load(open(f"{D}/filmarks_orig.json", 
 Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 UN = json.load(open(f"{D}/unext.json", encoding="utf-8")) if os.path.exists(f"{D}/unext.json") else {}
+TC = json.load(open(f"{D}/tab_checks.json", encoding="utf-8")) if os.path.exists(f"{D}/tab_checks.json") else {}
+YT_OK, YT_DEAD, IA_DEAD = TC.get("yt_ok", {}), set(TC.get("yt_dead", [])), set(TC.get("ia_dead", []))
+def ytid(u):
+    m = re.search(r"v=([\w-]{11})", u); return m.group(1) if m else None
 crit = json.load(open(f"{D}/ndl_critics.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl_critics.json") else {"films": {}, "books": {}}
 ACC = {"internet": "全員", "ooc": "送信"}
 
@@ -32,13 +36,17 @@ for f in src:
         x["low"] = bool((h and h < 480) or (dur and rt and dur < 0.6 * rt))
         x["part"] = bool(dur and rt and dur < 0.6 * rt)
         x["score"] = (h or 0) + (0 if full else -2000)
+    v = [x for x in v if not (ytid(x["u"]) in YT_DEAD or any(("/details/" + d) in x["u"] for d in IA_DEAD))]
     for x in v:
         q = Q.get(x["u"], {})
+        yi = ytid(x["u"])
+        if yi in YT_OK: q = {"ok": True, "h": YT_OK[yi]["h"], "dur": YT_OK[yi]["dur"], "by": (q.get("by") if q.get("ok") else "") or ""}
         if q.get("ok"): grade(x, q)
         else: x["score"] = -1; x["dead"] = bool(q and not q.get("ok"))
     for c in (YC.get(f["fid"]) or {}).get("res", [])[:3]:
         u = "https://www.youtube.com/watch?v=" + c["id"]
-        if any(x["u"] == u for x in v): continue
+        if any(x["u"] == u for x in v) or c["id"] in YT_DEAD: continue
+        if c["id"] in YT_OK: c = {**c, "h": YT_OK[c["id"]]["h"], "dur": YT_OK[c["id"]]["dur"]}
         x = {"u": u, "label": "YouTube", "cand": True}
         grade(x, {"h": c.get("h"), "dur": c.get("dur"), "by": c.get("ch") or ""})
         v.append(x)
