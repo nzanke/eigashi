@@ -25,8 +25,11 @@ films = list(csv.DictReader(open("data/films_src.csv", encoding="utf-8")))
 wd = json.load(open("data/wikidata.json", encoding="utf-8"))
 
 # 1. Filmarks の原題（全作品。表示にも使う）
-orig = {}
-for f in films:
+import os, sys
+orig = json.load(open("data/filmarks_orig.json", encoding="utf-8")) if os.path.exists("data/filmarks_orig.json") else {}
+need = [f for f in films if f["fid"] not in orig]
+if "--only" in sys.argv: need = need[:int(sys.argv[sys.argv.index("--only") + 1])]
+for f in need:
     try:
         b = get(f"https://filmarks.com/movies/{f['fid']}")
         m = re.search(r'p-content-detail__original">([^<]+)<', b)
@@ -35,10 +38,10 @@ for f in films:
         print("Filmarks 取得失敗", f["fid"], e)
     time.sleep(0.7)
 json.dump(orig, open("data/filmarks_orig.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print("原題が取れた作品:", len(orig))
+print("原題が取れた作品:", sum(1 for f in need if f["fid"] in orig), "/", len(need))
 
 # 2. 未照合の作品を、原題（ラベル・別名・題名P1476）と日本語版Wikipediaの記事名で引く
-todo = [f for f in films if f["fid"] not in wd]
+todo = [f for f in films if f["fid"] not in wd and f["fid"] in {x["fid"] for x in need}]
 TAIL = """ OPTIONAL { ?item wdt:P577 ?d. BIND(YEAR(?d) AS ?y) }
   OPTIONAL { ?item rdfs:label ?ja FILTER(LANG(?ja)="ja") } OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en)="en") }
   OPTIONAL { ?item wdt:P1476 ?orig } OPTIONAL { ?item wdt:P10 ?commons } OPTIONAL { ?item wdt:P724 ?ia } OPTIONAL { ?item wdt:P1651 ?yt } }"""
@@ -90,5 +93,5 @@ for f in todo:
         wd[f["fid"]] = {"qid": e["qid"], "ja": e["ja"], "jw": "", "en": e["en"], "orig": e["orig"], "commons": sorted(e["commons"]),
                         "ia": sorted(e["ia"]), "yt": sorted(e["yt"]), "ambiguous": len({x["qid"] for x in hit}) > 1, "via": "orig"}
 json.dump(wd, open("data/wikidata.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(f"新たに照合: {new}、合計 {len(wd)} / {len(films)}、動画あり {sum(1 for e in wd.values() if e['commons'] or e['ia'] or e['yt'])}")
+print(f"原題で新たに照合: {new} / {len(todo)}、合計 {len(wd)} / {len(films)}、動画あり {sum(1 for e in wd.values() if e['commons'] or e['ia'] or e['yt'])}")
 runpy.run_path("scripts/build.py", run_name="__main__")

@@ -29,7 +29,13 @@ def variants(s):
         out.add(norm(m))
     return {v for v in out if len(v) >= 2}
 
-films = list(csv.DictReader(open("data/films_src.csv", encoding="utf-8")))
+import os, sys
+ALL = list(csv.DictReader(open("data/films_src.csv", encoding="utf-8")))
+OLD = json.load(open("data/wikidata.json", encoding="utf-8")) if os.path.exists("data/wikidata.json") else {}
+DONE = set(json.load(open("data/step2_done.json"))) if os.path.exists("data/step2_done.json") else set(OLD)
+films = [f for f in ALL if f["fid"] not in DONE]
+if "--only" in sys.argv: films = films[:int(sys.argv[sys.argv.index("--only") + 1])]
+print("照合する作品", len(films))
 
 # 作品名（日本語のラベル・別名・日本語版Wikipediaの記事名）を直接指定して引く
 names = {}
@@ -78,7 +84,7 @@ for e in cands.values():
     for n in e["names"]:
         index.setdefault(n, []).append(e)
 
-res, unmatched = {}, []
+res, unmatched = dict(OLD), []
 for f in films:
     y = int(f["year"]); hit = []
     for v in variants(f["title"]):
@@ -96,12 +102,9 @@ for f in films:
     else:
         unmatched.append(f"{f['year']} {f['title']} / {f['director']}")
 json.dump(res, open("data/wikidata.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump(sorted(DONE | {f["fid"] for f in films}), open("data/step2_done.json", "w"))
+new = [f for f in films if f["fid"] in res]
 open("data/wikidata_unmatched.txt", "w", encoding="utf-8").write("\n".join(unmatched))
 nv = sum(1 for e in res.values() if e["commons"] or e["ia"] or e["yt"])
-print(f"照合できた作品: {len(res)} / {len(films)}、うち動画リンクあり: {nv}、候補が複数: {sum(e['ambiguous'] for e in res.values())}")
+print(f"今回の照合: {len(new)} / {len(films)}、全体 {len(res)}、うち動画リンクあり: {nv}、候補が複数: {sum(e['ambiguous'] for e in res.values())}")
 
-# Filmarks の作品ページに原題の情報があるか
-b = get("https://filmarks.com/movies/59966")
-for pat in ["Pauvre", "Pierrot", "英題", "原題", "og:title"]:
-    i = b.find(pat)
-    print(pat, "->", re.sub(r"\s+", " ", b[max(0, i-150):i+250]) if i >= 0 else "なし")
