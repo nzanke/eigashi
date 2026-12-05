@@ -39,6 +39,7 @@
   </div>
   <div class="fpanel" id="fpanel" hidden>
     <div class="fsec"><div class="fh">年代</div><div class="chips" id="decades"></div></div>
+    <div class="fsec"><div class="fh">国（複数選べます）</div><div class="chips" id="countries"></div></div>
     <div class="fsec"><div class="fh">重要度（mark数）</div><div class="chips" id="stars"></div></div>
     <div class="fsec"><div class="fh">長さ</div><div class="chips" id="lens"></div></div>
     <div class="fsec"><div class="fh">条件</div><div class="chips">
@@ -75,6 +76,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
              set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const LEN = f => f.min == null ? 'u' : f.min < 20 ? 's' : f.min < 60 ? 'm' : 'l';
+let cOn = new Set(LS.get('eigashi-countries', []));
 let lenOn = LS.get('eigashi-lens', { s: true, m: true, l: true, u: true });
 const STAR = m => m >= 1000 ? 3 : m >= 500 ? 2 : 1;
 let starOn = LS.get('eigashi-stars', { 3: true, 2: true, 1: true });
@@ -124,6 +126,7 @@ const ED_MODE = () => document.body.classList.contains('edit');
 function draw() {
   const q = $('#q').value.trim().toLowerCase(), ov = $('#onlyV').checked, ohq = $('#onlyHQ').checked, oun = $('#onlyUN').checked, on = $('#onlyN').checked;
   let rows = FILMS.filter(f => {
+    if (cOn.size && !(f.cs || []).some(c => cOn.has(c))) return false;
     if (dec && String(Math.floor(f.year / 10) * 10) !== dec) return false;
     if (!starOn[STAR(f.mark)]) return false;
     if (!lenOn[LEN(f)]) return false;
@@ -143,7 +146,7 @@ function draw() {
   $('#list').innerHTML = html || '<li class="empty">見つかりませんでした</li>';
 }
 function fCount() {
-  let n = 0; if (dec) n++; if ([3, 2, 1].some(k => !starOn[k])) n++; if (['s', 'm', 'l', 'u'].some(k => !lenOn[k])) n++;
+  let n = 0; if (dec) n++; if (cOn.size) n++; if ([3, 2, 1].some(k => !starOn[k])) n++; if (['s', 'm', 'l', 'u'].some(k => !lenOn[k])) n++;
   ['#onlyV', '#onlyHQ', '#onlyUN', '#onlyN'].forEach(id => { if ($(id).checked) n++; });
   $('#fcount').hidden = !n; $('#fcount').textContent = n;
 }
@@ -156,6 +159,10 @@ function drawLens() {
   const c = { s: 0, m: 0, l: 0, u: 0 }; FILMS.forEach(f => c[LEN(f)]++);
   const lab = { s: '短編（〜19分）', m: '中編（20〜59分）', l: '長編（60分〜）', u: '上映時間不明' };
   $('#lens').innerHTML = ['s', 'm', 'l', 'u'].filter(k => c[k]).map(k => `<button class="chip${lenOn[k] ? ' on' : ''}" data-len="${k}">${lab[k]}<small>${c[k]}</small></button>`).join('');
+}
+function drawCountries() {
+  const c = {}; FILMS.forEach(f => (f.cs || []).forEach(k => c[k] = (c[k] || 0) + 1));
+  $('#countries').innerHTML = `<button class="chip${cOn.size ? '' : ' on'}" data-cty="">すべて</button>` + Object.keys(c).sort((a, b) => c[b] - c[a]).map(k => `<button class="chip${cOn.has(k) ? ' on' : ''}" data-cty="${k}">${k}<small>${c[k]}</small></button>`).join('');
 }
 function drawDecades() {
   const c = {}; FILMS.forEach(f => { const d = Math.floor(f.year / 10) * 10; c[d] = (c[d] || 0) + 1; });
@@ -192,6 +199,7 @@ function ndlFromUrl(u) {
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.dec !== undefined) { dec = b.dataset.dec; drawDecades(); draw(); return; }
+  if (b.dataset.cty !== undefined) { const k = b.dataset.cty; if (!k) cOn.clear(); else cOn.has(k) ? cOn.delete(k) : cOn.add(k); LS.set('eigashi-countries', [...cOn]); drawCountries(); draw(); return; }
   if (b.dataset.len) { lenOn[b.dataset.len] = !lenOn[b.dataset.len]; LS.set('eigashi-lens', lenOn); drawLens(); draw(); return; }
   if (b.dataset.star) { starOn[b.dataset.star] = !starOn[b.dataset.star]; LS.set('eigashi-stars', starOn); drawStars(); draw(); return; }
   if (b.dataset.qadd) {
@@ -227,9 +235,9 @@ document.addEventListener('toggle', e => { const li = e.target.closest && e.targ
 const fp = $('#fpanel');
 $('#fbtn').onclick = e => { e.stopPropagation(); fp.hidden = !fp.hidden; $('#fbtn').setAttribute('aria-expanded', !fp.hidden); };
 $('#fclose').onclick = () => { fp.hidden = true; $('#fbtn').setAttribute('aria-expanded', false); };
-$('#freset').onclick = () => { dec = ''; starOn = { 3: true, 2: true, 1: true }; lenOn = { s: true, m: true, l: true, u: true }; LS.set('eigashi-stars', starOn); LS.set('eigashi-lens', lenOn); ['#onlyV', '#onlyHQ', '#onlyUN', '#onlyN'].forEach(id => $(id).checked = false); drawStars(); drawLens(); drawDecades(); draw(); };
+$('#freset').onclick = () => { dec = ''; cOn.clear(); LS.set('eigashi-countries', []); drawCountries(); starOn = { 3: true, 2: true, 1: true }; lenOn = { s: true, m: true, l: true, u: true }; LS.set('eigashi-stars', starOn); LS.set('eigashi-lens', lenOn); ['#onlyV', '#onlyHQ', '#onlyUN', '#onlyN'].forEach(id => $(id).checked = false); drawStars(); drawLens(); drawDecades(); draw(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') fp.hidden = true; });
-document.addEventListener('click', e => { if (!fp.hidden && !e.target.closest('#fpanel') && !e.target.closest('#fbtn')) fp.hidden = true; });
+document.addEventListener('click', e => { if (!e.target.isConnected) return; if (!fp.hidden && !e.target.closest('#fpanel') && !e.target.closest('#fbtn')) fp.hidden = true; });
 $('#openAll').onclick = () => document.querySelectorAll('#list details').forEach(d => d.open = true);
 $('#closeAll').onclick = () => { OPEN.clear(); document.querySelectorAll('#list details').forEach(d => d.open = false); };
 $('#tokClose').onclick = () => $('#tokDlg').close();
@@ -246,7 +254,7 @@ $('#tokSave').onclick = () => { token = $('#tokIn').value.trim(); LS.set('eigash
   ED = ed;
   const pend = LS.get('eigashi-pending', null);
   if (pend && token) { ED = pend; dirty = true; save(); }
-  drawStars(); drawLens(); drawDecades(); draw();
+  drawStars(); drawLens(); drawDecades(); drawCountries(); draw();
 })();
 </script>
 </body>

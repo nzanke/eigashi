@@ -12,6 +12,15 @@ TC = json.load(open(f"{D}/tab_checks.json", encoding="utf-8")) if os.path.exists
 YT_OK, YT_DEAD, IA_DEAD = TC.get("yt_ok", {}), set(TC.get("yt_dead", [])), set(TC.get("ia_dead", []))
 def ytid(u):
     m = re.search(r"v=([\w-]{11})", u); return m.group(1) if m else None
+CN = ["チェコスロバキア","オーストラリア","オーストリア","アメリカ","フランス","イギリス","ドイツ","ソ連","ロシア","イタリア","デンマーク","ポルトガル","ウクライナ","スウェーデン","オランダ","スペイン","中国","カナダ","日本","ベルギー","ハンガリー","ポーランド","メキシコ","インド","ノルウェー","フィンランド","スイス","ブラジル","アルゼンチン","香港","台湾","韓国","ギリシャ","トルコ","エジプト"]
+def splitc(c):
+    out, c = [], (c or "").replace("/", "").replace("、", "").strip()
+    while c:
+        for n in CN:
+            if c.startswith(n): out.append(n); c = c[len(n):]; break
+        else: out.append(c); break
+    if "ソ連" in out and "ロシア" in out: out.remove("ロシア")
+    return out
 crit = json.load(open(f"{D}/ndl_critics.json", encoding="utf-8")) if os.path.exists(f"{D}/ndl_critics.json") else {"films": {}, "books": {}}
 ACC = {"internet": "全員", "ooc": "送信"}
 
@@ -60,7 +69,7 @@ for f in src:
     orig = fo.get(f["fid"]) or w.get("orig") or ""
     en = w.get("en") or ""
     out.append({"fid": f["fid"], "year": int(f["year"]), "title": f["title"], "orig": orig or (en if en != f["title"] else ""),
-                "en": en, "dir": f["director"], "country": f["country"], "min": int(m.group()) if m else None,
+                "en": en, "dir": f["director"], "country": "・".join(splitc(f["country"])), "cs": splitc(f["country"]), "min": int(m.group()) if m else None,
                 "genre": f["genre"], "mark": int(float(f["mark"])), "score": f["score"], "qid": w.get("qid", ""), "v": v, "n": n, "un": UN.get(f["fid"]) or None})
 json.dump(out, open(f"{D}/films.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("作品", len(out), "動画あり", sum(1 for x in out if x["v"]), "本あり", sum(1 for x in out if x["n"]))
