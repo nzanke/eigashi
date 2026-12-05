@@ -9,29 +9,45 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap&text=%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%7C%7D~">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=10">
 <script data-goatcounter="https://nzanke.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z M4 21V5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-dir" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9l3-5 4 1-3 4M10 5l4 1-3 3M14 6l4 1-3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
 <div class="wrap">
   <div class="top">
     <h1>俺の映画史入門</h1>
     <div class="sp"><span class="st" id="st"></span><button class="btn" id="editBtn" title="編集モード">✎ 編集</button></div>
   </div>
-  <p class="lead">1945年までの映画のうち、Filmarksでmark数100以上の作品。動画は解像度と長さを調べ、720p以上で本編がまるごと入っていそうなものに★を付けて上に並べています（緑の枠）。灰色は低画質か、上映時間に比べて短く抜粋の可能性があるものです。本は淀川長治・佐藤忠男・蓮實重彦・双葉十三郎の著書で作品名が出てくるページ（国立国会図書館デジタルコレクションの該当コマ）です。</p>
+  <p class="lead">1945年までの映画（Filmarksでmark数100以上）。★は720p以上で本編がまるごと入っていそうな動画、灰色は低画質か抜粋の可能性があるもの。本は淀川長治・佐藤忠男・蓮實重彦・双葉十三郎の著書の該当ページです。</p>
 
-  <input type="search" id="q" placeholder="作品名・原題・監督・国で検索">
-  <div class="chips" id="decades"></div>
-  <div class="chips" id="stars"></div>
-  <div class="chips" id="lens"></div>
-  <div class="opts">
-    <label><input type="checkbox" id="onlyV"> 動画リンクのある作品だけ</label>
-    <label><input type="checkbox" id="onlyHQ"> ★の動画がある作品だけ</label>
-    <label><input type="checkbox" id="onlyUN"> U-NEXTにある作品だけ</label>
-    <label><input type="checkbox" id="onlyN"> 本のリンク・引用のある作品だけ</label>
-    <label>並び <select id="sort"><option value="year">製作年順</option><option value="mark">mark数順</option></select></label>
+  <div class="bar">
+    <div class="sbox"><svg class="ic"><use href="#i-search"/></svg><input type="search" id="q" placeholder="作品名・原題・監督・国で検索"></div>
+    <button class="fbtn" id="fbtn" aria-expanded="false"><svg class="ic"><use href="#i-filter"/></svg>絞り込み<span class="fcount" id="fcount" hidden></span></button>
   </div>
-  <div class="count"><span id="count"></span> <button class="btn" id="openAll">すべて開く</button> <button class="btn" id="closeAll">すべて閉じる</button></div>
+  <div class="fpanel" id="fpanel" hidden>
+    <div class="fsec"><div class="fh">年代</div><div class="chips" id="decades"></div></div>
+    <div class="fsec"><div class="fh">重要度（mark数）</div><div class="chips" id="stars"></div></div>
+    <div class="fsec"><div class="fh">長さ</div><div class="chips" id="lens"></div></div>
+    <div class="fsec"><div class="fh">条件</div><div class="chips">
+      <label class="tg"><input type="checkbox" id="onlyV"><span><svg class="ic"><use href="#i-play"/></svg>動画あり</span></label>
+      <label class="tg"><input type="checkbox" id="onlyHQ"><span>★ 高画質あり</span></label>
+      <label class="tg"><input type="checkbox" id="onlyUN"><span>U-NEXT</span></label>
+      <label class="tg"><input type="checkbox" id="onlyN"><span><svg class="ic"><use href="#i-book"/></svg>本・引用あり</span></label>
+    </div></div>
+    <div class="fsec"><div class="fh">並び</div><div class="chips"><select id="sort"><option value="year">製作年順</option><option value="mark">mark数順</option></select></div></div>
+    <div class="factions"><button class="btn" id="freset">条件をすべて外す</button><button class="btn p" id="fclose">閉じる</button></div>
+  </div>
+  <div class="count"><span id="count"></span><span class="sp2"></span><button class="btn ghost" id="openAll">すべて開く</button><button class="btn ghost" id="closeAll">すべて閉じる</button></div>
   <ul class="list" id="list"></ul>
 
   <p class="foot">作品の一覧は Filmarks（2026年12月時点のmark数）、動画リンクは Wikidata（WikiFlix と同じ元データ）、本のリンクは国立国会図書館デジタルコレクションの全文検索から自動で集め、手で直しています。<br>
@@ -72,7 +88,7 @@ function linksOf(f) {
   const n = (f.n || []).filter(x => !hide.has(x.u)).concat((e.ndl || []).map(x => ({ ...x, mine: true })));
   return { v, n, memo: e.memo || '', qt: e.quotes || [] };
 }
-const SRC = { commons: 'Commons', ia: 'Internet Archive', yt: 'YouTube', loc: '議会図書館', bfi: 'BFI', eye: 'Eye', other: 'リンク' };
+const SRC = { commons: 'WC', ia: 'IA', yt: 'YT', loc: '議会図書館', bfi: 'BFI', eye: 'Eye', other: 'リンク' };
 function srcOf(u) {
   if (/wikimedia\.org/.test(u)) return 'commons'; if (/archive\.org/.test(u)) return 'ia'; if (/youtu/.test(u)) return 'yt';
   if (/loc\.gov/.test(u)) return 'loc'; if (/bfi\.org|player\.bfi/.test(u)) return 'bfi'; if (/eyefilm/.test(u)) return 'eye'; return 'other';
@@ -82,22 +98,22 @@ function card(f) {
   const { v, n, memo, qt } = linksOf(f);
   const q = encodeURIComponent(f.orig || f.en || f.title);
   const spec = x => [x.res ? x.res + 'p' : '', x.dur ? (x.dur >= 60 ? Math.round(x.dur / 60) + '分' : x.dur + '秒') : '', x.by && !/^(Wikimedia Commons|Internet Archive|YouTube)$/.test(x.by) ? x.by.slice(0, 18) : ''].filter(Boolean).join('・');
-  const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}${x.low && !x.hq ? ' low' : ''}" title="${x.part ? '上映時間に比べて短い（抜粋の可能性）' : ''}${x.dead ? '中身を確認できませんでした' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x.hq ? '★ ' : ''}${x.cand ? '候補 ' : ''}${esc(x.label || SRC[srcOf(x.u)])}${spec(x) ? ' <small>' + esc(spec(x)) + '</small>' : ''}${x.part ? ' <small>抜粋?</small>' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="★の付け外し">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
-  const srch = `<a class="lk srch" href="https://archive.org/search?query=${q}&amp;and[]=mediatype%3A%22movies%22" target="_blank" rel="noopener">IAで探す</a>`
-             + `<a class="lk srch" href="https://www.youtube.com/results?search_query=${q}+${f.year}" target="_blank" rel="noopener">YouTubeで探す</a>`
-             + (f.en && f.orig && f.en.toLowerCase() !== f.orig.toLowerCase() ? `<a class="lk srch" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.en)}+${f.year}" target="_blank" rel="noopener">英題で探す</a>` : '');
+  const vid = v.map(x => `<span class="lk${x.hq ? ' hq' : ''}${x.low && !x.hq ? ' low' : ''}" title="${x.part ? '上映時間に比べて短い（抜粋の可能性）' : ''}${x.dead ? '中身を確認できませんでした' : ''}"><a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${x.hq ? '★' : IC('play')}${x.cand ? '<small>候補</small>' : ''}<span class="src">${SRC[srcOf(x.u)]}</span>${spec(x) ? ' <small>' + esc(spec(x)) + '</small>' : ''}${x.part ? ' <small>抜粋?</small>' : ''}</a><button class="s" data-hq="${esc(x.u)}" title="★の付け外し">★</button><button class="x" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" title="外す">×</button></span>`).join('');
+  const srch = `<a class="lk srch" href="https://archive.org/search?query=${q}&amp;and[]=mediatype%3A%22movies%22" target="_blank" rel="noopener"title="Internet Archiveで探す">${IC('search')}IA</a>`
+             + `<a class="lk srch" href="https://www.youtube.com/results?search_query=${q}+${f.year}" target="_blank" rel="noopener"title="YouTubeを原題で探す">${IC('search')}YT</a>`
+             + (f.en && f.orig && f.en.toLowerCase() !== f.orig.toLowerCase() ? `<a class="lk srch" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.en)}+${f.year}" target="_blank" rel="noopener"title="YouTubeを英題で探す">${IC('search')}YT英</a>` : '');
   const ndl = n.length ? `<ul class="ndl" data-fid="${f.fid}">${n.map((x, i) => `<li${i >= NDL_SHOW ? ' hidden' : ''}><a href="${esc(x.u)}" target="_blank" rel="noopener"><span class="kn">${x.koma ? x.koma + 'コマ' : '書籍'}</span>${esc(x.t)}</a><span class="sub">${esc([x.au, x.y].filter(Boolean).join('・'))}</span>${x.h ? `<div class="hl">${esc(x.h)}</div>` : ''}${ED_MODE() ? ` <button class="btn" data-del="${esc(x.u)}" data-mine="${x.mine ? 1 : ''}" style="padding:0 6px">×</button>` : ''}</li>`).join('')}${n.length > NDL_SHOW ? `<li><button class="more" data-more="${f.fid}">ほか${n.length - NDL_SHOW}件を表示</button></li>` : ''}</ul>` : '';
-  const meta = [f.dir, f.country, f.min ? f.min + '分' : ''].filter(Boolean).map(esc).join('・');
-  return `<li class="f" data-fid="${f.fid}"><details${OPEN.has(f.fid) || ED_MODE() ? ' open' : ''}><summary><div><span class="star s${STAR(f.mark)}">${'☆'.repeat(STAR(f.mark))}</span><span class="t">${esc(f.title)}</span>${f.orig ? `<span class="ot">${esc(f.orig)}</span>` : ''}</div>
-    <div class="meta"><span class="bd">${linksOf(f).v.some(x => x.hq) ? '<b class="b-hq">★</b>' : ''}${f.un && f.un.url ? '<b class="b-un">U-NEXT</b>' : ''}${n.length ? `<b>本${n.length}</b>` : ''}${qt.length ? `<b>引用${qt.length}</b>` : ''}</span>${meta}・<a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener">Filmarks</a>${f.qid ? `・<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener">Wikidata</a>` : ''}</div>
-    </summary><div class="row"><span class="lb">動画</span>${f.un && f.un.url ? `<a class="lk un" href="${esc(f.un.url)}" target="_blank" rel="noopener">U-NEXT <small>${esc((f.un.types || []).join('・'))}</small></a>` : ''}${vid}${srch}</div>
-    ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">本</span></div>${ndl}` : ''}
+  const badge = `<span class="bd">${v.some(x => x.hq) ? '<b class="b-hq" title="高画質の動画あり">★</b>' : ''}${f.un && f.un.url ? '<b class="b-un" title="U-NEXTで配信中">U</b>' : ''}${n.length ? `<b title="本のページ">${IC('book')}${n.length}</b>` : ''}${qt.length ? `<b title="引用">${IC('quote')}${qt.length}</b>` : ''}</span>`;
+  const meta = [f.dir ? IC('dir') + esc(f.dir.split('／').slice(0, 2).join('／')) : '', f.country ? IC('globe') + esc(f.country) : ''].filter(Boolean).map(x => `<span class="mi">${x}</span>`).join('');
+  return `<li class="f" data-fid="${f.fid}"><details${OPEN.has(f.fid) || ED_MODE() ? ' open' : ''}><summary><div class="sl"><span class="star s${STAR(f.mark)}">${'☆'.repeat(STAR(f.mark))}</span><span class="t">${esc(f.title)}</span>${badge}${f.min ? `<span class="mi mn">${IC('clock')}${f.min}分</span>` : ''}</div></summary>${f.orig ? `<div class="ot">${esc(f.orig)}</div>` : ''}<div class="meta">${meta}<span class="mi lnk"><a href="https://filmarks.com/movies/${f.fid}" target="_blank" rel="noopener" title="Filmarks">FM</a>${f.qid ? `<a href="https://www.wikidata.org/wiki/${f.qid}" target="_blank" rel="noopener" title="Wikidata">WD</a>` : ''}</span></div><div class="row">${f.un && f.un.url ? `<a class="lk un" href="${esc(f.un.url)}" target="_blank" rel="noopener">U-NEXT <small>${esc((f.un.types || []).join('・'))}</small></a>` : ''}${vid}${srch}</div>
+    ${ndl ? `<div class="row" style="margin-bottom:0"><span class="lb">${IC('book')}</span></div>${ndl}` : ''}
     ${qt.length ? `<div class="quotes">${qt.map((x, i) => `<blockquote class="qt"><div class="qb">${esc(x.text)}</div><div class="qc">${linkify(x.cite)}${ED_MODE() ? ` <button class="btn" data-qdel="${i}" style="padding:0 6px">×</button>` : ''}</div></blockquote>`).join('')}</div>` : ''}
     ${memo ? `<div class="memo">${esc(memo)}</div>` : ''}
     <div class="add"><input type="url" placeholder="動画のURLを足す" data-addv="${f.fid}"><input type="url" placeholder="デジタルコレクションのURL（コマ単位も可）を足す" data-addn="${f.fid}"><input type="text" placeholder="メモ" data-memo="${f.fid}" value="${esc(memo)}">
       <div class="qin"><textarea rows="2" placeholder="引用表記（デジタルコレクションの「引用」ボタンでコピーしたもの）" data-qcite="${f.fid}"></textarea><textarea rows="3" placeholder="本文" data-qtext="${f.fid}"></textarea><button class="btn p" data-qadd="${f.fid}">引用を追加</button></div></div></li></details></li>`;
 }
 const linkify = t => esc(t).replace(/https?:\/\/[^\s<>()（）]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const IC = n => `<svg class="ic"><use href="#i-${n}"/></svg>`;
 const ED_MODE = () => document.body.classList.contains('edit');
 
 function draw() {
@@ -116,20 +132,25 @@ function draw() {
   });
   const bym = $('#sort').value === 'mark';
   rows.sort((a, b) => bym ? b.mark - a.mark : a.year - b.year || b.mark - a.mark);
-  $('#count').textContent = `${rows.length}作品`;
+  $('#count').textContent = `${rows.length}作品`; fCount();
   let html = '', last = null;
   rows.forEach(f => { if (!bym && f.year !== last) { html += `<li class="yr">${f.year}年</li>`; last = f.year; } html += card(f); });
   $('#list').innerHTML = html || '<li class="empty">見つかりませんでした</li>';
 }
+function fCount() {
+  let n = 0; if (dec) n++; if ([3, 2, 1].some(k => !starOn[k])) n++; if (['s', 'm', 'l', 'u'].some(k => !lenOn[k])) n++;
+  ['#onlyV', '#onlyHQ', '#onlyUN', '#onlyN'].forEach(id => { if ($(id).checked) n++; });
+  $('#fcount').hidden = !n; $('#fcount').textContent = n;
+}
 function drawStars() {
   const c = { 3: 0, 2: 0, 1: 0 }; FILMS.forEach(f => c[STAR(f.mark)]++);
   const lab = { 3: '☆☆☆ 1000以上', 2: '☆☆ 500以上', 1: '☆ 500未満' };
-  $('#stars').innerHTML = '<span class="st" style="align-self:center">重要度（mark数）</span>' + [3, 2, 1].map(k => `<button class="chip${starOn[k] ? ' on' : ''}" data-star="${k}">${lab[k]}<small>${c[k]}</small></button>`).join('');
+  $('#stars').innerHTML = [3, 2, 1].map(k => `<button class="chip${starOn[k] ? ' on' : ''}" data-star="${k}">${lab[k]}<small>${c[k]}</small></button>`).join('');
 }
 function drawLens() {
   const c = { s: 0, m: 0, l: 0, u: 0 }; FILMS.forEach(f => c[LEN(f)]++);
   const lab = { s: '短編（〜19分）', m: '中編（20〜59分）', l: '長編（60分〜）', u: '上映時間不明' };
-  $('#lens').innerHTML = '<span class="st" style="align-self:center">長さ</span>' + ['s', 'm', 'l', 'u'].filter(k => c[k]).map(k => `<button class="chip${lenOn[k] ? ' on' : ''}" data-len="${k}">${lab[k]}<small>${c[k]}</small></button>`).join('');
+  $('#lens').innerHTML = ['s', 'm', 'l', 'u'].filter(k => c[k]).map(k => `<button class="chip${lenOn[k] ? ' on' : ''}" data-len="${k}">${lab[k]}<small>${c[k]}</small></button>`).join('');
 }
 function drawDecades() {
   const c = {}; FILMS.forEach(f => { const d = Math.floor(f.year / 10) * 10; c[d] = (c[d] || 0) + 1; });
@@ -198,6 +219,12 @@ document.addEventListener('change', e => {
 ['#q', '#onlyV', '#onlyHQ', '#onlyUN', '#onlyN', '#sort'].forEach(s => $(s).addEventListener('input', draw));
 $('#editBtn').onclick = () => { if (!token) { $('#tokIn').value = ''; $('#tokDlg').showModal(); } document.body.classList.toggle('edit'); $('#editBtn').classList.toggle('on', ED_MODE()); draw(); };
 document.addEventListener('toggle', e => { const li = e.target.closest && e.target.closest('li.f'); if (!li) return; e.target.open ? OPEN.add(li.dataset.fid) : OPEN.delete(li.dataset.fid); }, true);
+const fp = $('#fpanel');
+$('#fbtn').onclick = e => { e.stopPropagation(); fp.hidden = !fp.hidden; $('#fbtn').setAttribute('aria-expanded', !fp.hidden); };
+$('#fclose').onclick = () => { fp.hidden = true; $('#fbtn').setAttribute('aria-expanded', false); };
+$('#freset').onclick = () => { dec = ''; starOn = { 3: true, 2: true, 1: true }; lenOn = { s: true, m: true, l: true, u: true }; LS.set('eigashi-stars', starOn); LS.set('eigashi-lens', lenOn); ['#onlyV', '#onlyHQ', '#onlyUN', '#onlyN'].forEach(id => $(id).checked = false); drawStars(); drawLens(); drawDecades(); draw(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fp.hidden = true; });
+document.addEventListener('click', e => { if (!fp.hidden && !e.target.closest('#fpanel') && !e.target.closest('#fbtn')) fp.hidden = true; });
 $('#openAll').onclick = () => document.querySelectorAll('#list details').forEach(d => d.open = true);
 $('#closeAll').onclick = () => { OPEN.clear(); document.querySelectorAll('#list details').forEach(d => d.open = false); };
 $('#tokClose').onclick = () => $('#tokDlg').close();
