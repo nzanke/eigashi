@@ -15,7 +15,7 @@ def sparql(q):
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.loads(r.read().decode())["results"]["bindings"]
         except Exception as e:
-            print("SPARQL 再試行", e); time.sleep(8)
+            print("SPARQL 再試行", e); time.sleep(30)
     return []
 
 def norm(s):

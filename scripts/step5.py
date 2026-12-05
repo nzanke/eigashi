@@ -72,6 +72,7 @@ for f in films:
         if u in Q and Q[u].get("ok"): continue
         k = "c" if "wikimedia" in u else "i" if "archive.org" in u else "y" if "youtu" in u else None
         if not k: continue
+        if k == "y" and "--no-yt" in sys.argv: continue
         if TEST and seen[k] >= TEST: continue
         seen[k] += 1; urls.append(u)
 print("調べるリンク", len(urls), seen)

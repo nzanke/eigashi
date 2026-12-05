@@ -12,7 +12,7 @@ def sparql(q):
         try:
             return json.loads(get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q)))["results"]["bindings"]
         except Exception as e:
-            print("SPARQL 再試行", e); time.sleep(10)
+            print("SPARQL 再試行", e); time.sleep(30)
     return []
 
 def norm(s):
@@ -77,7 +77,7 @@ for i in range(0, len(names), 40):
     rows2 = sparql(q2)
     for b in rows2: add(b)
     print(i, len(rows), len(rows2), "候補", len(cands))
-    time.sleep(1)
+    time.sleep(4)
 
 index = {}
 for e in cands.values():
