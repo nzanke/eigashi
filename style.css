@@ -149,3 +149,4 @@ details.vmore > summary { font-size:12px; color:var(--muted); cursor:pointer; li
 details.vmore > summary::before { content:"＋ "; }
 details.vmore[open] > summary::before { content:"− "; }
 details.vmore > summary::-webkit-details-marker { display:none; }
+.lk .off { margin-right:5px; color:#7a4fa0; font-weight:700; }

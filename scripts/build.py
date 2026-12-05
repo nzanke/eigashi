@@ -8,6 +8,7 @@ fo = {k: html.unescape(v) for k, v in json.load(open(f"{D}/filmarks_orig.json", 
 Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{D}/quality.json") else {}
 RF = json.load(open(f"{D}/runtime_fix.json", encoding="utf-8")) if os.path.exists(f"{D}/runtime_fix.json") else {}
 WM = json.load(open(f"{D}/wd_minutes.json")) if os.path.exists(f"{D}/wd_minutes.json") else {}
+AR = (json.load(open(f"{D}/archives.json", encoding="utf-8")) if os.path.exists(f"{D}/archives.json") else {}).get("films", {})
 YB = json.load(open(f"{D}/yt_best.json")) if os.path.exists(f"{D}/yt_best.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 UN = json.load(open(f"{D}/unext.json", encoding="utf-8")) if os.path.exists(f"{D}/unext.json") else {}
@@ -60,6 +61,12 @@ for f in src:
         if yi in YT_OK: q = {"ok": True, "h": YT_OK[yi]["h"], "dur": YT_OK[yi]["dur"], "by": (q.get("by") if q.get("ok") else "") or ""}
         if q.get("ok"): grade(x, q)
         else: x["score"] = -1; x["dead"] = bool(q and not q.get("ok"))
+    for a in AR.get(f["fid"], []):
+        x = next((x for x in v if x["u"] == a["u"]), None)
+        if not x: x = {"u": a["u"], "label": a["by"]}; v.append(x)
+        x["off"] = a["by"]
+        if a.get("h"): grade(x, {"h": a["h"], "dur": a["dur"], "by": a["by"]})
+        else: x.update({"res": None, "dur": None, "by": a["by"], "hq": False, "score": 900})
     b = YB.get(f["fid"])
     if b and b[0] not in YT_DEAD:
         x = next((x for x in v if ytid(x["u"]) == b[0]), None)
