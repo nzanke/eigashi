@@ -9,6 +9,7 @@ Q = json.load(open(f"{D}/quality.json", encoding="utf-8")) if os.path.exists(f"{
 RF = json.load(open(f"{D}/runtime_fix.json", encoding="utf-8")) if os.path.exists(f"{D}/runtime_fix.json") else {}
 WM = json.load(open(f"{D}/wd_minutes.json")) if os.path.exists(f"{D}/wd_minutes.json") else {}
 AR = (json.load(open(f"{D}/archives.json", encoding="utf-8")) if os.path.exists(f"{D}/archives.json") else {}).get("films", {})
+NC = (json.load(open(f"{D}/nico.json", encoding="utf-8")) if os.path.exists(f"{D}/nico.json") else {}).get("films", {})
 YB = json.load(open(f"{D}/yt_best.json")) if os.path.exists(f"{D}/yt_best.json") else {}
 YC = json.load(open(f"{D}/yt_candidates.json", encoding="utf-8")) if os.path.exists(f"{D}/yt_candidates.json") else {}
 UN = json.load(open(f"{D}/unext.json", encoding="utf-8")) if os.path.exists(f"{D}/unext.json") else {}
@@ -67,6 +68,8 @@ for f in src:
         x["off"] = a["by"]
         if a.get("h"): grade(x, {"h": a["h"], "dur": a["dur"], "by": a["by"]})
         else: x.update({"res": None, "dur": None, "by": a["by"], "hq": False, "score": 900})
+    for a in NC.get(f["fid"], []):
+        if not any(x["u"] == a["u"] for x in v): v.append({"u": a["u"], "label": "ニコニコ", "by": a["by"], "res": None, "dur": None, "hq": False, "score": 100})
     b = YB.get(f["fid"])
     if b and b[0] not in YT_DEAD:
         x = next((x for x in v if ytid(x["u"]) == b[0]), None)

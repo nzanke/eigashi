@@ -1,0 +1,29 @@
+{
+ "note": "ニコニコ動画の分割投稿（題名と長さで判断、中身未確認）",
+ "films": {
+  "8538": [
+   {
+    "u": "https://www.nicovideo.jp/watch/sm15911370",
+    "by": "Part1から（分割）"
+   }
+  ],
+  "54634": [
+   {
+    "u": "https://www.nicovideo.jp/watch/sm4406241",
+    "by": "1/2から（分割）"
+   }
+  ],
+  "8209": [
+   {
+    "u": "https://www.nicovideo.jp/watch/sm19152771",
+    "by": "全4本の1本目"
+   }
+  ],
+  "6348": [
+   {
+    "u": "https://www.nicovideo.jp/watch/sm11981442",
+    "by": "part1から（分割）"
+   }
+  ]
+ }
+}
